@@ -2,6 +2,8 @@
 
 **Student:** Shubhra Shrivastava · **BITS ID:** 2025PAML620 · **Variant:** V25
 
+**Deliverables:** code repository <https://github.com/2025paml620/2025PAML620_V25_MP1> (private; access on request) · demo video <https://drive.google.com/file/d/1mUjoSA3VO4f-Min4EwRXv54YQlSXkeCd/view?usp=sharing> (also in `video_link.txt`)
+
 ## 1. Set-up
 
 | Item | Choice |
