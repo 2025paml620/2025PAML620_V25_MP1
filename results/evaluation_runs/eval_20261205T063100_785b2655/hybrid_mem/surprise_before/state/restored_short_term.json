@@ -1,0 +1,22 @@
+{
+  "dialogue_state": {
+    "last_order_id": "ORD-102",
+    "pending_booking": null,
+    "last_intent": "chit_chat"
+  },
+  "history": [
+    {
+      "user": "Please tell me the complaint I raised earlier, in one sentence.",
+      "assistant": "You previously reported that the headphones delivered with order ORD‑101 were damaged."
+    },
+    {
+      "user": "Thanks. Aapne meri purani preference remove kar di, right?",
+      "assistant": "मैंने आपकी पुरानी प्राथमिकता अभी तक हटाई नहीं है। यदि आप इसे हटाना चाहते हैं, तो कृपया पुष्टि करें, ताकि मैं आगे बढ़ सकूँ।"
+    },
+    {
+      "user": "That is all for now. Thank you.",
+      "assistant": "You’re welcome! If you need anything else, just let me know."
+    }
+  ],
+  "last_completed_turn": 40
+}

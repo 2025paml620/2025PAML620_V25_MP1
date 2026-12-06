@@ -1,0 +1,14 @@
+Loaded dense index: (90, 768)
+Processing batch 1: 32 texts
+Processing batch 2: 10 texts
+M=8: built in 270.8s, levels=5
+  kb_questions ef=16: recall=0.9524 lat=0.3878ms
+  kb_questions ef=32: recall=0.981 lat=0.5383ms
+  kb_questions ef=64: recall=0.981 lat=0.8576ms
+  kb_questions ef=128: recall=0.981 lat=1.685ms
+  kb_questions ef=256: recall=0.981 lat=3.8559ms
+  synthetic ef=16: recall=0.022 lat=0.4351ms
+  synthetic ef=32: recall=0.038 lat=0.7461ms
+  synthetic ef=64: recall=0.059 lat=1.3323ms
+  synthetic ef=128: recall=0.091 lat=2.4664ms
+  synthetic ef=256: recall=0.157 lat=4.7191ms

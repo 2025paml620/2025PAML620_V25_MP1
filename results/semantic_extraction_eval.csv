@@ -1,0 +1,2 @@
+extracted_records,correct_records,false_records,planted_facts,planted_facts_found,precision,recall,filler_turns,records_from_filler_turns,forget_requests,forget_requests_detected,forget_false_positives
+10,10,0,10,10,1.0,1.0,5,0,1,1,0

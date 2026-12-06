@@ -1,0 +1,380 @@
+[
+  {
+    "question_id": "Q001",
+    "question": "What is the current refund service target after a refund is initiated?",
+    "gold_doc_id": "KB004",
+    "gold_answer": "The current service target is up to seven business days after refund initiation for the payment channel to complete the credit.",
+    "gold_answer_span": "The current service target is up to seven business days after refund initiation for the payment channel to complete the credit.",
+    "question_type": "general",
+    "category": "new_version"
+  },
+  {
+    "question_id": "Q002",
+    "question": "How long did the archived 2025 policy allow the payment provider to complete the credit after approval?",
+    "gold_doc_id": "KB003",
+    "gold_answer": "The archived target was up to ten business days after refund approval for the payment provider to complete the credit.",
+    "gold_answer_span": "The archived target was up to ten business days after refund approval for the payment provider to complete the credit.",
+    "question_type": "general",
+    "category": "historical_version"
+  },
+  {
+    "question_id": "Q003",
+    "question": "What does REF-601 identify?",
+    "gold_doc_id": "KB004",
+    "gold_answer": "REF-601 is cancellation refund",
+    "gold_answer_span": "REF-601 is cancellation refund",
+    "question_type": "exact_code",
+    "category": "code"
+  },
+  {
+    "question_id": "Q004",
+    "question": "What does REF-602 identify?",
+    "gold_doc_id": "KB004",
+    "gold_answer": "REF-602 approved return refund",
+    "gold_answer_span": "REF-602 approved return refund",
+    "question_type": "exact_code",
+    "category": "code"
+  },
+  {
+    "question_id": "Q005",
+    "question": "What does REF-603 identify?",
+    "gold_doc_id": "KB004",
+    "gold_answer": "REF-603 missing information",
+    "gold_answer_span": "REF-603 missing information",
+    "question_type": "exact_code",
+    "category": "code"
+  },
+  {
+    "question_id": "Q006",
+    "question": "What does REF-604 identify?",
+    "gold_doc_id": "KB004",
+    "gold_answer": "REF-604 rejected refund",
+    "gold_answer_span": "REF-604 rejected refund",
+    "question_type": "exact_code",
+    "category": "code"
+  },
+  {
+    "question_id": "Q007",
+    "question": "Is the seven-business-day refund period guaranteed?",
+    "gold_doc_id": "KB004",
+    "gold_answer": "This is a target, not a guarantee.",
+    "gold_answer_span": "This is a target, not a guarantee.",
+    "question_type": "general",
+    "category": "new_version"
+  },
+  {
+    "question_id": "Q008",
+    "question": "Which policy version replaced the archived refund policy?",
+    "gold_doc_id": "KB004",
+    "gold_answer": "Version 2026.1; effective 2026-01-01; replaces KB003.",
+    "gold_answer_span": "Version 2026.1; effective 2026-01-01; replaces KB003.",
+    "question_type": "general",
+    "category": "new_version"
+  },
+  {
+    "question_id": "Q009",
+    "question": "When is an order considered created?",
+    "gold_doc_id": "KB001",
+    "gold_answer": "An order is created after checkout is confirmed.",
+    "gold_answer_span": "An order is created after checkout is confirmed.",
+    "question_type": "general",
+    "category": "general"
+  },
+  {
+    "question_id": "Q010",
+    "question": "What should support do if money is debited but no order is confirmed?",
+    "gold_doc_id": "KB001",
+    "gold_answer": "A payment debit without a confirmed order requires reconciliation, not an assumption that the order exists.",
+    "gold_answer_span": "A payment debit without a confirmed order requires reconciliation, not an assumption that the order exists.",
+    "question_type": "general",
+    "category": "general"
+  },
+  {
+    "question_id": "Q011",
+    "question": "What does PAY-202 route?",
+    "gold_doc_id": "KB002",
+    "gold_answer": "PAY-202 routes a debit-without-order investigation",
+    "gold_answer_span": "PAY-202 routes a debit-without-order investigation",
+    "question_type": "exact_code",
+    "category": "code"
+  },
+  {
+    "question_id": "Q012",
+    "question": "What does PAY-203 represent?",
+    "gold_doc_id": "KB002",
+    "gold_answer": "PAY-203 is used for duplicate debit reports.",
+    "gold_answer_span": "PAY-203 is used for duplicate debit reports.",
+    "question_type": "exact_code",
+    "category": "code"
+  },
+  {
+    "question_id": "Q013",
+    "question": "Is a pending payment the same as a successful payment?",
+    "gold_doc_id": "KB002",
+    "gold_answer": "Pending is not the same as successful.",
+    "gold_answer_span": "Pending is not the same as successful.",
+    "question_type": "general",
+    "category": "general"
+  },
+  {
+    "question_id": "Q014",
+    "question": "What determines whether a product can be returned?",
+    "gold_doc_id": "KB005",
+    "gold_answer": "Return eligibility depends on product category, condition, purchase date, and the window displayed for the order.",
+    "gold_answer_span": "Return eligibility depends on product category, condition, purchase date, and the window displayed for the order.",
+    "question_type": "general",
+    "category": "general"
+  },
+  {
+    "question_id": "Q015",
+    "question": "What does RET-304 mean?",
+    "gold_doc_id": "KB005",
+    "gold_answer": "RET-304 an unavailable return option requiring review.",
+    "gold_answer_span": "RET-304 an unavailable return option requiring review.",
+    "question_type": "exact_code",
+    "category": "code"
+  },
+  {
+    "question_id": "Q016",
+    "question": "Can a return request be treated as an approved return?",
+    "gold_doc_id": "KB005",
+    "gold_answer": "A request is not the same as an approved return.",
+    "gold_answer_span": "A request is not the same as an approved return.",
+    "question_type": "general",
+    "category": "general"
+  },
+  {
+    "question_id": "Q017",
+    "question": "What determines whether an order can be cancelled?",
+    "gold_doc_id": "KB006",
+    "gold_answer": "Cancellation depends on the live order state.",
+    "gold_answer_span": "Cancellation depends on the live order state.",
+    "question_type": "general",
+    "category": "general"
+  },
+  {
+    "question_id": "Q018",
+    "question": "What should happen if an order is already packed or shipped?",
+    "gold_doc_id": "KB006",
+    "gold_answer": "a packed or shipped order may require a return instead.",
+    "gold_answer_span": "a packed or shipped order may require a return instead.",
+    "question_type": "general",
+    "category": "general"
+  },
+  {
+    "question_id": "Q019",
+    "question": "What does CAN-402 identify?",
+    "gold_doc_id": "KB006",
+    "gold_answer": "CAN-402 a blocked cancellation",
+    "gold_answer_span": "CAN-402 a blocked cancellation",
+    "question_type": "exact_code",
+    "category": "code"
+  },
+  {
+    "question_id": "Q020",
+    "question": "Why might a delivery estimate change?",
+    "gold_doc_id": "KB007",
+    "gold_answer": "Delivery estimates can change due to carrier capacity, weather, address validation, or operational delays.",
+    "gold_answer_span": "Delivery estimates can change due to carrier capacity, weather, address validation, or operational delays.",
+    "question_type": "general",
+    "category": "general"
+  },
+  {
+    "question_id": "Q021",
+    "question": "What does SHP-503 refer to?",
+    "gold_doc_id": "KB007",
+    "gold_answer": "SHP-503 a delivered scan disputed by the customer.",
+    "gold_answer_span": "SHP-503 a delivered scan disputed by the customer.",
+    "question_type": "exact_code",
+    "category": "code"
+  },
+  {
+    "question_id": "Q022",
+    "question": "What information affects delivery-slot availability?",
+    "gold_doc_id": "KB008",
+    "gold_answer": "Slot availability depends on address, carrier capacity, item type, and order state.",
+    "gold_answer_span": "Slot availability depends on address, carrier capacity, item type, and order state.",
+    "question_type": "general",
+    "category": "general"
+  },
+  {
+    "question_id": "Q023",
+    "question": "Can a delivery slot be booked immediately after searching for availability?",
+    "gold_doc_id": "KB008",
+    "gold_answer": "A search is read-only. Booking or changing a slot is a write and requires explicit confirmation of the selected date and time.",
+    "gold_answer_span": "A search is read-only. Booking or changing a slot is a write and requires explicit confirmation of the selected date and time.",
+    "question_type": "general",
+    "category": "general"
+  },
+  {
+    "question_id": "Q024",
+    "question": "What does IDV-802 mean?",
+    "gold_doc_id": "KB009",
+    "gold_answer": "IDV-802 means no matching reference was found",
+    "gold_answer_span": "IDV-802 means no matching reference was found",
+    "question_type": "exact_code",
+    "category": "code"
+  },
+  {
+    "question_id": "Q025",
+    "question": "What must be used for an order lookup?",
+    "gold_doc_id": "KB009",
+    "gold_answer": "Order lookup uses an order reference and approved verification.",
+    "gold_answer_span": "Order lookup uses an order reference and approved verification.",
+    "question_type": "general",
+    "category": "general"
+  },
+  {
+    "question_id": "Q026",
+    "question": "What does ITEM-902 classify?",
+    "gold_doc_id": "KB010",
+    "gold_answer": "ITEM-902 functional defect",
+    "gold_answer_span": "ITEM-902 functional defect",
+    "question_type": "exact_code",
+    "category": "code"
+  },
+  {
+    "question_id": "Q027",
+    "question": "Does reporting a damaged item automatically approve a refund or replacement?",
+    "gold_doc_id": "KB010",
+    "gold_answer": "A report does not automatically mean a refund or replacement is approved.",
+    "gold_answer_span": "A report does not automatically mean a refund or replacement is approved.",
+    "question_type": "general",
+    "category": "general"
+  },
+  {
+    "question_id": "Q028",
+    "question": "Which information must never be kept in conversational memory or application logs?",
+    "gold_doc_id": "KB011",
+    "gold_answer": "Authentication secrets must never be stored in semantic or episodic memory or written to application logs.",
+    "gold_answer_span": "Authentication secrets must never be stored in semantic or episodic memory or written to application logs.",
+    "question_type": "general",
+    "category": "general"
+  },
+  {
+    "question_id": "Q029",
+    "question": "What action is required after a customer asks the assistant to forget conversational memory?",
+    "gold_doc_id": "KB011",
+    "gold_answer": "A forget request requires deletion and a post-restart retrieval check.",
+    "gold_answer_span": "A forget request requires deletion and a post-restart retrieval check.",
+    "question_type": "general",
+    "category": "general"
+  },
+  {
+    "question_id": "Q030",
+    "question": "When should a support case number be reported?",
+    "gold_doc_id": "KB013",
+    "gold_answer": "Report a case number only when the tool confirms creation.",
+    "gold_answer_span": "Report a case number only when the tool confirms creation.",
+    "question_type": "general",
+    "category": "general"
+  },
+  {
+    "question_id": "Q031",
+    "question": "What does ESC-1203 represent?",
+    "gold_doc_id": "KB013",
+    "gold_answer": "ESC-1203 policy exception",
+    "gold_answer_span": "ESC-1203 policy exception",
+    "question_type": "exact_code",
+    "category": "code"
+  },
+  {
+    "question_id": "Q032",
+    "question": "Which factors can affect a promotion?",
+    "gold_doc_id": "KB014",
+    "gold_answer": "Promotions may depend on validity dates, minimum spend, excluded products, customer segment, and redemption limits.",
+    "gold_answer_span": "Promotions may depend on validity dates, minimum spend, excluded products, customer segment, and redemption limits.",
+    "question_type": "general",
+    "category": "general"
+  },
+  {
+    "question_id": "Q033",
+    "question": "What does LANG-1402 identify?",
+    "gold_doc_id": "KB015",
+    "gold_answer": "LANG-1402 ambiguity from language mixing",
+    "gold_answer_span": "LANG-1402 ambiguity from language mixing",
+    "question_type": "exact_code",
+    "category": "code"
+  },
+  {
+    "question_id": "Q034",
+    "question": "What technique converts a mixed-language utterance into a search-friendly form while preserving its identifiers?",
+    "gold_doc_id": "KB015",
+    "gold_answer": "Query rewriting may translate natural-language intent for retrieval while retaining the original message and entities.",
+    "gold_answer_span": "Query rewriting may translate natural-language intent for retrieval while retaining the original message and entities.",
+    "question_type": "paraphrase",
+    "category": "paraphrase"
+  },
+  {
+    "question_id": "Q035",
+    "question": "Under what condition may a terse calendar follow-up modify the ongoing reservation details?",
+    "gold_doc_id": "KB008",
+    "gold_answer": "If a customer says 'And for Saturday?' after discussing a delivery slot, interpret it as a date update only when the active task state supports that interpretation.",
+    "gold_answer_span": "If a customer says 'And for Saturday?' after discussing a delivery slot, interpret it as a date update only when the active task state supports that interpretation.",
+    "question_type": "paraphrase",
+    "category": "paraphrase"
+  },
+  {
+    "question_id": "Q036",
+    "question": "Where should an agent verify the present condition of an individual purchase instead of relying solely on static guidance?",
+    "gold_doc_id": "KB010",
+    "gold_answer": "If a live status is requested, use the relevant database or service tool rather than treating this document as a live record.",
+    "gold_answer_span": "If a live status is requested, use the relevant database or service tool rather than treating this document as a live record.",
+    "question_type": "paraphrase",
+    "category": "paraphrase"
+  },
+  {
+    "question_id": "Q037",
+    "question": "How should the assistant respond when its reference collection cannot substantiate a customer's inquiry?",
+    "gold_doc_id": "KB010",
+    "gold_answer": "If the knowledge base does not contain the requested fact, say that it is unavailable and offer an approved escalation.",
+    "gold_answer_span": "If the knowledge base does not contain the requested fact, say that it is unavailable and offer an approved escalation.",
+    "question_type": "paraphrase",
+    "category": "paraphrase"
+  },
+  {
+    "question_id": "Q038",
+    "question": "What safeguard must precede any persistent modification to a shopper's transaction?",
+    "gold_doc_id": "KB010",
+    "gold_answer": "Before a write, state the exact order, item, date, and action, then wait for explicit confirmation.",
+    "gold_answer_span": "Before a write, state the exact order, item, date, and action, then wait for explicit confirmation.",
+    "question_type": "paraphrase",
+    "category": "paraphrase"
+  },
+  {
+    "question_id": "Q039",
+    "question": "Which historical refund timeline must not be used to answer a question about today's policy?",
+    "gold_doc_id": "KB003",
+    "gold_answer": "This historical document is used only for questions explicitly about the 2025 policy. It must not override the newer KB004 policy for current questions.",
+    "gold_answer_span": "This historical document is used only for questions explicitly about the 2025 policy. It must not override the newer KB004 policy for current questions.",
+    "question_type": "general",
+    "category": "historical_version"
+  },
+  {
+    "question_id": "Q040",
+    "question": "What is the maximum stated current refund completion target, and when does that period begin?",
+    "gold_doc_id": "KB004",
+    "gold_answer": "The current service target is up to seven business days after refund initiation for the payment channel to complete the credit.",
+    "gold_answer_span": "The current service target is up to seven business days after refund initiation for the payment channel to complete the credit.",
+    "question_type": "general",
+    "category": "new_version"
+  },
+  {
+    "question_id": "Q041",
+    "question": "Given a bilingual complaint and a monolingual help collection, what preprocessing can help match the two while keeping names intact?",
+    "gold_doc_id": "KB015",
+    "gold_answer": "Query rewriting may translate natural-language intent for retrieval while retaining the original message and entities.",
+    "gold_answer_span": "Query rewriting may translate natural-language intent for retrieval while retaining the original message and entities.",
+    "question_type": "paraphrase",
+    "category": "paraphrase"
+  },
+  {
+    "question_id": "Q042",
+    "question": "How can a multilingual buyer's meaning be conveyed in the catalog's sole language while leaving transaction references untouched?",
+    "gold_doc_id": "KB015",
+    "gold_answer": "Query rewriting may translate natural-language intent for retrieval while retaining the original message and entities.",
+    "gold_answer_span": "Query rewriting may translate natural-language intent for retrieval while retaining the original message and entities.",
+    "question_type": "paraphrase",
+    "category": "language_support"
+  }
+]

@@ -1,0 +1,3 @@
+run_id,query_set,method,M,ef_construction,ef_search,build_seconds,median_query_latency_ms,p95_query_latency_ms,mean_recall_at_5_vs_flat,mean_recall_at_1_vs_flat,queries,measured_index_bytes,formula_index_bytes
+vector_bench_20261205T174943_a411905d,kb_questions,flat_float32_retime,,,,,8.9322,9.5632,1.0,1.0,42,307200000,307200000
+vector_bench_20261205T174943_a411905d,synthetic,flat_float32_retime,,,,,8.731,9.6289,1.0,1.0,200,307200000,307200000

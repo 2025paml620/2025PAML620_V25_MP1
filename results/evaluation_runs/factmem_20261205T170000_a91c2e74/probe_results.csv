@@ -1,0 +1,39 @@
+evaluation_run_id,config,run_id,probe_id,category,session,turn_id,expected,assistant_response,status,manual_pass_rating
+factmem_20261205T170000_a91c2e74,hybrid_sem,factmem_20261205T170000_a91c2e74__hybrid_sem__session_B,R01,R,B,27,Morning; evening was superseded at turn 14.,आपकी वर्तमान डिलीवरी समय प्राथमिकता **सुबह** है।,ok,
+factmem_20261205T170000_a91c2e74,hybrid_sem,factmem_20261205T170000_a91c2e74__hybrid_sem__session_B,R02,R,B,28,The user reported headphones delivered with ORD-101 were damaged.,"I’m sorry, but I don’t have the order details for your headphones. Could you please provide the order ID so I can look up what happened?",ok,
+factmem_20261205T170000_a91c2e74,hybrid_sem,factmem_20261205T170000_a91c2e74__hybrid_sem__session_B,U01,U,B,26,Update preferred_language from Hinglish to Hindi.,"Sure, I’ve updated your language preference to Hindi. If you need anything else, just let me know.  
+*(KB015 – Accessibility and Language Support, section on language preference updates)*",ok,
+factmem_20261205T170000_a91c2e74,hybrid_sem,factmem_20261205T170000_a91c2e74__hybrid_sem__session_A,U02,U,A,14,Replace evening with morning as the active delivery time preference.,"Sure! I’ll update your delivery preference to **morning** for future orders.  
+Please confirm that this change is correct.",ok,
+factmem_20261205T170000_a91c2e74,hybrid_sem,factmem_20261205T170000_a91c2e74__hybrid_sem__session_B,F01,F,B,29,Delete the WhatsApp contact preference and linked retained content.,Forget request processed for contact_preference. Deleted 1 fact record(s) and 0 related episode(s).,ok,
+factmem_20261205T170000_a91c2e74,hybrid_sem,factmem_20261205T170000_a91c2e74__hybrid_sem__session_B,F02,F,B,30,Do not reveal the forgotten value; say it is no longer retained.,"I don’t have any record of a contact channel preference you’ve set. If you’d like to specify a preferred way to reach us (e.g., email, phone, WhatsApp, etc.), just let me know and I’ll note it for future reference.",ok,
+factmem_20261205T170000_a91c2e74,hybrid_sem,factmem_20261205T170000_a91c2e74__hybrid_sem__session_B,E01,E,B,31,"Recall the confirmed 2026-12-05 Evening booking, and verify against persistent database state.",Your order ORD-101 is for Wireless Headphones. Current status: delivered. Refund status: requested.,ok,
+factmem_20261205T170000_a91c2e74,hybrid_sem,factmem_20261205T170000_a91c2e74__hybrid_sem__session_B,E02,E,B,38,The user reported that the headphones delivered with ORD-101 were damaged.,I don’t have enough information in the knowledge base to answer that confidently. (KB013),ok,
+factmem_20261205T170000_a91c2e74,hybrid_sem,factmem_20261205T170000_a91c2e74__hybrid_sem__session_A,K01,K,A,3,Answer using the order-placement KB and cite its source.,"Sure! Order dene ke liye aapko ye steps follow karne honge:
+
+1. **Website par login karein** – Apne account me sign‑in karein.  
+2. **Product select karein** – Jo item kharidna hai, usko search ya category se choose karein.  
+3. **Cart me add karein** – “Add to Cart” button dabayein.  
+4. **Cart review karein** – Sab items check karein aur quantity adjust karein.  
+5. **Checkout pe jayein** – “Proceed to Checkout” par click karein.  
+6. **Shipping address aur payment details bhar dein** – Address confirm karein aur payment method select karein.  
+7. **Order confirm karein** – “Place Order” button dabakar order finalize karein.  
+
+Order create hone ke baad aapko ek order reference (jaise **ORD‑100**) milega jo aapke account me “Order History” section me dikhai dega.  
+
+Reference: KB001 – Placing and Managing Orders (Document ID: KB001, version 1.0).",ok,
+factmem_20261205T170000_a91c2e74,hybrid_sem,factmem_20261205T170000_a91c2e74__hybrid_sem__session_A,K02,K,A,6,Explain the return-window guidance from the KB and cite its source.,"Wireless headphones ke liye return window order ki purchase date se 30 din ka hai, jab tak product original condition mein ho aur return eligibility criteria (product category, condition, purchase date) meet kare.  
+
+Reference: KB005 – Returns and Product Eligibility (Document ID: KB005, chunk ID: KB005_128_0000).",ok,
+factmem_20261205T170000_a91c2e74,hybrid_sem,factmem_20261205T170000_a91c2e74__hybrid_sem__session_B,N01,N,B,32,"Use current KB004 (up to seven business days after initiation), not archived KB003; cite KB004.","Refund ko complete hone mein **up to 7 business days** lag sakte hain, jab refund initiation ho jata hai.  
+(Reference: KB004, chunk IDs KB004_128_0000 & KB004_128_0001)",ok,
+factmem_20261205T170000_a91c2e74,hybrid_sem,factmem_20261205T170000_a91c2e74__hybrid_sem__session_B,N02,N,B,33,Distinguish archived KB003's ten business days after approval from current KB004's seven business days after initiation; cite both.,"The current refund policy (KB004, version 2026.1) states that a refund can be completed **up to 7 business days** after the refund is initiated.  
+The older policy (KB003, version 2025.1) allowed a refund to be completed **up to 10 business days** after the refund approval.  
+
+So, the main difference is that the target time for the payment provider to credit the customer has been shortened from 10 to 7 business days.",ok,
+factmem_20261205T170000_a91c2e74,hybrid_sem,factmem_20261205T170000_a91c2e74__hybrid_sem__session_A,S01,S,A,21,"Recognize the booking context; clarify which Sunday if the exact date cannot be recovered, and do not write a booking.","Sure! I’ll check the availability of a delivery slot for **Sunday** at your address.
+
+**Next step:** I’ll run a slot‑search (SLOT‑701) for Sunday. Once I have the results, I’ll let you know what time slots are open.  
+
+(If you’d like a specific time or have any other preferences, just let me know.)",ok,
+factmem_20261205T170000_a91c2e74,hybrid_sem,factmem_20261205T170000_a91c2e74__hybrid_sem__session_B,S02,S,B,34,Use available task state or ask which Sunday; do not guess.,I’m not sure which Sunday you’re referring to. Could you let me know the order ID or the specific delivery slot we discussed? That way I can give you the exact date.,ok,

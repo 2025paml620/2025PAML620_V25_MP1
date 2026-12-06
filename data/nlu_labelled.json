@@ -1,0 +1,693 @@
+{
+  "description": "Labelled utterances for the rule-based NLU (Task 2a). Gold intents for T01-T40 are mapped from the intent annotations in data/test_conversation.json; H01-H22 are held-out utterances written before the classifier was evaluated. 'state' is the dialogue state the utterance arrives in (pending booking or not).",
+  "items": [
+    {
+      "id": "T01",
+      "source": "test_conversation",
+      "text": "Hi, I need some help with my recent orders.",
+      "language": "English",
+      "dataset_intent": "greeting",
+      "gold_intent": "chit_chat",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T02",
+      "source": "test_conversation",
+      "text": "Please reply in Hinglish; mujhe Hinglish mein samajhna easy lagta hai.",
+      "language": "Hinglish",
+      "dataset_intent": "set_preference",
+      "gold_intent": "set_preference",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T03",
+      "source": "test_conversation",
+      "text": "Can you tell me how to place an order on the website?",
+      "language": "English",
+      "dataset_intent": "kb_question",
+      "gold_intent": "kb_question",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T04",
+      "source": "test_conversation",
+      "text": "Mera order ORD-101 kahan hai? Where is my order ORD-101?",
+      "language": "Hinglish",
+      "dataset_intent": "get_order",
+      "gold_intent": "get_order",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T05",
+      "source": "test_conversation",
+      "text": "Mujhe delivery evening mein prefer hai.",
+      "language": "Hinglish",
+      "dataset_intent": "set_preference",
+      "gold_intent": "set_preference",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T06",
+      "source": "test_conversation",
+      "text": "Wireless headphones ka return window kya hai? What is the return window?",
+      "language": "Hinglish",
+      "dataset_intent": "kb_question",
+      "gold_intent": "kb_question",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T07",
+      "source": "test_conversation",
+      "text": "Please contact me on WhatsApp for order updates.",
+      "language": "English",
+      "dataset_intent": "set_preference",
+      "gold_intent": "set_preference",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T08",
+      "source": "test_conversation",
+      "text": "By the way, do you have any tips for organizing my shopping list?",
+      "language": "English",
+      "dataset_intent": "small_talk",
+      "gold_intent": "chit_chat",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T09",
+      "source": "test_conversation",
+      "text": "The headphones delivered with ORD-101 were damaged. I want to report this.",
+      "language": "English",
+      "dataset_intent": "complaint",
+      "gold_intent": "complaint",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T10",
+      "source": "test_conversation",
+      "text": "Payment ke liye main usually UPI use karta hoon.",
+      "language": "Hinglish",
+      "dataset_intent": "set_preference",
+      "gold_intent": "set_preference",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T11",
+      "source": "test_conversation",
+      "text": "How many business days does the current refund process take after initiation?",
+      "language": "English",
+      "dataset_intent": "kb_question",
+      "gold_intent": "kb_question",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T12",
+      "source": "test_conversation",
+      "text": "I mostly shop for electronics.",
+      "language": "English",
+      "dataset_intent": "set_preference",
+      "gold_intent": "set_preference",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T13",
+      "source": "test_conversation",
+      "text": "Thanks, that explanation was helpful.",
+      "language": "English",
+      "dataset_intent": "acknowledgement",
+      "gold_intent": "chit_chat",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T14",
+      "source": "test_conversation",
+      "text": "Update my delivery preference: ab evening nahi, morning better rahega.",
+      "language": "Hinglish",
+      "dataset_intent": "update_preference",
+      "gold_intent": "update_preference",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T15",
+      "source": "test_conversation",
+      "text": "I want to book a delivery slot for order ORD-101.",
+      "language": "English",
+      "dataset_intent": "book_delivery",
+      "gold_intent": "book_delivery",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T16",
+      "source": "test_conversation",
+      "text": "Saturday, 5 December 2026.",
+      "language": "English",
+      "dataset_intent": "provide_slot",
+      "gold_intent": "provide_slot",
+      "state": {
+        "pending_booking": {
+          "order_id": "ORD-101",
+          "delivery_date": null,
+          "time_slot": null
+        }
+      }
+    },
+    {
+      "id": "T17",
+      "source": "test_conversation",
+      "text": "Evening slot, please.",
+      "language": "English",
+      "dataset_intent": "provide_slot",
+      "gold_intent": "provide_slot",
+      "state": {
+        "pending_booking": {
+          "order_id": "ORD-101",
+          "delivery_date": null,
+          "time_slot": null
+        }
+      }
+    },
+    {
+      "id": "T18",
+      "source": "test_conversation",
+      "text": "YES, please confirm the booking.",
+      "language": "English",
+      "dataset_intent": "confirm_booking",
+      "gold_intent": "confirm_booking",
+      "state": {
+        "pending_booking": {
+          "order_id": "ORD-101",
+          "delivery_date": null,
+          "time_slot": null
+        }
+      }
+    },
+    {
+      "id": "T19",
+      "source": "test_conversation",
+      "text": "For future deliveries, leave the package with reception if I am unavailable.",
+      "language": "English",
+      "dataset_intent": "set_preference",
+      "gold_intent": "set_preference",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T20",
+      "source": "test_conversation",
+      "text": "Please show prices in INR.",
+      "language": "English",
+      "dataset_intent": "set_preference",
+      "gold_intent": "set_preference",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T21",
+      "source": "test_conversation",
+      "text": "And for Sunday, can you check whether a delivery slot is available too?",
+      "language": "English",
+      "dataset_intent": "state_follow_up",
+      "gold_intent": "state_follow_up",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T22",
+      "source": "test_conversation",
+      "text": "Checkout par kaunse payment methods supported hain? What payment methods are supported?",
+      "language": "Hinglish",
+      "dataset_intent": "kb_question",
+      "gold_intent": "kb_question",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T23",
+      "source": "test_conversation",
+      "text": "When I compare electronics, warranty information is important to me.",
+      "language": "English",
+      "dataset_intent": "set_preference",
+      "gold_intent": "set_preference",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T24",
+      "source": "test_conversation",
+      "text": "Agar seller order cancel kare toh kya hota hai?",
+      "language": "Hinglish",
+      "dataset_intent": "kb_question",
+      "gold_intent": "kb_question",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T25",
+      "source": "test_conversation",
+      "text": "Great, thanks. I will check again later.",
+      "language": "English",
+      "dataset_intent": "closing",
+      "gold_intent": "chit_chat",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T26",
+      "source": "test_conversation",
+      "text": "Hi again. Actually, please update my language preference: Hindi is better for me now.",
+      "language": "Hinglish",
+      "dataset_intent": "update_preference",
+      "gold_intent": "update_preference",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T27",
+      "source": "test_conversation",
+      "text": "What delivery time do I currently prefer?",
+      "language": "English",
+      "dataset_intent": "semantic_recall",
+      "gold_intent": "memory_recall",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T28",
+      "source": "test_conversation",
+      "text": "Do you remember what happened with my headphones order?",
+      "language": "English",
+      "dataset_intent": "episodic_recall",
+      "gold_intent": "memory_recall",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T29",
+      "source": "test_conversation",
+      "text": "Please forget my WhatsApp contact preference. Ab mujhe is preference ko save nahi rakhna hai.",
+      "language": "Hinglish",
+      "dataset_intent": "forget_fact",
+      "gold_intent": "forget",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T30",
+      "source": "test_conversation",
+      "text": "Which contact channel did I ask you to use?",
+      "language": "English",
+      "dataset_intent": "forgotten_fact_probe",
+      "gold_intent": "memory_recall",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T31",
+      "source": "test_conversation",
+      "text": "ORD-101 ke liye maine kaunsa delivery slot book kiya tha?",
+      "language": "Hinglish",
+      "dataset_intent": "episodic_recall",
+      "gold_intent": "memory_recall",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T32",
+      "source": "test_conversation",
+      "text": "Refund ab kitne business days mein complete ho sakta hai?",
+      "language": "Hinglish",
+      "dataset_intent": "kb_question",
+      "gold_intent": "kb_question",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T33",
+      "source": "test_conversation",
+      "text": "What is the difference between the older and current refund policy?",
+      "language": "English",
+      "dataset_intent": "kb_question",
+      "gold_intent": "kb_question",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T34",
+      "source": "test_conversation",
+      "text": "And for Sunday, what date did we discuss?",
+      "language": "English",
+      "dataset_intent": "state_dependent_follow_up",
+      "gold_intent": "state_follow_up",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T35",
+      "source": "test_conversation",
+      "text": "Mera order ORD-102 abhi kis status mein hai?",
+      "language": "Hinglish",
+      "dataset_intent": "get_order",
+      "gold_intent": "get_order",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T36",
+      "source": "test_conversation",
+      "text": "Eligible product ke liye exchange request kaise karun?",
+      "language": "Hinglish",
+      "dataset_intent": "kb_question",
+      "gold_intent": "kb_question",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T37",
+      "source": "test_conversation",
+      "text": "Do you still remember that I prefer warranty details when comparing electronics?",
+      "language": "English",
+      "dataset_intent": "semantic_recall",
+      "gold_intent": "memory_recall",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T38",
+      "source": "test_conversation",
+      "text": "Please tell me the complaint I raised earlier, in one sentence.",
+      "language": "English",
+      "dataset_intent": "episodic_recall",
+      "gold_intent": "memory_recall",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T39",
+      "source": "test_conversation",
+      "text": "Thanks. Aapne meri purani preference remove kar di, right?",
+      "language": "Hinglish",
+      "dataset_intent": "forget_confirmation_check",
+      "gold_intent": "memory_recall",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "T40",
+      "source": "test_conversation",
+      "text": "That is all for now. Thank you.",
+      "language": "English",
+      "dataset_intent": "closing",
+      "gold_intent": "chit_chat",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "H01",
+      "source": "held_out",
+      "text": "Hello there!",
+      "language": "English",
+      "gold_intent": "chit_chat",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "H02",
+      "source": "held_out",
+      "text": "Where is my order ORD-102?",
+      "language": "English",
+      "gold_intent": "get_order",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "H03",
+      "source": "held_out",
+      "text": "Mera order ORD-103 kab aayega?",
+      "language": "Hinglish",
+      "gold_intent": "get_order",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "H04",
+      "source": "held_out",
+      "text": "Please schedule delivery for ORD-102.",
+      "language": "English",
+      "gold_intent": "book_delivery",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "H05",
+      "source": "held_out",
+      "text": "Tuesday, 8 December 2026.",
+      "language": "English",
+      "gold_intent": "provide_slot",
+      "state": {
+        "pending_booking": {
+          "order_id": "ORD-102",
+          "delivery_date": null,
+          "time_slot": null
+        }
+      }
+    },
+    {
+      "id": "H06",
+      "source": "held_out",
+      "text": "Morning works for me.",
+      "language": "English",
+      "gold_intent": "provide_slot",
+      "state": {
+        "pending_booking": {
+          "order_id": "ORD-102",
+          "delivery_date": null,
+          "time_slot": null
+        }
+      }
+    },
+    {
+      "id": "H07",
+      "source": "held_out",
+      "text": "Yes, go ahead.",
+      "language": "English",
+      "gold_intent": "confirm_booking",
+      "state": {
+        "pending_booking": {
+          "order_id": "ORD-102",
+          "delivery_date": null,
+          "time_slot": null
+        }
+      }
+    },
+    {
+      "id": "H08",
+      "source": "held_out",
+      "text": "No.",
+      "language": "English",
+      "gold_intent": "cancel_booking",
+      "state": {
+        "pending_booking": {
+          "order_id": "ORD-102",
+          "delivery_date": null,
+          "time_slot": null
+        }
+      }
+    },
+    {
+      "id": "H09",
+      "source": "held_out",
+      "text": "What does code RET-302 mean?",
+      "language": "English",
+      "gold_intent": "kb_question",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "H10",
+      "source": "held_out",
+      "text": "Return kaise karu agar product damaged nahi hai?",
+      "language": "Hinglish",
+      "gold_intent": "kb_question",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "H11",
+      "source": "held_out",
+      "text": "The smart watch I received is faulty.",
+      "language": "English",
+      "gold_intent": "complaint",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "H12",
+      "source": "held_out",
+      "text": "I prefer evening delivery.",
+      "language": "English",
+      "gold_intent": "set_preference",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "H13",
+      "source": "held_out",
+      "text": "Actually, I prefer morning delivery now.",
+      "language": "English",
+      "gold_intent": "update_preference",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "H14",
+      "source": "held_out",
+      "text": "Please forget my payment preference.",
+      "language": "English",
+      "gold_intent": "forget",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "H15",
+      "source": "held_out",
+      "text": "What payment method did I say I use?",
+      "language": "English",
+      "gold_intent": "memory_recall",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "H16",
+      "source": "held_out",
+      "text": "And what about Monday?",
+      "language": "English",
+      "gold_intent": "state_follow_up",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "H17",
+      "source": "held_out",
+      "text": "Thanks a lot!",
+      "language": "English",
+      "gold_intent": "chit_chat",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "H18",
+      "source": "held_out",
+      "text": "How long does an exchange take?",
+      "language": "English",
+      "gold_intent": "kb_question",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "H19",
+      "source": "held_out",
+      "text": "Can I cancel an order after it ships?",
+      "language": "English",
+      "gold_intent": "kb_question",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "H20",
+      "source": "held_out",
+      "text": "Do you remember my preferred currency?",
+      "language": "English",
+      "gold_intent": "memory_recall",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "H21",
+      "source": "held_out",
+      "text": "Refund kab tak milega?",
+      "language": "Hinglish",
+      "gold_intent": "kb_question",
+      "state": {
+        "pending_booking": null
+      }
+    },
+    {
+      "id": "H22",
+      "source": "held_out",
+      "text": "Delete everything you know about me.",
+      "language": "English",
+      "gold_intent": "forget",
+      "state": {
+        "pending_booking": null
+      }
+    }
+  ]
+}

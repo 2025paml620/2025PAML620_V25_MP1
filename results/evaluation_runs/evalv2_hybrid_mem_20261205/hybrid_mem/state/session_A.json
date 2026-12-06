@@ -1,0 +1,31 @@
+{
+  "dialogue_state": {
+    "last_order_id": "ORD-101",
+    "pending_booking": null,
+    "last_intent": "chit_chat",
+    "last_booking": {
+      "booking_id": 5,
+      "order_id": "ORD-101",
+      "delivery_date": "2026-12-05",
+      "time_slot": "Evening"
+    },
+    "resolved_follow_up_date": "2026-12-06"
+  },
+  "history": [
+    {
+      "user": "When I compare electronics, warranty information is important to me.",
+      "assistant": "Sure! Warranty details are a key part of comparing electronics. Let me know which product or model you’re looking at, and I can give you the exact warranty coverage, duration, and any special terms that apply."
+    },
+    {
+      "user": "Agar seller order cancel kare toh kya hota hai?",
+      "assistant": "Agar seller order cancel karta hai, to aapka order cancel ho jayega aur aapko refund milne ki prakriya shuru ho jayegi. Cancellation ki prakriya order ke live state par depend karti hai: agar order abhi placed hai to wo cancel ho sakta hai, lekin agar order packed ya shipped ho chuka hai to aapko return process se guzarna padega. Ye policy (KB006, chunk ID KB006_128_0000, version 1.0) ke anusar hai."
+    },
+    {
+      "user": "Great, thanks. I will check again later.",
+      "assistant": "Sure thing! If you have any more questions later, just let me know. Happy shopping!"
+    }
+  ],
+  "summary": "",
+  "history_strategy": "trim",
+  "last_completed_turn": 25
+}

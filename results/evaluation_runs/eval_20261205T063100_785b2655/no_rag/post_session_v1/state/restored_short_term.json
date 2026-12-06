@@ -1,0 +1,21 @@
+{
+  "dialogue_state": {
+    "last_order_id": "ORD-102",
+    "pending_booking": null
+  },
+  "history": [
+    {
+      "user": "Please tell me the complaint I raised earlier, in one sentence.",
+      "assistant": "I don’t have enough information in the knowledge base to answer that confidently."
+    },
+    {
+      "user": "Thanks. Aapne meri purani preference remove kar di, right?",
+      "assistant": "I don’t have any record of a preference for you, so there’s nothing to remove. If you’d like to set a new preference or confirm anything else, just let me know!"
+    },
+    {
+      "user": "That is all for now. Thank you.",
+      "assistant": "You’re welcome! If you have any more questions later, feel free to reach out. Have a great day!"
+    }
+  ],
+  "last_completed_turn": 40
+}

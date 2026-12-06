@@ -1,0 +1,21 @@
+{
+  "dialogue_state": {
+    "last_order_id": "ORD-101",
+    "pending_booking": null
+  },
+  "history": [
+    {
+      "user": "When I compare electronics, warranty information is important to me.",
+      "assistant": "Sure! When you’re comparing electronics, the warranty details are usually listed right next to the product specs on the product page. Look for a section that says “Warranty” or “Guarantee” – it will tell you the duration (e.g., 1 year, 2 years) and what it covers (parts, labor, etc.). If you need a specific warranty policy for a brand or model, just let me know the product name and I can pull up the exact details for you."
+    },
+    {
+      "user": "Agar seller order cancel kare toh kya hota hai?",
+      "assistant": "Agar seller aapka order cancel karta hai, toh order ka status “Cancelled” ho jata hai aur aapko turant ek confirmation email ya notification milta hai. Cancellation ke baad, agar aapne payment already kar diya hai, toh refund process shuru ho jata hai—refund aapke original payment method (UPI, card, etc.) mein 5–7 business days ke andar credit ho jayega, jab tak ki payment gateway ki processing time na lag jaye.  \n\nYeh policy cancellation ke live order state par depend karti hai:  \n\n- Agar order “Placed” ya “Processing” stage mein hai, seller turant cancel kar sakta hai.  \n- Agar order “Packed” ya “Shipped” ho chuka hai, seller ko return process shuru karna padta hai.  \n\n(Source: KB006 – Order Cancellation, section on cancellation states.)"
+    },
+    {
+      "user": "Great, thanks. I will check again later.",
+      "assistant": "Sure thing! If you have any more questions later, just let me know. Happy shopping!"
+    }
+  ],
+  "last_completed_turn": 25
+}

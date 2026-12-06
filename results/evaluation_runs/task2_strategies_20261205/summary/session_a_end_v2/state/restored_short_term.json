@@ -1,0 +1,27 @@
+{
+  "dialogue_state": {
+    "last_order_id": "ORD-101",
+    "pending_booking": null,
+    "last_intent": "chit_chat",
+    "last_booking": {
+      "booking_id": 5,
+      "order_id": "ORD-101",
+      "delivery_date": "2026-12-05",
+      "time_slot": "Evening"
+    },
+    "resolved_follow_up_date": "2026-12-06"
+  },
+  "history": [
+    {
+      "user": "Agar seller order cancel kare toh kya hota hai?",
+      "assistant": "I don't have enough information in the knowledge base to answer that confidently."
+    },
+    {
+      "user": "Great, thanks. I will check again later.",
+      "assistant": "Sure! Let me know if you need anything else."
+    }
+  ],
+  "summary": "User prefers responses in Hinglish.  \nUser prefers to use UPI for payments.  \nUser requested to be contacted via WhatsApp for order updates.  \nUser mostly shops for electronics.  \nUser prefers future deliveries to be left with reception if unavailable.  \nUser wants to see prices in INR.  \nUser considers warranty information important when comparing electronics.  \nOrder ID: ORD‑101 – Wireless Headphones.  \nCurrent status: delivered but damaged.  \nDamage claim logged; return process started.  \nUser to send photos of damage.  \nRefund status: requested.  \nUser asked how many business days the refund process takes after initiation.  \nUser’s delivery preference updated to morning.  \nUser wants to book a delivery slot for order ORD‑101 on Saturday, 5 December 2026.  \nUpdated booking: evening slot.  \nUser confirmed booking for ORD‑101 on 2026‑12‑05 at evening.  \nBooking ID: 5.  \nUser inquired about availability of a delivery slot on Sunday.",
+  "history_strategy": "summary",
+  "last_completed_turn": 25
+}

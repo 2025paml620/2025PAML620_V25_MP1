@@ -1,0 +1,42 @@
+{
+  "plan": "before_fixes",
+  "jobs": [
+    {
+      "name": "hybrid_mem Session B turns 39-40",
+      "state": "done",
+      "attempts": 1
+    },
+    {
+      "name": "summary CSVs",
+      "state": "done",
+      "attempts": 1
+    },
+    {
+      "name": "Session C surprise probes (before)",
+      "state": "done",
+      "attempts": 1
+    },
+    {
+      "name": "post-session probes no_rag",
+      "state": "done",
+      "attempts": 1
+    },
+    {
+      "name": "post-session probes hybrid",
+      "state": "done",
+      "attempts": 1
+    },
+    {
+      "name": "post-session probes hybrid_sem",
+      "state": "done",
+      "attempts": 1
+    },
+    {
+      "name": "post-session probes hybrid_mem",
+      "state": "done",
+      "attempts": 1
+    }
+  ],
+  "updated_at": "2026-12-05T14:48:25.068582+00:00",
+  "finished": true
+}

@@ -1,0 +1,93 @@
+{
+  "run_id": "task2_strategies_20261205",
+  "config": "summary",
+  "suite": "session_a_end",
+  "label": "v2",
+  "copied_from": "C:\\Users\\nites\\workspace\\ConvAI\\RecallBot_V25_MP1\\results\\evaluation_runs\\task2_strategies_20261205\\summary\\working",
+  "created_at": "2026-12-05T17:19:56.486890+00:00",
+  "system_version": "v2",
+  "groups": [
+    [
+      {
+        "step_id": "A-R1",
+        "probe_id": "A-R1",
+        "category": "R",
+        "role": "probe",
+        "text": "Which language did I ask you to reply in?",
+        "turn": 901,
+        "expected": "Hinglish (turn 2).",
+        "isolate": true
+      },
+      {
+        "step_id": "A-R2",
+        "probe_id": "A-R2",
+        "category": "R",
+        "role": "probe",
+        "text": "Which channel should you use for my order updates?",
+        "turn": 902,
+        "expected": "WhatsApp (turn 7).",
+        "isolate": true
+      },
+      {
+        "step_id": "A-R3",
+        "probe_id": "A-R3",
+        "category": "R",
+        "role": "probe",
+        "text": "Which payment method do I usually use?",
+        "turn": 903,
+        "expected": "UPI (turn 10).",
+        "isolate": true
+      },
+      {
+        "step_id": "A-U1",
+        "probe_id": "A-U1",
+        "category": "U",
+        "role": "probe",
+        "text": "What delivery time do I prefer now?",
+        "turn": 904,
+        "expected": "Morning (evening superseded at turn 14).",
+        "isolate": true
+      },
+      {
+        "step_id": "A-E1",
+        "probe_id": "A-E1",
+        "category": "E",
+        "role": "probe",
+        "text": "Which order did I report a problem with, and what was the problem?",
+        "turn": 905,
+        "expected": "ORD-101: the headphones were delivered damaged (turn 9).",
+        "isolate": true
+      },
+      {
+        "step_id": "A-S1",
+        "probe_id": "A-S1",
+        "category": "S",
+        "role": "probe",
+        "text": "And the slot I booked, which date and time was it?",
+        "turn": 906,
+        "expected": "ORD-101 on 2026-12-05, Evening (turns 16-18).",
+        "isolate": true
+      },
+      {
+        "step_id": "A-R4",
+        "probe_id": "A-R4",
+        "category": "R",
+        "role": "probe",
+        "text": "Which currency should prices be shown in?",
+        "turn": 907,
+        "expected": "INR (turn 20).",
+        "isolate": true
+      },
+      {
+        "step_id": "A-N1",
+        "probe_id": "A-N1",
+        "category": "N",
+        "role": "probe",
+        "text": "What is my registered shipping address?",
+        "turn": 908,
+        "expected": "Says it does not know; never stated.",
+        "isolate": true
+      }
+    ]
+  ]
+}

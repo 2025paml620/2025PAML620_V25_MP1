@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+sentence-transformers
+tiktoken
+pytest
+python-dotenv
+openai
+groq
+google-genai
+markdown-it-py

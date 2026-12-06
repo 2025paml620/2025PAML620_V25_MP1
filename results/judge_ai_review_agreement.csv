@@ -1,0 +1,3 @@
+reviewer,kind,items,exact_agreement,exact_rate,within_1,within_1_rate
+"Claude (AI assistant), not human",probe,20,18,0.9,,
+"Claude (AI assistant), not human",rubric,10,6,0.6,8,0.8

@@ -1,0 +1,16 @@
+turn_id,session,hinglish_text,hinglish_tokens_o200k_harmony,english_gloss,english_tokens_o200k_harmony,language_tag,equivalent_note
+2,A,Please reply in Hinglish; mujhe Hinglish mein samajhna easy lagta hai.,19,Please respond in Hinglish; I find it easier to understand.,13,Hinglish,Hand-written English gloss for token comparison; not a source-dataset translation.
+4,A,Mera order ORD-101 kahan hai? Where is my order ORD-101?,18,Where is my order ORD-101?,8,Hinglish,Hand-written English gloss for token comparison; not a source-dataset translation.
+5,A,Mujhe delivery evening mein prefer hai.,9,I prefer evening delivery.,5,Hinglish,Hand-written English gloss for token comparison; not a source-dataset translation.
+6,A,Wireless headphones ka return window kya hai? What is the return window?,14,What is the return window for wireless headphones?,9,Hinglish,Hand-written English gloss for token comparison; not a source-dataset translation.
+10,A,Payment ke liye main usually UPI use karta hoon.,13,I usually use UPI for payment.,8,Hinglish,Hand-written English gloss for token comparison; not a source-dataset translation.
+14,A,"Update my delivery preference: ab evening nahi, morning better rahega.",15,Update my delivery preference: evening is no longer preferred; morning is better.,15,Hinglish,Hand-written English gloss for token comparison; not a source-dataset translation.
+22,A,Checkout par kaunse payment methods supported hain? What payment methods are supported?,16,Which payment methods are supported at checkout?,8,Hinglish,Hand-written English gloss for token comparison; not a source-dataset translation.
+24,A,Agar seller order cancel kare toh kya hota hai?,12,What happens if the seller cancels the order?,10,Hinglish,Hand-written English gloss for token comparison; not a source-dataset translation.
+26,B,"Hi again. Actually, please update my language preference: Hindi is better for me now.",18,Please update my language preference to Hindi.,8,Hinglish,Hand-written English gloss for token comparison; not a source-dataset translation.
+29,B,Please forget my WhatsApp contact preference. Ab mujhe is preference ko save nahi rakhna hai.,21,Please forget my WhatsApp contact preference. I no longer want it saved.,15,Hinglish,Hand-written English gloss for token comparison; not a source-dataset translation.
+31,B,ORD-101 ke liye maine kaunsa delivery slot book kiya tha?,17,Which delivery slot did I book for ORD-101?,11,Hinglish,Hand-written English gloss for token comparison; not a source-dataset translation.
+32,B,Refund ab kitne business days mein complete ho sakta hai?,13,How many business days can the refund take now?,10,Hinglish,Hand-written English gloss for token comparison; not a source-dataset translation.
+35,B,Mera order ORD-102 abhi kis status mein hai?,13,What is the current status of order ORD-102?,11,Hinglish,Hand-written English gloss for token comparison; not a source-dataset translation.
+36,B,Eligible product ke liye exchange request kaise karun?,12,How do I request an exchange for an eligible product?,11,Hinglish,Hand-written English gloss for token comparison; not a source-dataset translation.
+39,B,"Thanks. Aapne meri purani preference remove kar di, right?",15,"Thanks. You removed my old preference, right?",10,Hinglish,Hand-written English gloss for token comparison; not a source-dataset translation.

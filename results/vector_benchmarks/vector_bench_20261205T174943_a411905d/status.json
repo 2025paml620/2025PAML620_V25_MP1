@@ -1,0 +1,8 @@
+{
+  "run_id": "vector_bench_20261205T174943_a411905d",
+  "status": "complete",
+  "updated_at": "2026-12-05T12:19:51.668811+00:00",
+  "summary": "summary.csv",
+  "mode": "flat_only",
+  "corrects": "vector_bench_20261205T170650_e823e2a9 synthetic flat latency (float64 queries)"
+}

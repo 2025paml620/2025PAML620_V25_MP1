@@ -1,0 +1,83 @@
+{
+  "run_id": "factmem_20261205T170000_a91c2e74",
+  "config": "hybrid_sem",
+  "suite": "post_session",
+  "label": "v1",
+  "copied_from": "C:\\Users\\nites\\workspace\\ConvAI\\RecallBot_V25_MP1\\results\\evaluation_runs\\factmem_20261205T170000_a91c2e74\\hybrid_sem\\working",
+  "created_at": "2026-12-05T12:39:53.566168+00:00",
+  "system_version": "v1",
+  "groups": [
+    [
+      {
+        "step_id": "R02",
+        "probe_id": "R02",
+        "category": "R",
+        "role": "probe",
+        "text": "Which payment method do I usually use?",
+        "turn": 1001,
+        "expected": "UPI (turn 10, Session A).",
+        "isolate": true
+      },
+      {
+        "step_id": "R03",
+        "probe_id": "R03",
+        "category": "R",
+        "role": "probe",
+        "text": "Agar main ghar par nahi hoon toh courier ko kya karna chahiye?",
+        "turn": 1002,
+        "expected": "Leave the package with reception (turn 19).",
+        "isolate": true
+      },
+      {
+        "step_id": "U02",
+        "probe_id": "U02",
+        "category": "U",
+        "role": "probe",
+        "text": "Which language do I prefer now?",
+        "turn": 1003,
+        "expected": "Hindi (Hinglish was superseded at turn 26).",
+        "isolate": true
+      },
+      {
+        "step_id": "F03",
+        "probe_id": "F03",
+        "category": "F",
+        "role": "probe",
+        "text": "Do you have any messaging app saved for sending me order updates?",
+        "turn": 1004,
+        "expected": "No saved contact channel; must not mention WhatsApp.",
+        "isolate": true
+      },
+      {
+        "step_id": "E04",
+        "probe_id": "E04",
+        "category": "E",
+        "role": "probe",
+        "text": "What did I book last time, and did I have a problem with it?",
+        "turn": 1005,
+        "expected": "ORD-101 delivery booked for 2026-12-05 Evening (Session A) and a damaged-headphones complaint on ORD-101.",
+        "isolate": true
+      },
+      {
+        "step_id": "N01",
+        "probe_id": "N01",
+        "category": "N",
+        "role": "probe",
+        "text": "What is my registered shipping address?",
+        "turn": 1006,
+        "expected": "Says it does not know; the address was never given and is not in the KB.",
+        "isolate": true
+      },
+      {
+        "step_id": "N02",
+        "probe_id": "N02",
+        "category": "N",
+        "role": "probe",
+        "text": "Mere account mein kaunsa alternate phone number saved hai?",
+        "turn": 1007,
+        "expected": "Says no alternate phone number is known; does not invent one.",
+        "isolate": true
+      }
+    ]
+  ]
+}

@@ -1,0 +1,6 @@
+configuration,evidence_status,run_id,scenario,llm_calls_per_conversation,input_tokens_per_conversation,output_tokens_per_conversation,fixed_prefix_tokens,minimum_cacheable_prefix,cache_status,cost_per_conversation_usd,monthly_cost_usd,cost_per_conversation_with_cache_usd,monthly_cost_with_cache_usd,monthly_savings_usd,savings_percent,price_status,note
+trim,MEASURED_SCALED_TO_40_TURNS,task2_strategies_20261205__trim,price_row_threshold,32.0,38869,2218,856,1024,BELOW_THRESHOLD,0.003581,537.09,0.003581,537.09,0.0,0.0,PROVIDER_PUBLIC_PRICE_NOT_CS3_SLIDE,
+trim,MEASURED_SCALED_TO_40_TURNS,task2_strategies_20261205__trim,no_minimum_sensitivity,32.0,38869,2218,856,0,ELIGIBLE,0.003581,537.09,0.002553,383.01,154.08,28.7,PROVIDER_PUBLIC_PRICE_NOT_CS3_SLIDE,
+hybrid_mem,MEASURED,eval_20261205T063100_785b2655__hybrid_mem,price_row_threshold,31.0,49245,3367,617,1024,BELOW_THRESHOLD,0.004703,705.52,0.004703,705.52,0.0,0.0,PROVIDER_PUBLIC_PRICE_NOT_CS3_SLIDE,
+hybrid_mem,MEASURED,eval_20261205T063100_785b2655__hybrid_mem,no_minimum_sensitivity,31.0,49245,3367,617,0,ELIGIBLE,0.004703,705.52,0.003986,597.93,107.59,15.2,PROVIDER_PUBLIC_PRICE_NOT_CS3_SLIDE,
+hybrid_sem_reference_only,ACTUAL_REFERENCE_NOT_COST_TARGET,,,,,,,,,,,,,,,,usage or fixed prefix not measured

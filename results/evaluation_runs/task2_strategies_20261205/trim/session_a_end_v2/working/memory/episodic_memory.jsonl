@@ -1,0 +1,1 @@
+{"episode_id": "18d4704da4fe499eb92f5bfbb2ee59ed", "user": "customer_001", "timestamp": "2026-12-05T17:01:00.242156+00:00", "session": "A", "turn": 18, "event_type": "booking", "text": "Confirmed delivery booking for order ORD-101 on 2026-12-05 in the Evening slot.", "importance": 8, "tags": ["booking", "delivery", "confirmed"]}

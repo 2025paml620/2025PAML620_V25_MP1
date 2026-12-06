@@ -1,0 +1,4 @@
+evaluation_run_id,config,model,complete_sessions,successful_user_turns,failed_or_pending_turns,provider_chat_calls,actual_usage_calls,mean_actual_input_tokens,mean_estimated_input_tokens,median_latency_ms,total_actual_input_tokens,total_actual_output_tokens,total_actual_tokens,monthly_input_tokens_at_5000_users,monthly_output_tokens_at_5000_users,monthly_projection_basis,chat_budget_preflight_rows,run_ids
+task2_strategies_20261205,trim,openai/gpt-oss-20b,1,25,15,20,20,1214.65,1143.65,245.91,24293,1386,25679,,,incomplete run; not projected,20,task2_strategies_20261205__trim__session_A
+task2_strategies_20261205,summary,openai/gpt-oss-20b,0,0,40,0,0,,,,0,0,0,,,incomplete run; not projected,0,
+task2_strategies_20261205,full,openai/gpt-oss-20b,0,0,40,0,0,,,,0,0,0,,,incomplete run; not projected,0,

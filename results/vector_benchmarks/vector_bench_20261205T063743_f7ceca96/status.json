@@ -1,0 +1,8 @@
+{
+  "run_id": "vector_bench_20261205T063743_f7ceca96",
+  "status": "blocked_hnsw_runtime",
+  "updated_at": "2026-12-05T01:07:43.967526+00:00",
+  "error_type": "ModuleNotFoundError",
+  "error": "HNSW dependency could not be imported; no benchmark metrics were produced.",
+  "hnswlib_install": "python -m pip install -r benchmark_requirements.txt"
+}

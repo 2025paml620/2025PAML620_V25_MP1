@@ -1,0 +1,20 @@
+{
+  "run_id": "task2_strategies_20261205",
+  "created_at": "2026-12-05T16:53:32.061542+00:00",
+  "dataset_id": "RecallBot_V25_test_conversation",
+  "user_id": "customer_001",
+  "model": "openai/gpt-oss-20b",
+  "configurations": [
+    "trim",
+    "summary",
+    "full"
+  ],
+  "sessions": [
+    "A"
+  ],
+  "booking_writes_enabled": true,
+  "system_version": "v2",
+  "status": "sessions_complete",
+  "updated_at": "2026-12-05T17:35:25.986179+00:00",
+  "completed_at": "2026-12-05T17:35:25.986179+00:00"
+}

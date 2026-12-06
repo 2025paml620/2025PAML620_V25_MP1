@@ -1,0 +1,13 @@
+{
+  "records": [
+    {
+      "record_id": "592d75557c324686b0af2dbbe119e2b8",
+      "user": "customer_001",
+      "key": "preferred_language",
+      "value": "hinglish",
+      "source_turn": 2,
+      "date": "2026-12-04T16:00:52.764959+00:00",
+      "status": "active"
+    }
+  ]
+}

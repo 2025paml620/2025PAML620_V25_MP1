@@ -1,0 +1,24 @@
+{
+  "run_id": "eval_20261205T063100_785b2655",
+  "created_at": "2026-12-05T01:01:00.196587+00:00",
+  "dataset_id": "RecallBot_V25_test_conversation",
+  "user_id": "customer_001",
+  "model": "openai/gpt-oss-20b",
+  "configurations": [
+    "no_rag",
+    "hybrid",
+    "hybrid_sem",
+    "hybrid_mem"
+  ],
+  "sessions": [
+    "A",
+    "B"
+  ],
+  "booking_writes_enabled": false,
+  "status": "session_partial",
+  "updated_at": "2026-12-05T11:26:41.944356+00:00",
+  "last_config": "hybrid_mem",
+  "last_session": "B",
+  "last_exit_code": 2,
+  "completed_at": "2026-12-05T11:26:41.944356+00:00"
+}

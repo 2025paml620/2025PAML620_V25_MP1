@@ -1,0 +1,26 @@
+# Secrets: API keys for Groq and Gemini
+.env
+.env.*
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Not for the repository
+.claude/
+.idea/
+.vscode/
+demo_run/
+video_build/
+backup_before_session_A_*/
+conversation_runs_backup_before_episode_fix/
+memory_backup_before_dataset/
+memory_backup_before_episode_fix/
+*.mp4
+*.webm
+*.wav
+MiniProject-1.pdf
+MP1_Surprise_Probes_24Nov2026.pdf
+benchmark_requirements.txt

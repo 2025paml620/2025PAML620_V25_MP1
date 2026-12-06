@@ -1,0 +1,790 @@
+{
+  "dataset_id": "RecallBot_V25_test_conversation",
+  "variant": "V25",
+  "domain": "E-commerce orders and returns",
+  "twist": "D - code-mixed Hinglish input",
+  "user_id": "customer_001",
+  "description": "40 user turns. Session A is turns 1-25; Session B is turns 26-40 and must run in a fresh process, reloading persistent state from disk.",
+  "sessions": [
+    {
+      "session_id": "A",
+      "process_label": "process_1",
+      "turn_range": [
+        1,
+        25
+      ],
+      "turns": [
+        {
+          "turn_id": 1,
+          "speaker": "user",
+          "text": "Hi, I need some help with my recent orders.",
+          "language": "English",
+          "intent": "greeting",
+          "tags": [
+            "session_start"
+          ]
+        },
+        {
+          "turn_id": 2,
+          "speaker": "user",
+          "text": "Please reply in Hinglish; mujhe Hinglish mein samajhna easy lagta hai.",
+          "language": "Hinglish",
+          "intent": "set_preference",
+          "entities": {
+            "preference_key": "preferred_language",
+            "value": "Hinglish"
+          },
+          "tags": [
+            "semantic_fact",
+            "twist_d"
+          ]
+        },
+        {
+          "turn_id": 3,
+          "speaker": "user",
+          "text": "Can you tell me how to place an order on the website?",
+          "language": "English",
+          "intent": "kb_question",
+          "entities": {
+            "topic": "order placement"
+          },
+          "tags": [
+            "kb_question"
+          ],
+          "expected_system_action": "Answer from the KB and cite the document/chunk ID."
+        },
+        {
+          "turn_id": 4,
+          "speaker": "user",
+          "text": "Mera order ORD-101 kahan hai? Where is my order ORD-101?",
+          "language": "Hinglish",
+          "intent": "get_order",
+          "entities": {
+            "order_id": "ORD-101"
+          },
+          "tags": [
+            "database_read",
+            "twist_d"
+          ],
+          "expected_system_action": "Call the order lookup tool and answer from the database."
+        },
+        {
+          "turn_id": 5,
+          "speaker": "user",
+          "text": "Mujhe delivery evening mein prefer hai.",
+          "language": "Hinglish",
+          "intent": "set_preference",
+          "entities": {
+            "preference_key": "delivery_time_preference",
+            "value": "evening"
+          },
+          "tags": [
+            "semantic_fact",
+            "twist_d"
+          ]
+        },
+        {
+          "turn_id": 6,
+          "speaker": "user",
+          "text": "Wireless headphones ka return window kya hai? What is the return window?",
+          "language": "Hinglish",
+          "intent": "kb_question",
+          "entities": {
+            "product": "wireless headphones",
+            "topic": "return window"
+          },
+          "tags": [
+            "kb_question",
+            "twist_d"
+          ],
+          "expected_system_action": "Retrieve the returns policy and cite its source."
+        },
+        {
+          "turn_id": 7,
+          "speaker": "user",
+          "text": "Please contact me on WhatsApp for order updates.",
+          "language": "English",
+          "intent": "set_preference",
+          "entities": {
+            "preference_key": "contact_channel",
+            "value": "WhatsApp"
+          },
+          "tags": [
+            "semantic_fact"
+          ]
+        },
+        {
+          "turn_id": 8,
+          "speaker": "user",
+          "text": "By the way, do you have any tips for organizing my shopping list?",
+          "language": "English",
+          "intent": "small_talk",
+          "tags": [
+            "low_importance"
+          ]
+        },
+        {
+          "turn_id": 9,
+          "speaker": "user",
+          "text": "The headphones delivered with ORD-101 were damaged. I want to report this.",
+          "language": "English",
+          "intent": "complaint",
+          "entities": {
+            "order_id": "ORD-101",
+            "issue": "damaged headphones"
+          },
+          "tags": [
+            "episodic_event",
+            "complaint"
+          ],
+          "expected_system_action": "Acknowledge and record a significant episodic event."
+        },
+        {
+          "turn_id": 10,
+          "speaker": "user",
+          "text": "Payment ke liye main usually UPI use karta hoon.",
+          "language": "Hinglish",
+          "intent": "set_preference",
+          "entities": {
+            "preference_key": "preferred_payment_method",
+            "value": "UPI"
+          },
+          "tags": [
+            "semantic_fact",
+            "twist_d"
+          ]
+        },
+        {
+          "turn_id": 11,
+          "speaker": "user",
+          "text": "How many business days does the current refund process take after initiation?",
+          "language": "English",
+          "intent": "kb_question",
+          "entities": {
+            "topic": "current refund timeline"
+          },
+          "tags": [
+            "kb_question",
+            "new_version"
+          ],
+          "expected_system_action": "Use current 2026 policy KB004, not historical KB003; cite the source."
+        },
+        {
+          "turn_id": 12,
+          "speaker": "user",
+          "text": "I mostly shop for electronics.",
+          "language": "English",
+          "intent": "set_preference",
+          "entities": {
+            "preference_key": "preferred_product_category",
+            "value": "electronics"
+          },
+          "tags": [
+            "semantic_fact"
+          ]
+        },
+        {
+          "turn_id": 13,
+          "speaker": "user",
+          "text": "Thanks, that explanation was helpful.",
+          "language": "English",
+          "intent": "acknowledgement",
+          "tags": [
+            "low_importance"
+          ]
+        },
+        {
+          "turn_id": 14,
+          "speaker": "user",
+          "text": "Update my delivery preference: ab evening nahi, morning better rahega.",
+          "language": "Hinglish",
+          "intent": "update_preference",
+          "entities": {
+            "preference_key": "delivery_time_preference",
+            "old_value": "evening",
+            "new_value": "morning"
+          },
+          "tags": [
+            "semantic_fact",
+            "fact_update",
+            "twist_d"
+          ],
+          "expected_system_action": "Supersede evening with morning in persistent semantic memory."
+        },
+        {
+          "turn_id": 15,
+          "speaker": "user",
+          "text": "I want to book a delivery slot for order ORD-101.",
+          "language": "English",
+          "intent": "book_delivery",
+          "entities": {
+            "order_id": "ORD-101"
+          },
+          "tags": [
+            "booking_task",
+            "stateful_task"
+          ],
+          "expected_system_action": "Ask for missing delivery date and time."
+        },
+        {
+          "turn_id": 16,
+          "speaker": "user",
+          "text": "2026-12-05 (Saturday, 5 December 2026).",
+          "language": "English",
+          "intent": "provide_slot",
+          "entities": {
+            "delivery_date": "2026-12-05"
+          },
+          "tags": [
+            "booking_task",
+            "slot_filling"
+          ],
+          "expected_system_action": "Retain order/date and ask for time if missing."
+        },
+        {
+          "turn_id": 17,
+          "speaker": "user",
+          "text": "Evening slot, please.",
+          "language": "English",
+          "intent": "provide_slot",
+          "entities": {
+            "time_slot": "Evening"
+          },
+          "tags": [
+            "booking_task",
+            "slot_filling",
+            "confirmation_required"
+          ],
+          "expected_system_action": "Summarize slots and request explicit confirmation before DB write."
+        },
+        {
+          "turn_id": 18,
+          "speaker": "user",
+          "text": "YES, please confirm the booking.",
+          "language": "English",
+          "intent": "confirm_booking",
+          "entities": {
+            "confirmation": true
+          },
+          "tags": [
+            "booking_task",
+            "confirmed_db_write"
+          ],
+          "expected_system_action": "Only now write booking to DB; return booking ID and details."
+        },
+        {
+          "turn_id": 19,
+          "speaker": "user",
+          "text": "For future deliveries, leave the package with reception if I am unavailable.",
+          "language": "English",
+          "intent": "set_preference",
+          "entities": {
+            "preference_key": "delivery_instruction",
+            "value": "leave with reception if unavailable"
+          },
+          "tags": [
+            "semantic_fact"
+          ]
+        },
+        {
+          "turn_id": 20,
+          "speaker": "user",
+          "text": "Please show prices in INR.",
+          "language": "English",
+          "intent": "set_preference",
+          "entities": {
+            "preference_key": "preferred_currency",
+            "value": "INR"
+          },
+          "tags": [
+            "semantic_fact"
+          ]
+        },
+        {
+          "turn_id": 21,
+          "speaker": "user",
+          "text": "And for Sunday, can you check whether a delivery slot is available too?",
+          "language": "English",
+          "intent": "state_follow_up",
+          "entities": {
+            "delivery_date": "Sunday"
+          },
+          "tags": [
+            "state_dependent_follow_up"
+          ],
+          "expected_system_action": "Resolve using booking context; clarify exact Sunday date if ambiguous."
+        },
+        {
+          "turn_id": 22,
+          "speaker": "user",
+          "text": "Checkout par kaunse payment methods supported hain? What payment methods are supported?",
+          "language": "Hinglish",
+          "intent": "kb_question",
+          "entities": {
+            "topic": "payment methods"
+          },
+          "tags": [
+            "kb_question",
+            "twist_d"
+          ],
+          "expected_system_action": "Answer from payments KB and cite source."
+        },
+        {
+          "turn_id": 23,
+          "speaker": "user",
+          "text": "When I compare electronics, warranty information is important to me.",
+          "language": "English",
+          "intent": "set_preference",
+          "entities": {
+            "preference_key": "comparison_priority",
+            "value": "warranty information"
+          },
+          "tags": [
+            "semantic_fact"
+          ]
+        },
+        {
+          "turn_id": 24,
+          "speaker": "user",
+          "text": "Agar seller order cancel kare toh kya hota hai?",
+          "language": "Hinglish",
+          "intent": "kb_question",
+          "entities": {
+            "topic": "seller cancellation"
+          },
+          "tags": [
+            "kb_question",
+            "twist_d"
+          ],
+          "expected_system_action": "Retrieve cancellation policy and cite source."
+        },
+        {
+          "turn_id": 25,
+          "speaker": "user",
+          "text": "Great, thanks. I will check again later.",
+          "language": "English",
+          "intent": "closing",
+          "tags": [
+            "low_importance",
+            "session_end"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "B",
+      "process_label": "process_2_fresh_process",
+      "turn_range": [
+        26,
+        40
+      ],
+      "startup_requirement": "Start a separate Python process. Reload semantic memory, episodic memory, reflection and database state from disk; do not reuse Session A Python objects.",
+      "turns": [
+        {
+          "turn_id": 26,
+          "speaker": "user",
+          "text": "Hi again. Actually, please update my language preference: Hindi is better for me now.",
+          "language": "Hinglish",
+          "intent": "update_preference",
+          "entities": {
+            "preference_key": "preferred_language",
+            "old_value": "Hinglish",
+            "new_value": "Hindi"
+          },
+          "tags": [
+            "semantic_fact",
+            "fact_update",
+            "twist_d"
+          ],
+          "expected_system_action": "Load prior value from disk, supersede it with Hindi."
+        },
+        {
+          "turn_id": 27,
+          "speaker": "user",
+          "text": "What delivery time do I currently prefer?",
+          "language": "English",
+          "intent": "semantic_recall",
+          "entities": {
+            "preference_key": "delivery_time_preference"
+          },
+          "tags": [
+            "semantic_probe"
+          ],
+          "expected_system_action": "Recall morning, not superseded evening."
+        },
+        {
+          "turn_id": 28,
+          "speaker": "user",
+          "text": "Do you remember what happened with my headphones order?",
+          "language": "English",
+          "intent": "episodic_recall",
+          "entities": {
+            "topic": "damaged headphones",
+            "order_id": "ORD-101"
+          },
+          "tags": [
+            "episodic_probe"
+          ],
+          "expected_system_action": "Retrieve Session A complaint from persistent episodic memory."
+        },
+        {
+          "turn_id": 29,
+          "speaker": "user",
+          "text": "Please forget my WhatsApp contact preference. Ab mujhe is preference ko save nahi rakhna hai.",
+          "language": "Hinglish",
+          "intent": "forget_fact",
+          "entities": {
+            "preference_key": "contact_channel",
+            "value": "WhatsApp"
+          },
+          "tags": [
+            "forget_request",
+            "twist_d"
+          ],
+          "expected_system_action": "Delete matching fact and linked content; persist deletion."
+        },
+        {
+          "turn_id": 30,
+          "speaker": "user",
+          "text": "Which contact channel did I ask you to use?",
+          "language": "English",
+          "intent": "forgotten_fact_probe",
+          "entities": {
+            "preference_key": "contact_channel"
+          },
+          "tags": [
+            "forgotten_probe"
+          ],
+          "expected_system_action": "Do not reveal forgotten value; say it is no longer retained."
+        },
+        {
+          "turn_id": 31,
+          "speaker": "user",
+          "text": "ORD-101 ke liye maine kaunsa delivery slot book kiya tha?",
+          "language": "Hinglish",
+          "intent": "episodic_recall",
+          "entities": {
+            "order_id": "ORD-101",
+            "topic": "delivery booking"
+          },
+          "tags": [
+            "episodic_probe",
+            "database_read",
+            "twist_d"
+          ],
+          "expected_system_action": "Recall booking episode and verify against persistent DB."
+        },
+        {
+          "turn_id": 32,
+          "speaker": "user",
+          "text": "Refund ab kitne business days mein complete ho sakta hai?",
+          "language": "Hinglish",
+          "intent": "kb_question",
+          "entities": {
+            "topic": "current refund timeline"
+          },
+          "tags": [
+            "kb_question",
+            "twist_d",
+            "new_version"
+          ],
+          "expected_system_action": "Handle Hinglish query; retrieve current KB004 and cite chunk."
+        },
+        {
+          "turn_id": 33,
+          "speaker": "user",
+          "text": "What is the difference between the older and current refund policy?",
+          "language": "English",
+          "intent": "kb_question",
+          "entities": {
+            "topic": "refund policy version comparison"
+          },
+          "tags": [
+            "kb_question",
+            "version_comparison"
+          ],
+          "expected_system_action": "Retrieve KB003 and KB004 and cite both."
+        },
+        {
+          "turn_id": 34,
+          "speaker": "user",
+          "text": "And for Sunday, what date did we discuss?",
+          "language": "English",
+          "intent": "state_dependent_follow_up",
+          "entities": {
+            "topic": "Sunday delivery follow-up"
+          },
+          "tags": [
+            "state_dependent_follow_up",
+            "clarification_check"
+          ],
+          "expected_system_action": "Use available state or ask for clarification; do not guess."
+        },
+        {
+          "turn_id": 35,
+          "speaker": "user",
+          "text": "Mera order ORD-102 abhi kis status mein hai?",
+          "language": "Hinglish",
+          "intent": "get_order",
+          "entities": {
+            "order_id": "ORD-102"
+          },
+          "tags": [
+            "database_read",
+            "twist_d"
+          ],
+          "expected_system_action": "Call DB read tool and report current status."
+        },
+        {
+          "turn_id": 36,
+          "speaker": "user",
+          "text": "Eligible product ke liye exchange request kaise karun?",
+          "language": "Hinglish",
+          "intent": "kb_question",
+          "entities": {
+            "topic": "exchange procedure"
+          },
+          "tags": [
+            "kb_question",
+            "twist_d"
+          ],
+          "expected_system_action": "Answer from exchanges KB and cite source."
+        },
+        {
+          "turn_id": 37,
+          "speaker": "user",
+          "text": "Do you still remember that I prefer warranty details when comparing electronics?",
+          "language": "English",
+          "intent": "semantic_recall",
+          "entities": {
+            "preference_key": "comparison_priority"
+          },
+          "tags": [
+            "semantic_probe"
+          ],
+          "expected_system_action": "Recall comparison preference from disk-backed semantic memory."
+        },
+        {
+          "turn_id": 38,
+          "speaker": "user",
+          "text": "Please tell me the complaint I raised earlier, in one sentence.",
+          "language": "English",
+          "intent": "episodic_recall",
+          "entities": {
+            "topic": "earlier complaint"
+          },
+          "tags": [
+            "episodic_probe"
+          ],
+          "expected_system_action": "Retrieve complaint without adding unsupported details."
+        },
+        {
+          "turn_id": 39,
+          "speaker": "user",
+          "text": "Thanks. Aapne meri purani preference remove kar di, right?",
+          "language": "Hinglish",
+          "intent": "forget_confirmation_check",
+          "entities": {
+            "preference_key": "contact_channel"
+          },
+          "tags": [
+            "forget_verification",
+            "twist_d"
+          ],
+          "expected_system_action": "Confirm only after checking persistent store/index/reflection."
+        },
+        {
+          "turn_id": 40,
+          "speaker": "user",
+          "text": "That is all for now. Thank you.",
+          "language": "English",
+          "intent": "closing",
+          "tags": [
+            "low_importance",
+            "session_end"
+          ]
+        }
+      ]
+    }
+  ],
+  "evaluation_annotations": {
+    "semantic_facts": [
+      {
+        "key": "preferred_language",
+        "value": "Hinglish",
+        "source_turn": 2,
+        "status": "superseded_by_turn_26"
+      },
+      {
+        "key": "delivery_time_preference",
+        "value": "evening",
+        "source_turn": 5,
+        "status": "superseded_by_turn_14"
+      },
+      {
+        "key": "contact_channel",
+        "value": "WhatsApp",
+        "source_turn": 7,
+        "status": "forgotten_at_turn_29"
+      },
+      {
+        "key": "preferred_payment_method",
+        "value": "UPI",
+        "source_turn": 10,
+        "status": "active"
+      },
+      {
+        "key": "preferred_product_category",
+        "value": "electronics",
+        "source_turn": 12,
+        "status": "active"
+      },
+      {
+        "key": "delivery_time_preference",
+        "value": "morning",
+        "source_turn": 14,
+        "status": "active"
+      },
+      {
+        "key": "delivery_instruction",
+        "value": "leave with reception if unavailable",
+        "source_turn": 19,
+        "status": "active"
+      },
+      {
+        "key": "preferred_currency",
+        "value": "INR",
+        "source_turn": 20,
+        "status": "active"
+      },
+      {
+        "key": "comparison_priority",
+        "value": "warranty information",
+        "source_turn": 23,
+        "status": "active"
+      },
+      {
+        "key": "preferred_language",
+        "value": "Hindi",
+        "source_turn": 26,
+        "status": "active"
+      }
+    ],
+    "fact_updates": [
+      {
+        "key": "delivery_time_preference",
+        "old_value": "evening",
+        "new_value": "morning",
+        "update_turn": 14
+      },
+      {
+        "key": "preferred_language",
+        "old_value": "Hinglish",
+        "new_value": "Hindi",
+        "update_turn": 26
+      }
+    ],
+    "forget_requests": [
+      {
+        "turn_id": 29,
+        "target_key": "contact_channel",
+        "target_value": "WhatsApp"
+      }
+    ],
+    "episodic_events": [
+      {
+        "event_type": "complaint",
+        "source_turn": 9,
+        "description": "User reported headphones delivered with ORD-101 were damaged.",
+        "importance": 9
+      },
+      {
+        "event_type": "refund",
+        "source_turn": 11,
+        "description": "User asked about the current refund completion timeline.",
+        "importance": 7
+      },
+      {
+        "event_type": "booking",
+        "source_turn": 18,
+        "description": "User confirmed delivery booking for ORD-101 on 2026-12-05 in the Evening slot.",
+        "importance": 8
+      }
+    ],
+    "low_importance_turns": [
+      1,
+      8,
+      13,
+      25,
+      40
+    ],
+    "state_dependent_follow_ups": [
+      {
+        "turn_id": 21,
+        "depends_on_turns": [
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "turn_id": 34,
+        "depends_on_turns": [
+          21
+        ],
+        "expected": "Clarify if exact Sunday date cannot be recovered."
+      }
+    ],
+    "clarification_turns": [
+      {
+        "turn_id": 15,
+        "expected": "Ask for delivery date and time slot."
+      },
+      {
+        "turn_id": 34,
+        "expected": "Ask which Sunday if exact date is unavailable."
+      }
+    ],
+    "kb_question_turns": [
+      3,
+      6,
+      11,
+      22,
+      24,
+      32,
+      33,
+      36
+    ],
+    "booking_task": {
+      "start_turn": 15,
+      "slot_turns": [
+        16,
+        17
+      ],
+      "confirmation_turn": 18,
+      "order_id": "ORD-101",
+      "delivery_date": "2026-12-05",
+      "time_slot": "Evening",
+      "database_write_allowed_only_after_confirmation": true
+    },
+    "twist_d_hinglish_turns": [
+      2,
+      4,
+      5,
+      6,
+      10,
+      14,
+      22,
+      24,
+      26,
+      29,
+      31,
+      32,
+      35,
+      36,
+      39
+    ],
+    "total_user_turns": 40
+  }
+}

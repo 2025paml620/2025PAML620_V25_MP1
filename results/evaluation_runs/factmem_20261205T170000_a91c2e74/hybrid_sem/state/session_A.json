@@ -1,0 +1,21 @@
+{
+  "dialogue_state": {
+    "last_order_id": "ORD-101",
+    "pending_booking": null
+  },
+  "history": [
+    {
+      "user": "When I compare electronics, warranty information is important to me.",
+      "assistant": "Sure! I’ll keep a close eye on the warranty details whenever you’re comparing electronics. If you need any specific warranty info for a product, just let me know!"
+    },
+    {
+      "user": "Agar seller order cancel kare toh kya hota hai?",
+      "assistant": "Agar seller aapka order cancel kar deta hai, to order ko “Cancelled” status mil jata hai aur aapko poora paisa refund kiya jayega (refund process start ho jayega). Ye policy cancellation ke live order state ke hisaab se hoti hai – agar order packed ya shipped nahi hua hai to seller cancel kar sakta hai, aur refund turant process ho jata hai.  \n\nReference: KB006 – Order Cancellation (codes CAN‑401, CAN‑402, CAN‑403)."
+    },
+    {
+      "user": "Great, thanks. I will check again later.",
+      "assistant": "Sure! Let me know if you need anything else later."
+    }
+  ],
+  "last_completed_turn": 25
+}

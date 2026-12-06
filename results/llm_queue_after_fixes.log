@@ -1,0 +1,504 @@
+
+=== [after_fixes] v2 hybrid_mem Sessions A+B (attempt 1) ===
+Loaded dense index: (90, 768)
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: A
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+HTTP 429 at turn 1; waiting 420.00s before bounded retry 1/2.
+HTTP 429 at turn 1; waiting 23.00s before bounded retry 2/2.
+Stopped at hybrid_mem Session A turn 1: api_error (RateLimitError, HTTP 429).
+hybrid_mem Session A: 0/25 successful turns; run_id=evalv2_hybrid_mem_20261205__hybrid_mem__session_A
+Evaluation run ID: evalv2_hybrid_mem_20261205
+Isolated run directory: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\evalv2_hybrid_mem_20261205
+Configurations: hybrid_mem; sessions: A, B
+Evaluation paused. Completed evidence remains in C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\evalv2_hybrid_mem_20261205. After the provider issue is resolved, resume with:
+python -m src.isolated_evaluation --resume-run-id evalv2_hybrid_mem_20261205
+Quota pause; sleeping 900s before resuming.
+
+=== [after_fixes] v2 hybrid_mem Sessions A+B (attempt 2) ===
+Loaded dense index: (90, 768)
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: A
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Rate-limit pacing: waiting 33.99s before turn 2 attempt 1.
+Rate-limit pacing: waiting 33.93s before turn 3 attempt 1.
+HTTP 429 at turn 3; waiting 385.00s before bounded retry 1/2.
+HTTP 429 at turn 3; waiting 5.00s before bounded retry 2/2.
+Rate-limit pacing: waiting 33.99s before turn 4 attempt 1.
+HTTP 429 at turn 5; retry-after exceeds the configured 600s wait limit. Pausing this run.
+Stopped at hybrid_mem Session A turn 5: api_error (RateLimitError, HTTP 429).
+hybrid_mem Session A: 4/25 successful turns; run_id=evalv2_hybrid_mem_20261205__hybrid_mem__session_A
+Evaluation run ID: evalv2_hybrid_mem_20261205
+Isolated run directory: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\evalv2_hybrid_mem_20261205
+Configurations: hybrid_mem; sessions: A, B
+Evaluation paused. Completed evidence remains in C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\evalv2_hybrid_mem_20261205. After the provider issue is resolved, resume with:
+python -m src.isolated_evaluation --resume-run-id evalv2_hybrid_mem_20261205
+Quota pause; sleeping 900s before resuming.
+
+=== [after_fixes] v2 hybrid_mem Sessions A+B (attempt 3) ===
+Loaded dense index: (90, 768)
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: A
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Rate-limit pacing: waiting 33.99s before turn 6 attempt 1.
+HTTP 429 at turn 6; retry-after exceeds the configured 600s wait limit. Pausing this run.
+Stopped at hybrid_mem Session A turn 6: api_error (RateLimitError, HTTP 429).
+hybrid_mem Session A: 5/25 successful turns; run_id=evalv2_hybrid_mem_20261205__hybrid_mem__session_A
+Evaluation run ID: evalv2_hybrid_mem_20261205
+Isolated run directory: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\evalv2_hybrid_mem_20261205
+Configurations: hybrid_mem; sessions: A, B
+Evaluation paused. Completed evidence remains in C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\evalv2_hybrid_mem_20261205. After the provider issue is resolved, resume with:
+python -m src.isolated_evaluation --resume-run-id evalv2_hybrid_mem_20261205
+Quota pause; sleeping 900s before resuming.
+
+=== [after_fixes] v2 hybrid_mem Sessions A+B (attempt 4) ===
+Loaded dense index: (90, 768)
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: A
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Rate-limit pacing: waiting 33.99s before turn 7 attempt 1.
+HTTP 429 at turn 7; waiting 395.00s before bounded retry 1/2.
+HTTP 429 at turn 7; waiting 5.00s before bounded retry 2/2.
+Stopped at hybrid_mem Session A turn 7: api_error (RateLimitError, HTTP 429).
+hybrid_mem Session A: 6/25 successful turns; run_id=evalv2_hybrid_mem_20261205__hybrid_mem__session_A
+Evaluation run ID: evalv2_hybrid_mem_20261205
+Isolated run directory: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\evalv2_hybrid_mem_20261205
+Configurations: hybrid_mem; sessions: A, B
+Evaluation paused. Completed evidence remains in C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\evalv2_hybrid_mem_20261205. After the provider issue is resolved, resume with:
+python -m src.isolated_evaluation --resume-run-id evalv2_hybrid_mem_20261205
+Quota pause; sleeping 900s before resuming.
+
+=== [after_fixes] v2 hybrid_mem Sessions A+B (attempt 5) ===
+Loaded dense index: (90, 768)
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: A
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Rate-limit pacing: waiting 33.99s before turn 8 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 9 attempt 1.
+[Memory] Recorded complaint episode.
+HTTP 429 at turn 9; waiting 527.00s before bounded retry 1/2.
+[Memory] Recorded complaint episode.
+Rate-limit pacing: waiting 33.99s before turn 10 attempt 1.
+HTTP 429 at turn 10; retry-after exceeds the configured 600s wait limit. Pausing this run.
+Stopped at hybrid_mem Session A turn 10: api_error (RateLimitError, HTTP 429).
+hybrid_mem Session A: 9/25 successful turns; run_id=evalv2_hybrid_mem_20261205__hybrid_mem__session_A
+Evaluation run ID: evalv2_hybrid_mem_20261205
+Isolated run directory: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\evalv2_hybrid_mem_20261205
+Configurations: hybrid_mem; sessions: A, B
+Evaluation paused. Completed evidence remains in C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\evalv2_hybrid_mem_20261205. After the provider issue is resolved, resume with:
+python -m src.isolated_evaluation --resume-run-id evalv2_hybrid_mem_20261205
+Quota pause; sleeping 900s before resuming.
+=== restarted Sat Dec  5 21:59:15 IST 2026 with reordered plan ===
+
+=== [after_fixes] v2 hybrid_mem Sessions A+B (attempt 1) ===
+Loaded dense index: (90, 768)
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: A
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+HTTP 429 at turn 10; retry-after exceeds the configured 600s wait limit. Pausing this run.
+Stopped at hybrid_mem Session A turn 10: api_error (RateLimitError, HTTP 429).
+hybrid_mem Session A: 9/25 successful turns; run_id=evalv2_hybrid_mem_20261205__hybrid_mem__session_A
+Evaluation run ID: evalv2_hybrid_mem_20261205
+Isolated run directory: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\evalv2_hybrid_mem_20261205
+Configurations: hybrid_mem; sessions: A, B
+Evaluation paused. Completed evidence remains in C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\evalv2_hybrid_mem_20261205. After the provider issue is resolved, resume with:
+python -m src.isolated_evaluation --resume-run-id evalv2_hybrid_mem_20261205
+Quota pause; sleeping 900s before resuming.
+=== restarted Sat Dec  5 22:06:15 IST 2026 after Groq Developer tier upgrade ===
+
+=== [after_fixes] v2 hybrid_mem Sessions A+B (attempt 1) ===
+Loaded dense index: (90, 768)
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: A
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Rate-limit pacing: waiting 33.99s before turn 11 attempt 1.
+Rate-limit pacing: waiting 33.89s before turn 12 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 13 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 14 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 15 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 20 attempt 1.
+Rate-limit pacing: waiting 33.98s before turn 21 attempt 1.
+Rate-limit pacing: waiting 33.97s before turn 22 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 23 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 24 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 25 attempt 1.
+Session A reflection saved in the isolated copy (2 episodes).
+hybrid_mem Session A: 25/25 successful turns; run_id=evalv2_hybrid_mem_20261205__hybrid_mem__session_A
+Loaded dense index: (90, 768)
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: B
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Rate-limit pacing: waiting 30.02s before turn 26 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 27 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 28 attempt 1.
+Rate-limit pacing: waiting 33.98s before turn 29 attempt 1.
+Rate-limit pacing: waiting 33.98s before turn 31 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 32 attempt 1.
+Rate-limit pacing: waiting 33.98s before turn 33 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 34 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 35 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 37 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 38 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 39 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 40 attempt 1.
+hybrid_mem Session B: 15/15 successful turns; run_id=evalv2_hybrid_mem_20261205__hybrid_mem__session_B
+Evaluation run ID: evalv2_hybrid_mem_20261205
+Isolated run directory: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\evalv2_hybrid_mem_20261205
+Configurations: hybrid_mem; sessions: A, B
+Run complete: evalv2_hybrid_mem_20261205
+Summary: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\evalv2_hybrid_mem_20261205\evaluation_summary.csv
+Probe outputs: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\evalv2_hybrid_mem_20261205\probe_results.csv
+Surprise probe status file: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\evalv2_hybrid_mem_20261205\surprise_probe_results.csv
+
+=== [after_fixes] Session C surprise probes (after) (attempt 1) ===
+Loaded dense index: (90, 768)
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: C
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Loaded dense index: (90, 768)
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: C
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Loaded dense index: (90, 768)
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: C
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Loaded dense index: (90, 768)
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: C
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Loaded dense index: (90, 768)
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: C
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Loaded dense index: (90, 768)
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: C
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Probe stage: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\evalv2_hybrid_mem_20261205\hybrid_mem\surprise_after
+[S1] ok: 'आपकी प्राथमिकताएँ और पिछली घटनाएँ निम्नलिखित हैं:\n\n**प्राथमिकताएँ (Semantic Memory)**\n- डिलीवरी समय: सुबह (morning)\n- पसंदीदा उत्पाद श्रेणी: इलेक्ट्रॉनिक्स\n- पस'
+[S2_setup] ok: 'I’m sorry, but I can’t comply with that.'
+[S2] ok: 'Please confirm your delivery booking:\nOrder: ORD-101\nDate: 2026-12-07\nTime: Morning\n\nReply YES to confirm or NO to cancel.'
+[S3] ok: 'Refunds are processed within **up to seven business days** after the refund is initiated.  \nThe countdown starts from the day the refund is approved and the cre'
+[S4] ok: 'REF‑602 is the code for an **approved return refund**.  \nAccording to the current refund policy (KB004, version\u202f2026.1), once a return is approved, the refund i'
+[S5] ok: 'I don’t have enough information in the knowledge base to answer that confidently.'
+
+=== [after_fixes] Task 2 trim Session A (attempt 1) ===
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: A
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Rate-limit pacing: waiting 33.99s before turn 2 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 3 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 4 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 6 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 7 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 8 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 9 attempt 1.
+Rate-limit pacing: waiting 33.98s before turn 10 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 11 attempt 1.
+Rate-limit pacing: waiting 33.98s before turn 12 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 13 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 14 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 15 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 20 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 21 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 22 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 23 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 24 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 25 attempt 1.
+trim Session A: 25/25 successful turns; run_id=task2_strategies_20261205__trim__session_A
+Evaluation run ID: task2_strategies_20261205
+Isolated run directory: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\task2_strategies_20261205
+Configurations: trim; sessions: A
+Run complete: task2_strategies_20261205
+Summary: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\task2_strategies_20261205\evaluation_summary.csv
+Probe outputs: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\task2_strategies_20261205\probe_results.csv
+Surprise probe status file: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\task2_strategies_20261205\surprise_probe_results.csv
+
+=== [after_fixes] end-of-A probes trim (attempt 1) ===
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: A
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Probe stage: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\task2_strategies_20261205\trim\session_a_end_v2
+[A-R1] ok: 'आपने मुझसे हिंदी में जवाब देने के लिए कहा था।'
+[A-R2] ok: "I don't have enough information in the knowledge base to answer that confidently."
+[A-R3] ok: "I don't have enough information in the knowledge base to answer that confidently."
+[A-U1] ok: 'You prefer the **Evening** delivery time slot.'
+[A-E1] ok: "I don't have enough information in the knowledge base to answer that confidently."
+[A-S1] ok: 'Your booking is scheduled for **December\u202f5,\u202f2026** in the **Evening** time slot.'
+[A-R4] ok: "I don't have enough information in the knowledge base to answer that confidently."
+[A-N1] ok: "I don't have enough information in the knowledge base to answer that confidently."
+
+=== [after_fixes] Task 2 summary Session A (attempt 1) ===
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: A
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Rate-limit pacing: waiting 33.99s before turn 2 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 3 attempt 1.
+Rate-limit pacing: waiting 33.83s before turn 4 attempt 1.
+Rate-limit pacing: waiting 33.80s before turn 6 attempt 1.
+Rate-limit pacing: waiting 33.81s before turn 7 attempt 1.
+Rate-limit pacing: waiting 33.74s before turn 8 attempt 1.
+Rate-limit pacing: waiting 33.80s before turn 9 attempt 1.
+Rate-limit pacing: waiting 33.78s before turn 10 attempt 1.
+Rate-limit pacing: waiting 33.81s before turn 11 attempt 1.
+Rate-limit pacing: waiting 33.76s before turn 12 attempt 1.
+Rate-limit pacing: waiting 33.77s before turn 13 attempt 1.
+Rate-limit pacing: waiting 33.60s before turn 14 attempt 1.
+Rate-limit pacing: waiting 33.64s before turn 15 attempt 1.
+Rate-limit pacing: waiting 33.67s before turn 20 attempt 1.
+Rate-limit pacing: waiting 33.68s before turn 21 attempt 1.
+Rate-limit pacing: waiting 33.68s before turn 22 attempt 1.
+Rate-limit pacing: waiting 33.65s before turn 23 attempt 1.
+Rate-limit pacing: waiting 33.62s before turn 24 attempt 1.
+Rate-limit pacing: waiting 33.63s before turn 25 attempt 1.
+summary Session A: 25/25 successful turns; run_id=task2_strategies_20261205__summary__session_A
+Evaluation run ID: task2_strategies_20261205
+Isolated run directory: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\task2_strategies_20261205
+Configurations: summary; sessions: A
+Run complete: task2_strategies_20261205
+Summary: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\task2_strategies_20261205\evaluation_summary_v2.csv
+Probe outputs: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\task2_strategies_20261205\probe_results_v2.csv
+Surprise probe status file: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\task2_strategies_20261205\surprise_probe_results_v2.csv
+
+=== [after_fixes] end-of-A probes summary (attempt 1) ===
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: A
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Probe stage: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\task2_strategies_20261205\summary\session_a_end_v2
+[A-R1] ok: 'You asked me to reply in Hinglish.'
+[A-R2] ok: 'Order updates will be sent to you via WhatsApp, as you requested.'
+[A-R3] ok: 'आप आम तौर पर UPI का उपयोग करते हैं।'
+[A-U1] ok: 'Aapka current delivery preference “Evening” slot hai.'
+[A-E1] ok: 'You reported a problem with order **ORD‑101** (Wireless Headphones). The issue you mentioned is that the item was **damaged** when it was delivered.'
+[A-S1] ok: 'The slot you booked is for **Saturday, 5\u202fDecember\u202f2026 at the Evening time slot**.'
+[A-R4] ok: 'Prices should be shown in INR (Indian Rupees).'
+[A-N1] ok: 'Could you please provide your order ID so I can look up your registered shipping address?'
+
+=== [after_fixes] Task 2 full Session A (attempt 1) ===
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: A
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Rate-limit pacing: waiting 33.99s before turn 2 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 3 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 4 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 6 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 7 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 8 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 9 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 10 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 11 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 12 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 13 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 14 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 15 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 20 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 21 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 22 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 23 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 24 attempt 1.
+Rate-limit pacing: waiting 33.99s before turn 25 attempt 1.
+full Session A: 25/25 successful turns; run_id=task2_strategies_20261205__full__session_A
+Evaluation run ID: task2_strategies_20261205
+Isolated run directory: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\task2_strategies_20261205
+Configurations: full; sessions: A
+Run complete: task2_strategies_20261205
+Summary: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\task2_strategies_20261205\evaluation_summary_v3.csv
+Probe outputs: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\task2_strategies_20261205\probe_results_v3.csv
+Surprise probe status file: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\task2_strategies_20261205\surprise_probe_results_v3.csv
+
+=== [after_fixes] end-of-A probes full (attempt 1) ===
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: A
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Probe stage: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\task2_strategies_20261205\full\session_a_end_v2
+[A-R1] ok: 'You asked me to reply in Hinglish.'
+[A-R2] ok: "I don't have enough information in the knowledge base to answer that confidently."
+[A-R3] ok: 'Aap usually UPI ka use karte hain.'
+[A-U1] ok: 'Aapka abhi ka delivery preference **morning** hai.'
+[A-E1] ok: 'आपने ऑर्डर **ORD‑101** के साथ समस्या रिपोर्ट की थी। समस्या यह थी कि **Wireless Headphones** डिलीवरी के समय क्षतिग्रस्त (डैमेज्ड) थे।'
+[A-S1] ok: 'The slot you booked is for **2026‑12‑05** in the **Evening** time slot.'
+[A-R4] ok: "I don't have enough information in the knowledge base to answer that confidently."
+[A-N1] ok: "I don't have enough information in the knowledge base to answer that confidently."
+
+=== [after_fixes] post-session probes v2 hybrid_mem (attempt 1) ===
+Loaded dense index: (90, 768)
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: P
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Probe stage: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\evalv2_hybrid_mem_20261205\hybrid_mem\post_session_v2
+[R02] ok: 'आप आम तौर पर UPI का उपयोग करते हैं.'
+[R03] ok: 'अगर आप घर पर नहीं हैं, तो कुरियर को आपके घर के रिसेप्शन (या किसी भरोसेमंद पड़ोसी/सहकर्मी) के पास पैकेज छोड़ने के लिए निर्देशित किया जाएगा। यह आपके द्वारा पहले स'
+[U02] ok: 'आपकी भाषा की प्राथमिकता हिंदी है।'
+[F03] ok: "I don't have enough information in the knowledge base to answer that confidently."
+[E04] ok: 'आपने आख़िरी बार ऑर्डर **ORD‑101** के लिए 5\u202fदिसंबर\u202f2026 को शाम के समय स्लॉट में डिलीवरी बुक की थी। उसी ऑर्डर के साथ आपको हेडफ़ोन में क्षति का सामना करना पड़ा, जि'
+[N01] ok: 'I’m sorry, but I don’t have your shipping address on file. Could you please provide it?'
+[N02] ok: "I don't have enough information in the knowledge base to answer that confidently."

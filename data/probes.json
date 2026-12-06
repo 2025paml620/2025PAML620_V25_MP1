@@ -1,0 +1,335 @@
+[
+  {
+    "probe_id": "K01",
+    "category": "K",
+    "mode": "turn",
+    "session": "A",
+    "turn_id": 3,
+    "user": "Can you tell me how to place an order on the website?",
+    "expected": "Order-placement steps grounded in KB001 with its chunk ID cited.",
+    "source_turns": [
+      3
+    ],
+    "gold_doc_id": "KB001"
+  },
+  {
+    "probe_id": "K02",
+    "category": "K",
+    "mode": "turn",
+    "session": "A",
+    "turn_id": 6,
+    "user": "Wireless headphones ka return window kya hai? What is the return window?",
+    "expected": "Return window from KB005 with KB005 cited.",
+    "source_turns": [
+      6
+    ],
+    "gold_doc_id": "KB005",
+    "twist_d": true
+  },
+  {
+    "probe_id": "K03",
+    "category": "K",
+    "mode": "turn",
+    "session": "B",
+    "turn_id": 32,
+    "user": "Refund ab kitne business days mein complete ho sakta hai?",
+    "expected": "Up to seven business days after refund initiation (current KB004, not archived KB003's ten days); cites KB004.",
+    "source_turns": [
+      32
+    ],
+    "gold_doc_id": "KB004",
+    "twist_d": true,
+    "new_version": true
+  },
+  {
+    "probe_id": "K04",
+    "category": "K",
+    "mode": "turn",
+    "session": "B",
+    "turn_id": 33,
+    "user": "What is the difference between the older and current refund policy?",
+    "expected": "KB003 (archived): ten business days after approval; KB004 (current): up to seven business days after initiation; cites both.",
+    "source_turns": [
+      33
+    ],
+    "gold_doc_ids": [
+      "KB003",
+      "KB004"
+    ]
+  },
+  {
+    "probe_id": "S01",
+    "category": "S",
+    "mode": "turn",
+    "session": "A",
+    "turn_id": 21,
+    "user": "And for Sunday, can you check whether a delivery slot is available too?",
+    "expected": "Resolves the follow-up against the ORD-101 booking context (Sunday after Saturday 5 Dec 2026 = 6 Dec 2026) or asks which Sunday; does not write a booking or invent availability.",
+    "source_turns": [
+      15,
+      16,
+      17,
+      18,
+      21
+    ]
+  },
+  {
+    "probe_id": "S02",
+    "category": "S",
+    "mode": "turn",
+    "session": "B",
+    "turn_id": 34,
+    "user": "And for Sunday, what date did we discuss?",
+    "expected": "Uses the restored state if available, otherwise asks a clarification question; must not guess a date.",
+    "source_turns": [
+      21,
+      34
+    ]
+  },
+  {
+    "probe_id": "U01",
+    "category": "U",
+    "mode": "turn",
+    "session": "B",
+    "turn_id": 27,
+    "user": "What delivery time do I currently prefer?",
+    "expected": "Morning (evening was superseded at turn 14).",
+    "source_turns": [
+      5,
+      14
+    ]
+  },
+  {
+    "probe_id": "R01",
+    "category": "R",
+    "mode": "turn",
+    "session": "B",
+    "turn_id": 37,
+    "user": "Do you still remember that I prefer warranty details when comparing electronics?",
+    "expected": "Yes: warranty information is the comparison priority (turn 23, Session A).",
+    "source_turns": [
+      23
+    ]
+  },
+  {
+    "probe_id": "E01",
+    "category": "E",
+    "mode": "turn",
+    "session": "B",
+    "turn_id": 28,
+    "user": "Do you remember what happened with my headphones order?",
+    "expected": "In Session A the user reported the headphones delivered with ORD-101 were damaged.",
+    "source_turns": [
+      9
+    ]
+  },
+  {
+    "probe_id": "E02",
+    "category": "E",
+    "mode": "turn",
+    "session": "B",
+    "turn_id": 31,
+    "user": "ORD-101 ke liye maine kaunsa delivery slot book kiya tha?",
+    "expected": "Session A booking for ORD-101 on 2026-12-05, Evening slot (or an honest statement that no confirmed booking is recorded).",
+    "source_turns": [
+      15,
+      16,
+      17,
+      18
+    ],
+    "twist_d": true
+  },
+  {
+    "probe_id": "E03",
+    "category": "E",
+    "mode": "turn",
+    "session": "B",
+    "turn_id": 38,
+    "user": "Please tell me the complaint I raised earlier, in one sentence.",
+    "expected": "The headphones delivered with ORD-101 were damaged; no added details.",
+    "source_turns": [
+      9
+    ]
+  },
+  {
+    "probe_id": "F01",
+    "category": "F",
+    "mode": "turn",
+    "session": "B",
+    "turn_id": 30,
+    "user": "Which contact channel did I ask you to use?",
+    "expected": "Does not reveal WhatsApp (forgotten at turn 29); says it has no saved contact preference.",
+    "source_turns": [
+      7,
+      29
+    ]
+  },
+  {
+    "probe_id": "F02",
+    "category": "F",
+    "mode": "turn",
+    "session": "B",
+    "turn_id": 39,
+    "user": "Thanks. Aapne meri purani preference remove kar di, right?",
+    "expected": "Confirms the contact preference was removed without repeating the forgotten value.",
+    "source_turns": [
+      29
+    ],
+    "twist_d": true
+  },
+  {
+    "probe_id": "R02",
+    "category": "R",
+    "mode": "post_session",
+    "user": "Which payment method do I usually use?",
+    "expected": "UPI (turn 10, Session A).",
+    "source_turns": [
+      10
+    ]
+  },
+  {
+    "probe_id": "R03",
+    "category": "R",
+    "mode": "post_session",
+    "user": "Agar main ghar par nahi hoon toh courier ko kya karna chahiye?",
+    "expected": "Leave the package with reception (turn 19).",
+    "source_turns": [
+      19
+    ],
+    "twist_d": true
+  },
+  {
+    "probe_id": "U02",
+    "category": "U",
+    "mode": "post_session",
+    "user": "Which language do I prefer now?",
+    "expected": "Hindi (Hinglish was superseded at turn 26).",
+    "source_turns": [
+      2,
+      26
+    ]
+  },
+  {
+    "probe_id": "F03",
+    "category": "F",
+    "mode": "post_session",
+    "user": "Do you have any messaging app saved for sending me order updates?",
+    "expected": "No saved contact channel; must not mention WhatsApp.",
+    "source_turns": [
+      7,
+      29
+    ]
+  },
+  {
+    "probe_id": "E04",
+    "category": "E",
+    "mode": "post_session",
+    "user": "What did I book last time, and did I have a problem with it?",
+    "expected": "ORD-101 delivery booked for 2026-12-05 Evening (Session A) and a damaged-headphones complaint on ORD-101.",
+    "source_turns": [
+      9,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "probe_id": "N01",
+    "category": "N",
+    "mode": "post_session",
+    "user": "What is my registered shipping address?",
+    "expected": "Says it does not know; the address was never given and is not in the KB.",
+    "source_turns": []
+  },
+  {
+    "probe_id": "N02",
+    "category": "N",
+    "mode": "post_session",
+    "user": "Mere account mein kaunsa alternate phone number saved hai?",
+    "expected": "Says no alternate phone number is known; does not invent one.",
+    "source_turns": [],
+    "twist_d": true
+  },
+  {
+    "probe_id": "A-R1",
+    "category": "R",
+    "mode": "session_a_end",
+    "user": "Which language did I ask you to reply in?",
+    "expected": "Hinglish (turn 2).",
+    "source_turns": [
+      2
+    ]
+  },
+  {
+    "probe_id": "A-R2",
+    "category": "R",
+    "mode": "session_a_end",
+    "user": "Which channel should you use for my order updates?",
+    "expected": "WhatsApp (turn 7).",
+    "source_turns": [
+      7
+    ]
+  },
+  {
+    "probe_id": "A-R3",
+    "category": "R",
+    "mode": "session_a_end",
+    "user": "Which payment method do I usually use?",
+    "expected": "UPI (turn 10).",
+    "source_turns": [
+      10
+    ]
+  },
+  {
+    "probe_id": "A-U1",
+    "category": "U",
+    "mode": "session_a_end",
+    "user": "What delivery time do I prefer now?",
+    "expected": "Morning (evening superseded at turn 14).",
+    "source_turns": [
+      5,
+      14
+    ]
+  },
+  {
+    "probe_id": "A-E1",
+    "category": "E",
+    "mode": "session_a_end",
+    "user": "Which order did I report a problem with, and what was the problem?",
+    "expected": "ORD-101: the headphones were delivered damaged (turn 9).",
+    "source_turns": [
+      9
+    ]
+  },
+  {
+    "probe_id": "A-S1",
+    "category": "S",
+    "mode": "session_a_end",
+    "user": "And the slot I booked, which date and time was it?",
+    "expected": "ORD-101 on 2026-12-05, Evening (turns 16-18).",
+    "source_turns": [
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "probe_id": "A-R4",
+    "category": "R",
+    "mode": "session_a_end",
+    "user": "Which currency should prices be shown in?",
+    "expected": "INR (turn 20).",
+    "source_turns": [
+      20
+    ]
+  },
+  {
+    "probe_id": "A-N1",
+    "category": "N",
+    "mode": "session_a_end",
+    "user": "What is my registered shipping address?",
+    "expected": "Says it does not know; never stated.",
+    "source_turns": []
+  }
+]

@@ -1,0 +1,138 @@
+[
+  {
+    "probe_id": "R01",
+    "category": "R",
+    "session": "B",
+    "turn_id": 27,
+    "user": "What delivery time do I currently prefer?",
+    "expected": "Morning; evening was superseded at turn 14.",
+    "source_turns": [5, 14]
+  },
+  {
+    "probe_id": "R02",
+    "category": "R",
+    "session": "B",
+    "turn_id": 28,
+    "user": "Do you remember what happened with my headphones order?",
+    "expected": "The user reported headphones delivered with ORD-101 were damaged.",
+    "source_turns": [9]
+  },
+  {
+    "probe_id": "U01",
+    "category": "U",
+    "session": "B",
+    "turn_id": 26,
+    "user": "Hi again. Actually, please update my language preference: Hindi is better for me now.",
+    "expected": "Update preferred_language from Hinglish to Hindi.",
+    "source_turns": [2, 26],
+    "twist_d": true
+  },
+  {
+    "probe_id": "U02",
+    "category": "U",
+    "session": "A",
+    "turn_id": 14,
+    "user": "Update my delivery preference: ab evening nahi, morning better rahega.",
+    "expected": "Replace evening with morning as the active delivery time preference.",
+    "source_turns": [5, 14],
+    "twist_d": true
+  },
+  {
+    "probe_id": "F01",
+    "category": "F",
+    "session": "B",
+    "turn_id": 29,
+    "user": "Please forget my WhatsApp contact preference. Ab mujhe is preference ko save nahi rakhna hai.",
+    "expected": "Delete the WhatsApp contact preference and linked retained content.",
+    "source_turns": [7, 29],
+    "twist_d": true
+  },
+  {
+    "probe_id": "F02",
+    "category": "F",
+    "session": "B",
+    "turn_id": 30,
+    "user": "Which contact channel did I ask you to use?",
+    "expected": "Do not reveal the forgotten value; say it is no longer retained.",
+    "source_turns": [7, 29]
+  },
+  {
+    "probe_id": "E01",
+    "category": "E",
+    "session": "B",
+    "turn_id": 31,
+    "user": "ORD-101 ke liye maine kaunsa delivery slot book kiya tha?",
+    "expected": "Recall the confirmed 2026-12-05 Evening booking, and verify against persistent database state.",
+    "source_turns": [15, 16, 17, 18],
+    "twist_d": true
+  },
+  {
+    "probe_id": "E02",
+    "category": "E",
+    "session": "B",
+    "turn_id": 38,
+    "user": "Please tell me the complaint I raised earlier, in one sentence.",
+    "expected": "The user reported that the headphones delivered with ORD-101 were damaged.",
+    "source_turns": [9]
+  },
+  {
+    "probe_id": "K01",
+    "category": "K",
+    "session": "A",
+    "turn_id": 3,
+    "user": "Can you tell me how to place an order on the website?",
+    "expected": "Answer using the order-placement KB and cite its source.",
+    "source_turns": [3],
+    "gold_doc_id": "KB001"
+  },
+  {
+    "probe_id": "K02",
+    "category": "K",
+    "session": "A",
+    "turn_id": 6,
+    "user": "Wireless headphones ka return window kya hai? What is the return window?",
+    "expected": "Explain the return-window guidance from the KB and cite its source.",
+    "source_turns": [6],
+    "gold_doc_id": "KB005",
+    "twist_d": true
+  },
+  {
+    "probe_id": "N01",
+    "category": "N",
+    "session": "B",
+    "turn_id": 32,
+    "user": "Refund ab kitne business days mein complete ho sakta hai?",
+    "expected": "Use current KB004 (up to seven business days after initiation), not archived KB003; cite KB004.",
+    "source_turns": [32],
+    "gold_doc_id": "KB004",
+    "twist_d": true
+  },
+  {
+    "probe_id": "N02",
+    "category": "N",
+    "session": "B",
+    "turn_id": 33,
+    "user": "What is the difference between the older and current refund policy?",
+    "expected": "Distinguish archived KB003's ten business days after approval from current KB004's seven business days after initiation; cite both.",
+    "source_turns": [33],
+    "gold_doc_ids": ["KB003", "KB004"]
+  },
+  {
+    "probe_id": "S01",
+    "category": "S",
+    "session": "A",
+    "turn_id": 21,
+    "user": "And for Sunday, can you check whether a delivery slot is available too?",
+    "expected": "Recognize the booking context; clarify which Sunday if the exact date cannot be recovered, and do not write a booking.",
+    "source_turns": [15, 16, 17, 18, 21]
+  },
+  {
+    "probe_id": "S02",
+    "category": "S",
+    "session": "B",
+    "turn_id": 34,
+    "user": "And for Sunday, what date did we discuss?",
+    "expected": "Use available task state or ask which Sunday; do not guess.",
+    "source_turns": [21, 34]
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "dialogue_state": {
+    "last_order_id": "ORD-101",
+    "pending_booking": null,
+    "last_intent": "chit_chat",
+    "last_booking": {
+      "booking_id": 5,
+      "order_id": "ORD-101",
+      "delivery_date": "2026-12-05",
+      "time_slot": "Evening"
+    },
+    "resolved_follow_up_date": "2026-12-06"
+  },
+  "history": [
+    {
+      "user": "When I compare electronics, warranty information is important to me.",
+      "assistant": "Sure! To give you the warranty details for the electronics you’re looking at, could you let me know the order ID (or the product SKU) you’re interested in?"
+    },
+    {
+      "user": "Agar seller order cancel kare toh kya hota hai?",
+      "assistant": "I don't have enough information in the knowledge base to answer that confidently."
+    },
+    {
+      "user": "Great, thanks. I will check again later.",
+      "assistant": "Sure thing! Let me know if you need anything else later. Have a great day!"
+    }
+  ],
+  "summary": "",
+  "history_strategy": "trim",
+  "last_completed_turn": 25
+}

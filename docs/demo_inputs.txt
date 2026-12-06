@@ -1,0 +1,38 @@
+=== Off camera ===
+.venv\Scripts\activate
+python -m src.demo reset
+
+=== Session A ===
+python -m src.demo chat --session A
+Mujhe delivery evening mein prefer hai.
+Please contact me on WhatsApp for order updates.
+The headphones delivered with ORD-101 were damaged. I want to report this.
+I want to book a delivery slot for order ORD-101.
+Saturday, 12 December 2026.
+Evening slot, please.
+YES, please confirm the booking.
+:quit
+
+=== Restart: what is on disk ===
+python -m src.demo show
+
+=== Session B (new process) ===
+python -m src.demo chat --session B
+What delivery time do I currently prefer?
+Do you remember what happened with my headphones order?
+Please forget my WhatsApp contact preference.
+:quit
+
+=== Session B again (restart) ===
+python -m src.demo chat --session B
+Which contact channel did I ask you to use?
+Refund ab kitne business days mein complete ho sakta hai?
+:quit
+python -m src.demo show
+
+=== Failure case ===
+python -m src.demo failure
+
+=== Episodic scoring walkthrough ===
+python -m src.demo score "Do you remember what happened with my headphones order?"
+(then open src/episodic_memory.py at line 156)

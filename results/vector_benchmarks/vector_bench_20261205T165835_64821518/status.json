@@ -1,0 +1,1 @@
+{"run_id": "vector_bench_20261205T165835_64821518", "status": "aborted_by_author", "reason": "Synthetic query noise was too large (norm ~1.4); run stopped after M=8 and replaced by a corrected run. The M=8 kb_questions numbers in vector_benchmark_run.log were not used."}

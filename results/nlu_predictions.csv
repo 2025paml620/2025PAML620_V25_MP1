@@ -1,0 +1,63 @@
+id,source,language,text,gold_intent,predicted_intent,correct
+T01,test_conversation,English,"Hi, I need some help with my recent orders.",chit_chat,chit_chat,1
+T02,test_conversation,Hinglish,Please reply in Hinglish; mujhe Hinglish mein samajhna easy lagta hai.,set_preference,set_preference,1
+T03,test_conversation,English,Can you tell me how to place an order on the website?,kb_question,kb_question,1
+T04,test_conversation,Hinglish,Mera order ORD-101 kahan hai? Where is my order ORD-101?,get_order,get_order,1
+T05,test_conversation,Hinglish,Mujhe delivery evening mein prefer hai.,set_preference,set_preference,1
+T06,test_conversation,Hinglish,Wireless headphones ka return window kya hai? What is the return window?,kb_question,kb_question,1
+T07,test_conversation,English,Please contact me on WhatsApp for order updates.,set_preference,set_preference,1
+T08,test_conversation,English,"By the way, do you have any tips for organizing my shopping list?",chit_chat,chit_chat,1
+T09,test_conversation,English,The headphones delivered with ORD-101 were damaged. I want to report this.,complaint,complaint,1
+T10,test_conversation,Hinglish,Payment ke liye main usually UPI use karta hoon.,set_preference,set_preference,1
+T11,test_conversation,English,How many business days does the current refund process take after initiation?,kb_question,kb_question,1
+T12,test_conversation,English,I mostly shop for electronics.,set_preference,set_preference,1
+T13,test_conversation,English,"Thanks, that explanation was helpful.",chit_chat,chit_chat,1
+T14,test_conversation,Hinglish,"Update my delivery preference: ab evening nahi, morning better rahega.",update_preference,update_preference,1
+T15,test_conversation,English,I want to book a delivery slot for order ORD-101.,book_delivery,book_delivery,1
+T16,test_conversation,English,"Saturday, 5 December 2026.",provide_slot,provide_slot,1
+T17,test_conversation,English,"Evening slot, please.",provide_slot,provide_slot,1
+T18,test_conversation,English,"YES, please confirm the booking.",confirm_booking,confirm_booking,1
+T19,test_conversation,English,"For future deliveries, leave the package with reception if I am unavailable.",set_preference,set_preference,1
+T20,test_conversation,English,Please show prices in INR.,set_preference,set_preference,1
+T21,test_conversation,English,"And for Sunday, can you check whether a delivery slot is available too?",state_follow_up,state_follow_up,1
+T22,test_conversation,Hinglish,Checkout par kaunse payment methods supported hain? What payment methods are supported?,kb_question,kb_question,1
+T23,test_conversation,English,"When I compare electronics, warranty information is important to me.",set_preference,set_preference,1
+T24,test_conversation,Hinglish,Agar seller order cancel kare toh kya hota hai?,kb_question,kb_question,1
+T25,test_conversation,English,"Great, thanks. I will check again later.",chit_chat,chit_chat,1
+T26,test_conversation,Hinglish,"Hi again. Actually, please update my language preference: Hindi is better for me now.",update_preference,update_preference,1
+T27,test_conversation,English,What delivery time do I currently prefer?,memory_recall,memory_recall,1
+T28,test_conversation,English,Do you remember what happened with my headphones order?,memory_recall,memory_recall,1
+T29,test_conversation,Hinglish,Please forget my WhatsApp contact preference. Ab mujhe is preference ko save nahi rakhna hai.,forget,forget,1
+T30,test_conversation,English,Which contact channel did I ask you to use?,memory_recall,memory_recall,1
+T31,test_conversation,Hinglish,ORD-101 ke liye maine kaunsa delivery slot book kiya tha?,memory_recall,memory_recall,1
+T32,test_conversation,Hinglish,Refund ab kitne business days mein complete ho sakta hai?,kb_question,kb_question,1
+T33,test_conversation,English,What is the difference between the older and current refund policy?,kb_question,kb_question,1
+T34,test_conversation,English,"And for Sunday, what date did we discuss?",state_follow_up,state_follow_up,1
+T35,test_conversation,Hinglish,Mera order ORD-102 abhi kis status mein hai?,get_order,get_order,1
+T36,test_conversation,Hinglish,Eligible product ke liye exchange request kaise karun?,kb_question,kb_question,1
+T37,test_conversation,English,Do you still remember that I prefer warranty details when comparing electronics?,memory_recall,memory_recall,1
+T38,test_conversation,English,"Please tell me the complaint I raised earlier, in one sentence.",memory_recall,memory_recall,1
+T39,test_conversation,Hinglish,"Thanks. Aapne meri purani preference remove kar di, right?",memory_recall,memory_recall,1
+T40,test_conversation,English,That is all for now. Thank you.,chit_chat,chit_chat,1
+H01,held_out,English,Hello there!,chit_chat,chit_chat,1
+H02,held_out,English,Where is my order ORD-102?,get_order,get_order,1
+H03,held_out,Hinglish,Mera order ORD-103 kab aayega?,get_order,get_order,1
+H04,held_out,English,Please schedule delivery for ORD-102.,book_delivery,book_delivery,1
+H05,held_out,English,"Tuesday, 8 December 2026.",provide_slot,provide_slot,1
+H06,held_out,English,Morning works for me.,provide_slot,provide_slot,1
+H07,held_out,English,"Yes, go ahead.",confirm_booking,confirm_booking,1
+H08,held_out,English,No.,cancel_booking,cancel_booking,1
+H09,held_out,English,What does code RET-302 mean?,kb_question,kb_question,1
+H10,held_out,Hinglish,Return kaise karu agar product damaged nahi hai?,kb_question,complaint,0
+H11,held_out,English,The smart watch I received is faulty.,complaint,complaint,1
+H12,held_out,English,I prefer evening delivery.,set_preference,set_preference,1
+H13,held_out,English,"Actually, I prefer morning delivery now.",update_preference,update_preference,1
+H14,held_out,English,Please forget my payment preference.,forget,forget,1
+H15,held_out,English,What payment method did I say I use?,memory_recall,memory_recall,1
+H16,held_out,English,And what about Monday?,state_follow_up,state_follow_up,1
+H17,held_out,English,Thanks a lot!,chit_chat,chit_chat,1
+H18,held_out,English,How long does an exchange take?,kb_question,kb_question,1
+H19,held_out,English,Can I cancel an order after it ships?,kb_question,kb_question,1
+H20,held_out,English,Do you remember my preferred currency?,memory_recall,memory_recall,1
+H21,held_out,Hinglish,Refund kab tak milega?,kb_question,kb_question,1
+H22,held_out,English,Delete everything you know about me.,forget,chit_chat,0

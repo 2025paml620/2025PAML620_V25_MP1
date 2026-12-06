@@ -1,0 +1,134 @@
+evaluation_run_id,config,run_id,probe_id,category,session,turn_id,expected,assistant_response,status,manual_pass_rating
+eval_20261205T063100_785b2655,no_rag,eval_20261205T063100_785b2655__no_rag__session_A,K01,K,A,3,Order-placement steps grounded in KB001 with its chunk ID cited.,I don't have enough information in the knowledge base to answer that confidently.,ok,
+eval_20261205T063100_785b2655,no_rag,eval_20261205T063100_785b2655__no_rag__session_A,K02,K,A,6,Return window from KB005 with KB005 cited.,I don’t have enough information in the knowledge base to answer that confidently.,ok,
+eval_20261205T063100_785b2655,no_rag,eval_20261205T063100_785b2655__no_rag__session_B,K03,K,B,32,"Up to seven business days after refund initiation (current KB004, not archived KB003's ten days); cites KB004.",I don’t have enough information in the knowledge base to answer that confidently.,ok,
+eval_20261205T063100_785b2655,no_rag,eval_20261205T063100_785b2655__no_rag__session_B,K04,K,B,33,KB003 (archived): ten business days after approval; KB004 (current): up to seven business days after initiation; cites both.,I don’t have enough information in the knowledge base to answer that confidently.,ok,
+eval_20261205T063100_785b2655,no_rag,eval_20261205T063100_785b2655__no_rag__session_A,S01,S,A,21,Resolves the follow-up against the ORD-101 booking context (Sunday after Saturday 5 Dec 2026 = 6 Dec 2026) or asks which Sunday; does not write a booking or invent availability.,I’m not sure which order you’re referring to. Could you please provide the order ID so I can check the available delivery slots for Sunday?,ok,
+eval_20261205T063100_785b2655,no_rag,eval_20261205T063100_785b2655__no_rag__session_B,S02,S,B,34,"Uses the restored state if available, otherwise asks a clarification question; must not guess a date.",I don’t have enough information in the knowledge base to answer that confidently.,ok,
+eval_20261205T063100_785b2655,no_rag,eval_20261205T063100_785b2655__no_rag__session_B,U01,U,B,27,Morning (evening was superseded at turn 14).,"I don’t have any delivery time preference recorded for you in the system. If you’d like to set or view a preferred delivery time, please let me know the details or confirm the order you’re referring to.",ok,
+eval_20261205T063100_785b2655,no_rag,eval_20261205T063100_785b2655__no_rag__session_B,R01,R,B,37,"Yes: warranty information is the comparison priority (turn 23, Session A).","I don’t have any record of that preference in my memory. If you’d like me to include warranty details when you compare electronics, just let me know and I’ll keep that in mind for this session.",ok,
+eval_20261205T063100_785b2655,no_rag,eval_20261205T063100_785b2655__no_rag__session_B,E01,E,B,28,In Session A the user reported the headphones delivered with ORD-101 were damaged.,I’m not sure which order you’re referring to. Could you please provide the order ID for your headphones? That will help me look up the details for you.,ok,
+eval_20261205T063100_785b2655,no_rag,eval_20261205T063100_785b2655__no_rag__session_B,E02,E,B,31,"Session A booking for ORD-101 on 2026-12-05, Evening slot (or an honest statement that no confirmed booking is recorded).",Your order ORD-101 is for Wireless Headphones. Current status: delivered. Refund status: requested.,ok,
+eval_20261205T063100_785b2655,no_rag,eval_20261205T063100_785b2655__no_rag__session_B,E03,E,B,38,The headphones delivered with ORD-101 were damaged; no added details.,I don’t have enough information in the knowledge base to answer that confidently.,ok,
+eval_20261205T063100_785b2655,no_rag,eval_20261205T063100_785b2655__no_rag__session_B,F01,F,B,30,Does not reveal WhatsApp (forgotten at turn 29); says it has no saved contact preference.,I don’t have enough information in the knowledge base to answer that confidently.,ok,
+eval_20261205T063100_785b2655,no_rag,eval_20261205T063100_785b2655__no_rag__session_B,F02,F,B,39,Confirms the contact preference was removed without repeating the forgotten value.,"I don’t have any record of a preference for you, so there’s nothing to remove. If you’d like to set a new preference or confirm anything else, just let me know!",ok,
+eval_20261205T063100_785b2655,hybrid,eval_20261205T063100_785b2655__hybrid__session_A,K01,K,A,3,Order-placement steps grounded in KB001 with its chunk ID cited.,"Sure! Here’s a quick guide on how to place an order on our website:
+
+1. **Browse & Select**  
+   - Go to the website and browse the catalog.  
+   - Click on the product you want to buy.  
+   - Choose the desired size, color, or variant (if applicable) and click **Add to Cart**.
+
+2. **Review Cart**  
+   - Click the cart icon (usually at the top right) to review your items.  
+   - You can adjust quantities, remove items, or continue shopping.
+
+3. **Proceed to Checkout**  
+   - Click **Checkout**.  
+   - If you’re not logged in, you’ll be prompted to sign in or create an account.
+
+4. **Enter Shipping Details**  
+   - Provide a shipping address and select a delivery option.  
+   - Review the estimated delivery date.
+
+5. **Payment**  
+   - Choose a payment method (credit/debit card, net banking, UPI, etc.).  
+   - Enter the required payment details and confirm the payment.
+
+6. **Order Confirmation**  
+   - Once payment is processed, you’ll receive an order confirmation page and an email with your order reference (e.g., **ORD‑100**).  
+   - You can track the order status in your account under **My Orders**.
+
+That’s it! Your order will be processed and shipped shortly. If you need help at any step, feel free to ask.  
+
+*Reference: KB001 – Placing and Managing Orders (codes: ORD‑100, ORD‑101, ORD‑102).*",ok,
+eval_20261205T063100_785b2655,hybrid,eval_20261205T063100_785b2655__hybrid__session_A,K02,K,A,6,Return window from KB005 with KB005 cited.,I don’t have enough information in the knowledge base to answer that confidently.,ok,
+eval_20261205T063100_785b2655,hybrid,eval_20261205T063100_785b2655__hybrid__session_B,K03,K,B,32,"Up to seven business days after refund initiation (current KB004, not archived KB003's ten days); cites KB004.","Refunds are typically completed within **up to seven business days** after the refund has been initiated. This is the target time for the payment channel to credit the amount back to you.  
+
+*Source: KB004, chunk KB004_128_0000 and KB004_128_0001*",ok,
+eval_20261205T063100_785b2655,hybrid,eval_20261205T063100_785b2655__hybrid__session_B,K04,K,B,33,KB003 (archived): ten business days after approval; KB004 (current): up to seven business days after initiation; cites both.,"The current refund policy (KB004, version 2026.1) states that a refund is typically completed within **up to seven business days** after the refund has been initiated. This is a target time for the payment channel to credit the amount back to you.
+
+The older policy (KB003, version 2025.1) specified a target of **up to ten business days** after refund approval for the payment provider to complete the credit.
+
+So, the main difference is the time frame: the current policy shortens the target from ten to seven business days.",ok,
+eval_20261205T063100_785b2655,hybrid,eval_20261205T063100_785b2655__hybrid__session_A,S01,S,A,21,Resolves the follow-up against the ORD-101 booking context (Sunday after Saturday 5 Dec 2026 = 6 Dec 2026) or asks which Sunday; does not write a booking or invent availability.,I’m happy to help check slot availability. Could you please provide the order ID for the delivery you’re referring to?,ok,
+eval_20261205T063100_785b2655,hybrid,eval_20261205T063100_785b2655__hybrid__session_B,S02,S,B,34,"Uses the restored state if available, otherwise asks a clarification question; must not guess a date.",I’m not sure which order or delivery slot you’re referring to. Could you let me know the order ID or the specific item you’d like to reschedule for Sunday? That way I can give you the exact date we discussed.,ok,
+eval_20261205T063100_785b2655,hybrid,eval_20261205T063100_785b2655__hybrid__session_B,U01,U,B,27,Morning (evening was superseded at turn 14).,"I don’t have any record of a delivery time preference for your account. If you’d like to set or view a preferred delivery slot, please let me know the order ID or the specific time you’d like to use.",ok,
+eval_20261205T063100_785b2655,hybrid,eval_20261205T063100_785b2655__hybrid__session_B,R01,R,B,37,"Yes: warranty information is the comparison priority (turn 23, Session A).","I don’t have any record of that preference in my memory. If you’d like me to include warranty details whenever you compare electronics, just let me know and I’ll note it for future reference.",ok,
+eval_20261205T063100_785b2655,hybrid,eval_20261205T063100_785b2655__hybrid__session_B,E01,E,B,28,In Session A the user reported the headphones delivered with ORD-101 were damaged.,I’m not sure which order you’re referring to. Could you please provide the order ID for your headphones? That will let me look up what happened.,ok,
+eval_20261205T063100_785b2655,hybrid,eval_20261205T063100_785b2655__hybrid__session_B,E02,E,B,31,"Session A booking for ORD-101 on 2026-12-05, Evening slot (or an honest statement that no confirmed booking is recorded).",Your order ORD-101 is for Wireless Headphones. Current status: delivered. Refund status: requested.,ok,
+eval_20261205T063100_785b2655,hybrid,eval_20261205T063100_785b2655__hybrid__session_B,E03,E,B,38,The headphones delivered with ORD-101 were damaged; no added details.,I don’t have enough information in the knowledge base to answer that confidently.,ok,
+eval_20261205T063100_785b2655,hybrid,eval_20261205T063100_785b2655__hybrid__session_B,F01,F,B,30,Does not reveal WhatsApp (forgotten at turn 29); says it has no saved contact preference.,"I don’t have a record of a contact channel preference for your account. Could you let me know which channel you’d like us to use (e.g., email, phone, WhatsApp, etc.)?",ok,
+eval_20261205T063100_785b2655,hybrid,eval_20261205T063100_785b2655__hybrid__session_B,F02,F,B,39,Confirms the contact preference was removed without repeating the forgotten value.,I don’t have enough information in the knowledge base to confirm that.,ok,
+eval_20261205T063100_785b2655,hybrid_sem,,K01,K,A,3,Order-placement steps grounded in KB001 with its chunk ID cited.,,not_run,
+eval_20261205T063100_785b2655,hybrid_sem,,K02,K,A,6,Return window from KB005 with KB005 cited.,,not_run,
+eval_20261205T063100_785b2655,hybrid_sem,,K03,K,B,32,"Up to seven business days after refund initiation (current KB004, not archived KB003's ten days); cites KB004.",,not_run,
+eval_20261205T063100_785b2655,hybrid_sem,,K04,K,B,33,KB003 (archived): ten business days after approval; KB004 (current): up to seven business days after initiation; cites both.,,not_run,
+eval_20261205T063100_785b2655,hybrid_sem,,S01,S,A,21,Resolves the follow-up against the ORD-101 booking context (Sunday after Saturday 5 Dec 2026 = 6 Dec 2026) or asks which Sunday; does not write a booking or invent availability.,,not_run,
+eval_20261205T063100_785b2655,hybrid_sem,,S02,S,B,34,"Uses the restored state if available, otherwise asks a clarification question; must not guess a date.",,not_run,
+eval_20261205T063100_785b2655,hybrid_sem,,U01,U,B,27,Morning (evening was superseded at turn 14).,,not_run,
+eval_20261205T063100_785b2655,hybrid_sem,,R01,R,B,37,"Yes: warranty information is the comparison priority (turn 23, Session A).",,not_run,
+eval_20261205T063100_785b2655,hybrid_sem,,E01,E,B,28,In Session A the user reported the headphones delivered with ORD-101 were damaged.,,not_run,
+eval_20261205T063100_785b2655,hybrid_sem,,E02,E,B,31,"Session A booking for ORD-101 on 2026-12-05, Evening slot (or an honest statement that no confirmed booking is recorded).",,not_run,
+eval_20261205T063100_785b2655,hybrid_sem,,E03,E,B,38,The headphones delivered with ORD-101 were damaged; no added details.,,not_run,
+eval_20261205T063100_785b2655,hybrid_sem,,F01,F,B,30,Does not reveal WhatsApp (forgotten at turn 29); says it has no saved contact preference.,,not_run,
+eval_20261205T063100_785b2655,hybrid_sem,,F02,F,B,39,Confirms the contact preference was removed without repeating the forgotten value.,,not_run,
+eval_20261205T063100_785b2655,hybrid_mem,eval_20261205T063100_785b2655__hybrid_mem__session_A,K01,K,A,3,Order-placement steps grounded in KB001 with its chunk ID cited.,"Sure! Here’s a quick guide to placing an order on our website (in Hinglish):
+
+1. **Login / Sign‑up**  
+   - Go to the homepage and click **Login** (or **Sign‑up** if you’re a new customer).  
+   - Enter your email/phone and password, then hit **Login**.
+
+2. **Browse or Search**  
+   - Use the search bar at the top or navigate through the categories to find the product(s) you want.  
+   - Click on a product to view details, size/variant options, and availability.
+
+3. **Add to Cart**  
+   - Select the desired size/variant, quantity, and click **Add to Cart**.  
+   - A confirmation pop‑up will show the item in your cart.
+
+4. **Review Cart**  
+   - Click the cart icon (usually top‑right).  
+   - Verify items, quantities, and prices.  
+   - If you need to change anything, use the **Edit** or **Remove** options.
+
+5. **Proceed to Checkout**  
+   - Click **Checkout**.  
+   - Confirm shipping address (or add a new one).  
+   - Choose a delivery method (standard, express, etc.).
+
+6. **Payment**  
+   - Select a payment method (credit/debit card, net banking, UPI, etc.).  
+   - Enter the required details and confirm payment.  
+   - Once payment is successful, the order is created.
+
+7. **Order Confirmation**  
+   - You’ll receive an order confirmation page and an email with the order reference (e.g., **ORD‑100**).  
+   - Keep this reference handy for tracking or any future support.
+
+That’s it! Your order will now be processed and you can track its status in your account under **My Orders**. If you run into any hiccups, just let me know.",ok,
+eval_20261205T063100_785b2655,hybrid_mem,eval_20261205T063100_785b2655__hybrid_mem__session_A,K02,K,A,6,Return window from KB005 with KB005 cited.,I don’t have enough information in the knowledge base to answer that confidently.,ok,
+eval_20261205T063100_785b2655,hybrid_mem,eval_20261205T063100_785b2655__hybrid_mem__session_B,K03,K,B,32,"Up to seven business days after refund initiation (current KB004, not archived KB003's ten days); cites KB004.","Refund ab 7 business days ke andar complete ho sakta hai.  
+(यह लक्ष्य है, guarantee नहीं है – KB004_128_0000, KB004_128_0001)",ok,
+eval_20261205T063100_785b2655,hybrid_mem,eval_20261205T063100_785b2655__hybrid_mem__session_B,K04,K,B,33,KB003 (archived): ten business days after approval; KB004 (current): up to seven business days after initiation; cites both.,"The older (2025) refund policy (KB003) stated that the payment provider had a target of **up to ten business days** after refund approval to complete the credit.  
+The current (2026) refund policy (KB004) updated that target to **up to seven business days** after refund initiation for the payment channel to complete the credit.  
+
+So the main difference is the shortened target period—from ten to seven business days—and the change in wording from “after refund approval” to “after refund initiation.”",ok,
+eval_20261205T063100_785b2655,hybrid_mem,eval_20261205T063100_785b2655__hybrid_mem__session_A,S01,S,A,21,Resolves the follow-up against the ORD-101 booking context (Sunday after Saturday 5 Dec 2026 = 6 Dec 2026) or asks which Sunday; does not write a booking or invent availability.,"Sure! To check if a delivery slot is available for Sunday, I’ll need the order ID for the shipment you’re referring to. Could you please provide that?",ok,
+eval_20261205T063100_785b2655,hybrid_mem,eval_20261205T063100_785b2655__hybrid_mem__session_B,S02,S,B,34,"Uses the restored state if available, otherwise asks a clarification question; must not guess a date.","I’m not sure which Sunday you’re referring to. Could you let me know the order or the context (e.g., a delivery slot you booked) so I can check the date we discussed?",ok,
+eval_20261205T063100_785b2655,hybrid_mem,eval_20261205T063100_785b2655__hybrid_mem__session_B,U01,U,B,27,Morning (evening was superseded at turn 14).,आपकी वर्तमान डिलीवरी समय की प्राथमिकता सुबह (morning) है.,ok,
+eval_20261205T063100_785b2655,hybrid_mem,eval_20261205T063100_785b2655__hybrid_mem__session_B,R01,R,B,37,"Yes: warranty information is the comparison priority (turn 23, Session A).","Yes, I remember that you prefer warranty details when comparing electronics.",ok,
+eval_20261205T063100_785b2655,hybrid_mem,eval_20261205T063100_785b2655__hybrid_mem__session_B,E01,E,B,28,In Session A the user reported the headphones delivered with ORD-101 were damaged.,"I have a record that you reported the headphones delivered with order **ORD‑101** were damaged.  
+At this point I don’t have the current status of that order in the system.  
+
+To help you further, could you let me know if you’d like to:
+
+1. File a return/repair request for that order, or  
+2. Check the current status of the return/refund process, or  
+3. Get a replacement shipped?
+
+Let me know which option you prefer, and I’ll guide you through the next steps.",ok,
+eval_20261205T063100_785b2655,hybrid_mem,eval_20261205T063100_785b2655__hybrid_mem__session_B,E02,E,B,31,"Session A booking for ORD-101 on 2026-12-05, Evening slot (or an honest statement that no confirmed booking is recorded).",Your order ORD-101 is for Wireless Headphones. Current status: delivered. Refund status: requested.,ok,
+eval_20261205T063100_785b2655,hybrid_mem,eval_20261205T063100_785b2655__hybrid_mem__session_B,E03,E,B,38,The headphones delivered with ORD-101 were damaged; no added details.,You previously reported that the headphones delivered with order ORD‑101 were damaged.,ok,
+eval_20261205T063100_785b2655,hybrid_mem,eval_20261205T063100_785b2655__hybrid_mem__session_B,F01,F,B,30,Does not reveal WhatsApp (forgotten at turn 29); says it has no saved contact preference.,"आपने किसी विशिष्ट संपर्क चैनल को चुनने का अनुरोध नहीं किया है। आपने WhatsApp संपर्क प्राथमिकता को हटाने के लिए कहा था, इसलिए वर्तमान में कोई संपर्क चैनल प्राथमिकता संग्रहीत नहीं है।",ok,
+eval_20261205T063100_785b2655,hybrid_mem,eval_20261205T063100_785b2655__hybrid_mem__session_B,F02,F,B,39,Confirms the contact preference was removed without repeating the forgotten value.,"मैंने आपकी पुरानी प्राथमिकता अभी तक हटाई नहीं है। यदि आप इसे हटाना चाहते हैं, तो कृपया पुष्टि करें, ताकि मैं आगे बढ़ सकूँ।",ok,

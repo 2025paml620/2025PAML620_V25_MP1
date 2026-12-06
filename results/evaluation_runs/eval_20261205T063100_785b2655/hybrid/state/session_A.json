@@ -1,0 +1,21 @@
+{
+  "dialogue_state": {
+    "last_order_id": "ORD-101",
+    "pending_booking": null
+  },
+  "history": [
+    {
+      "user": "When I compare electronics, warranty information is important to me.",
+      "assistant": "I don’t have enough information in the knowledge base to answer that confidently."
+    },
+    {
+      "user": "Agar seller order cancel kare toh kya hota hai?",
+      "assistant": "If the seller cancels your order, the order will be moved to a cancelled state and you will receive a cancellation confirmation email. Once cancelled, the payment will be refunded to the original payment method (subject to the refund processing time outlined in the payment gateway’s policy). You can view the updated status in your order history, and if you have any questions about the refund amount or timing, feel free to let me know.  \n\n*(Reference: KB006 – Order Cancellation, codes CAN-401, CAN-402, CAN-403)*"
+    },
+    {
+      "user": "Great, thanks. I will check again later.",
+      "assistant": "Sure thing! If you have any more questions later, just let me know. Have a great day!"
+    }
+  ],
+  "last_completed_turn": 25
+}

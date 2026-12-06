@@ -1,0 +1,13 @@
+{
+  "customer_001": {
+    "user": "customer_001",
+    "session": "A",
+    "created_at": "2026-12-05T16:42:50.103191+00:00",
+    "episode_count": 2,
+    "source_episode_ids": [
+      "11dd52ca4d524b92a92c2d9d6fc508a3",
+      "a3b9c0f664ef4834afd7227b7808630f"
+    ],
+    "reflection": "- [complaint; importance 9/10] The headphones delivered with ORD-101 were damaged. I want to report this.\n- [booking; importance 8/10] Confirmed delivery booking for order ORD-101 on 2026-12-05 in the Evening slot."
+  }
+}

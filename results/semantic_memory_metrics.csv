@@ -1,0 +1,2 @@
+run_id,config,metric_scope,expected_active_facts,active_records,matched_expected_facts,unexpected_active_records,precision,recall,forgotten_whatsapp_absent,superseded_old_values_inactive,evidence
+factmem_20261205T170000_a91c2e74,hybrid_sem,final active semantic-memory snapshot vs annotated end-state facts; aliases applied,7,7,7,0,1.000000,1.000000,true,true,results/evaluation_runs/factmem_20261205T170000_a91c2e74/hybrid_sem/working/memory/semantic_memory.json; data/test_conversation.json

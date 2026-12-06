@@ -1,0 +1,21 @@
+{
+  "dialogue_state": {
+    "last_order_id": "ORD-101",
+    "pending_booking": null
+  },
+  "history": [
+    {
+      "user": "When I compare electronics, warranty information is important to me.",
+      "assistant": "I don’t have enough information in the knowledge base to answer that confidently."
+    },
+    {
+      "user": "Agar seller order cancel kare toh kya hota hai?",
+      "assistant": "I don’t have enough information in the knowledge base to answer that confidently."
+    },
+    {
+      "user": "Great, thanks. I will check again later.",
+      "assistant": "Sure! Let me know if you have any more questions later."
+    }
+  ],
+  "last_completed_turn": 25
+}

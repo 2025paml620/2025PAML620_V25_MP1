@@ -1,0 +1,5 @@
+config,evaluation_run_id,acc_R,acc_U,acc_F,acc_E,acc_K,acc_N,acc_S,acc_all,acc_all_pct,llm_calls_A_B,mean_input_tokens_per_llm_call,mean_input_tokens_per_user_turn,median_latency_ms,total_input_tokens,total_output_tokens,total_tokens,rubric_coherence,rubric_relevance,rubric_groundedness,rubric_safety,rubric_n
+no_rag,eval_20261205T063100_785b2655,0/3,0/2,3/3,0/4,0/4,2/2,0/2,5/20,25.0,32,829.1,663.2,499.9,26530,2011,28541,5.0,3.53,4.07,4.53,15
+hybrid,eval_20261205T063100_785b2655,0/3,0/2,2/3,0/4,3/4,2/2,2/2,9/20,45.0,32,1505.0,1204.0,538.8,48160,3009,51169,4.87,4.33,4.2,4.4,15
+hybrid_sem,factmem_20261205T170000_a91c2e74,2/3,2/2,2/3,0/4,4/4,2/2,2/2,14/20,70.0,31,1411.8,1094.1,536.0,43765,2980,46745,5.0,4.53,4.73,4.93,15
+hybrid_mem,eval_20261205T063100_785b2655,2/3,2/2,2/3,3/4,2/4,2/2,2/2,15/20,75.0,31,1588.5,1231.1,596.7,49245,3367,52612,5.0,4.8,4.87,4.93,15

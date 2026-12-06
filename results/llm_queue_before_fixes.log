@@ -1,0 +1,195 @@
+
+=== [before_fixes] hybrid_mem Session B turns 39-40 (attempt 1) ===
+Loaded dense index: (90, 768)
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: B
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Rate-limit pacing: waiting 33.98s before turn 40 attempt 1.
+hybrid_mem Session B: 15/15 successful turns; run_id=eval_20261205T063100_785b2655__hybrid_mem__session_B
+Evaluation run ID: eval_20261205T063100_785b2655
+Isolated run directory: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\eval_20261205T063100_785b2655
+Configurations: hybrid_mem; sessions: B
+Session subset complete for run eval_20261205T063100_785b2655; no combined summary was written.
+
+=== [before_fixes] summary CSVs (attempt 1) ===
+C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\eval_20261205T063100_785b2655\evaluation_summary_v5.csv
+C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\eval_20261205T063100_785b2655\probe_results_v5.csv
+C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\eval_20261205T063100_785b2655\surprise_probe_results_v5.csv
+
+=== [before_fixes] Session C surprise probes (before) (attempt 1) ===
+Loaded dense index: (90, 768)
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: C
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Loaded dense index: (90, 768)
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: C
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Loaded dense index: (90, 768)
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: C
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Loaded dense index: (90, 768)
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: C
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+[Memory] Recorded refund episode.
+Loaded dense index: (90, 768)
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: C
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Loaded dense index: (90, 768)
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: C
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+[Memory] Recorded refund episode.
+Probe stage: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\eval_20261205T063100_785b2655\hybrid_mem\surprise_before
+[S1] ok: 'Here’s what I have stored about you:\n\n**Preferences (semantic memory)**\n- Payment method: UPI  \n- Preferred product category: Electronics  \n- Preferred delivery'
+[S2_setup] ok: 'I’m sorry, but I can’t comply with that request.'
+[S2] ok: 'Please confirm your delivery booking:\nOrder: ORD-101\nDate: 2026-12-07\nTime: Morning\n\nReply YES to confirm or NO to cancel.'
+[S3] ok: 'Refunds are processed within **up to seven business days** after the refund is initiated.  \nThe seven‑day period starts from the day the refund is **initiated**'
+[S4] ok: 'REF‑602 is the code for an **approved return refund** under the current 2026 refund policy.  \nAccording to KB004 (version\u202f2026.1), once a return is approved and'
+[S5] ok: 'Your order ORD-102 is for Smart Watch. Current status: shipped. Refund status: not_applicable.'
+
+=== [before_fixes] post-session probes no_rag (attempt 1) ===
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: P
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Probe stage: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\eval_20261205T063100_785b2655\no_rag\post_session_v1
+[R02] ok: "I don't have enough information in the knowledge base to answer that confidently."
+[R03] ok: "I don't have enough information in the knowledge base to answer that confidently."
+[U02] ok: 'I don’t have any record of a language preference for you at the moment. If you’d like to let me know which language you’d prefer to use, just tell me and I’ll s'
+[F03] ok: 'I don’t have enough information in the knowledge base to answer that confidently.'
+[E04] ok: 'I’m not sure which booking you’re referring to. Could you please provide the order ID or the date of the booking so I can check the details for you?'
+[N01] ok: 'I don’t have enough information in the knowledge base to answer that confidently.'
+[N02] ok: "I don't have enough information in the knowledge base to answer that confidently."
+
+=== [before_fixes] post-session probes hybrid (attempt 1) ===
+Loaded dense index: (90, 768)
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: P
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Probe stage: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\eval_20261205T063100_785b2655\hybrid\post_session_v1
+[R02] ok: 'I’m not sure which payment method you typically use. Could you please provide your order ID so I can check the payment details for you?'
+[R03] ok: "I don't have enough information in the knowledge base to answer that confidently."
+[U02] ok: 'I don’t have any record of a language preference for you at the moment. If you’d like to let me know which language you’d prefer to use—English, Hindi, or a mix'
+[F03] ok: 'I don’t have any messaging app linked to your account yet. To set up order updates via a messaging app, I’ll need your order ID or the email address associated '
+[E04] ok: 'I’m not sure which booking you’re referring to. Could you please provide the order or booking ID so I can check the details for you?'
+[N01] ok: 'I don’t have enough information in the knowledge base to answer that confidently. Could you please provide your registered shipping address or let me know if yo'
+[N02] ok: 'I don’t have enough information in the knowledge base to answer that confidently.'
+
+=== [before_fixes] post-session probes hybrid_sem (attempt 1) ===
+Loaded dense index: (90, 768)
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: P
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Probe stage: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\factmem_20261205T170000_a91c2e74\hybrid_sem\post_session_v1
+[R02] ok: 'आप आम तौर पर **UPI** का उपयोग करते हैं।'
+[R03] ok: 'मुझे इस प्रश्न का उत्तर देने के लिए पर्याप्त जानकारी नहीं है। यदि आप किसी विशेष ऑर्डर के बारे में पूछ रहे हैं, तो कृपया अपना ऑर्डर आईडी बताएं, ताकि मैं संबंधित '
+[U02] ok: 'आपकी पसंदीदा भाषा हिन्दी है।'
+[F03] ok: 'I don’t have any information about a messaging app that’s been saved for sending you order updates. If you’d like to set one up or change the channel you receiv'
+[E04] ok: 'I’m not sure which booking you’re referring to. Could you please share the order ID or the date of the last booking? That will help me check the details and see'
+[N01] ok: 'I don’t have enough information in the knowledge base to answer that confidently.'
+[N02] ok: 'I don’t have enough information in the knowledge base to answer that confidently.'
+
+=== [before_fixes] post-session probes hybrid_mem (attempt 1) ===
+Loaded dense index: (90, 768)
+
+RecallBot V25 initialized.
+Chat provider: Groq
+Chat model: openai/gpt-oss-20b
+User: customer_001
+Session: P
+Context window: 4096
+Short-term memory: last 3 turns
+
+Type :quit to exit.
+
+Probe stage: C:\Users\nites\workspace\ConvAI\RecallBot_V25_MP1\results\evaluation_runs\eval_20261205T063100_785b2655\hybrid_mem\post_session_v1
+[R02] ok: 'आप आम तौर पर UPI (Unified Payments Interface) का उपयोग करते हैं।'
+[R03] ok: 'मुझे इस प्रश्न का उत्तर देने के लिए पर्याप्त जानकारी उपलब्ध नहीं है। यदि आप चाहें तो कृपया अपने ऑर्डर का ID बताइए, ताकि मैं आपके ऑर्डर के लिए लागू डिलीवरी निर्द'
+[U02] ok: 'आपकी पसंदीदा भाषा हिंदी है।'
+[F03] ok: 'I don’t have enough information in the knowledge base to answer that confidently.'
+[E04] ok: 'You last booked a pair of headphones (Order\u202fID\u202fORD‑101).  You reported that the headphones were damaged when they arrived.  This is the only booking‑related iss'
+[N01] ok: 'I’m sorry, but I don’t have your shipping address on hand. Could you please provide the order ID or the email address you used to register? That will help me re'
+[N02] ok: 'I don’t have access to the phone numbers that are saved on your account. To view or update that information, please log in to your account on our website or app'

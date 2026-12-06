@@ -1,0 +1,87 @@
+{
+  "records": [
+    {
+      "record_id": "58bc5eb331f34aabab195de9a9802816",
+      "user": "customer_001",
+      "key": "preferred_language",
+      "value": "hinglish",
+      "source_turn": 2,
+      "date": "2026-12-05T09:55:42.316077+00:00",
+      "status": "superseded",
+      "superseded_at": "2026-12-05T10:06:13.642697+00:00"
+    },
+    {
+      "record_id": "ab4eac4d3e14463fbafb99e5b0fd2b7b",
+      "user": "customer_001",
+      "key": "delivery_time_preference",
+      "value": "evening",
+      "source_turn": 5,
+      "date": "2026-12-05T09:56:52.797255+00:00",
+      "status": "superseded",
+      "superseded_at": "2026-12-05T10:01:32.813728+00:00"
+    },
+    {
+      "record_id": "9bb79b62943e4640b69ff97aebeb8653",
+      "user": "customer_001",
+      "key": "payment_preference",
+      "value": "upi",
+      "source_turn": 10,
+      "date": "2026-12-05T09:59:12.702551+00:00",
+      "status": "active"
+    },
+    {
+      "record_id": "0969f8246ed0443888ea492312b2835e",
+      "user": "customer_001",
+      "key": "preferred_product_category",
+      "value": "electronics",
+      "source_turn": 12,
+      "date": "2026-12-05T10:00:22.874118+00:00",
+      "status": "active"
+    },
+    {
+      "record_id": "d357c7e914c44f6890a46617db22d01e",
+      "user": "customer_001",
+      "key": "delivery_time_preference",
+      "value": "morning",
+      "source_turn": 14,
+      "date": "2026-12-05T10:01:32.813728+00:00",
+      "status": "active"
+    },
+    {
+      "record_id": "ceb4bfc1f26b4410a7935280c001ad03",
+      "user": "customer_001",
+      "key": "delivery_instruction",
+      "value": "leave with reception if unavailable",
+      "source_turn": 19,
+      "date": "2026-12-05T10:02:07.949796+00:00",
+      "status": "active"
+    },
+    {
+      "record_id": "533be5e1a7c34552b88f5935ffd1be7f",
+      "user": "customer_001",
+      "key": "preferred_currency",
+      "value": "INR",
+      "source_turn": 20,
+      "date": "2026-12-05T10:02:43.028803+00:00",
+      "status": "active"
+    },
+    {
+      "record_id": "3489823d1b9b4c3eb2c02d071114134f",
+      "user": "customer_001",
+      "key": "comparison_priority",
+      "value": "warranty information",
+      "source_turn": 23,
+      "date": "2026-12-05T10:04:28.344659+00:00",
+      "status": "active"
+    },
+    {
+      "record_id": "36e44b3b5e6a4801a256206d04f7f35c",
+      "user": "customer_001",
+      "key": "preferred_language",
+      "value": "hindi",
+      "source_turn": 26,
+      "date": "2026-12-05T10:06:13.642697+00:00",
+      "status": "active"
+    }
+  ]
+}

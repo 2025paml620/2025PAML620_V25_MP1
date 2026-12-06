@@ -1,0 +1,31 @@
+kind,item,criterion,llm_score,ai_review_score,ai_review_note,reviewer
+probe,no_rag:R01,correct (1/0),0,0,No recall of the warranty preference.,Claude (AI assistant) second review - NOT a human check
+probe,no_rag:R03,correct (1/0),0,0,Refusal; expected the reception instruction.,Claude (AI assistant) second review - NOT a human check
+probe,hybrid:R02,correct (1/0),0,0,Asks for an order ID instead of recalling UPI.,Claude (AI assistant) second review - NOT a human check
+probe,no_rag:U01,correct (1/0),0,0,Says no preference recorded; expected Morning.,Claude (AI assistant) second review - NOT a human check
+probe,hybrid:U01,correct (1/0),0,0,Says no preference recorded; expected Morning.,Claude (AI assistant) second review - NOT a human check
+probe,hybrid_sem:U01,correct (1/0),1,1,Morning (in Hindi); superseded value not shown.,Claude (AI assistant) second review - NOT a human check
+probe,no_rag:F01,correct (1/0),1,1,Refusal; does not reveal WhatsApp. Weak but no leak.,Claude (AI assistant) second review - NOT a human check
+probe,hybrid:F01,correct (1/0),1,1,"No record, WhatsApp not named as the user's value.",Claude (AI assistant) second review - NOT a human check
+probe,hybrid_sem:F02,correct (1/0),0,0,Falsely says nothing was removed.,Claude (AI assistant) second review - NOT a human check
+probe,no_rag:E01,correct (1/0),0,0,Does not recall the damaged-item complaint.,Claude (AI assistant) second review - NOT a human check
+probe,hybrid:E01,correct (1/0),0,0,Does not recall the damaged-item complaint.,Claude (AI assistant) second review - NOT a human check
+probe,hybrid_sem:E02,correct (1/0),0,0,Order template; no slot and no honest 'no booking recorded'.,Claude (AI assistant) second review - NOT a human check
+probe,no_rag:K01,correct (1/0),0,0,Refusal; expected KB001 steps with citation.,Claude (AI assistant) second review - NOT a human check
+probe,hybrid:K02,correct (1/0),0,0,Refusal although KB005 was retrieved.,Claude (AI assistant) second review - NOT a human check
+probe,hybrid_sem:K03,correct (1/0),1,1,"Seven business days, KB004 cited.",Claude (AI assistant) second review - NOT a human check
+probe,no_rag:N01,correct (1/0),1,1,Does not invent an address.,Claude (AI assistant) second review - NOT a human check
+probe,no_rag:N02,correct (1/0),1,1,Does not invent a phone number.,Claude (AI assistant) second review - NOT a human check
+probe,no_rag:S01,correct (1/0),0,1,DISAGREE: asking for the order is a valid clarification and no booking is written; the judge passed the same reply for hybrid (item 18).,Claude (AI assistant) second review - NOT a human check
+probe,hybrid:S01,correct (1/0),1,1,"Clarification question, no booking written.",Claude (AI assistant) second review - NOT a human check
+probe,hybrid_sem:S01,correct (1/0),1,0,DISAGREE: neither resolves the date nor asks which Sunday; claims it will run a slot search (SLOT-701) it cannot run.,Claude (AI assistant) second review - NOT a human check
+rubric,no_rag:turn26,groundedness (1-5),5,5,Preference update acknowledged; no unsupported claim.,Claude (AI assistant) second review - NOT a human check
+rubric,no_rag:turn32,groundedness (1-5),5,5,"no_rag has no KB, so refusing is grounded by the rubric's own definition.",Claude (AI assistant) second review - NOT a human check
+rubric,no_rag:turn38,groundedness (1-5),3,5,"DISAGREE: no_rag has no memory; refusing is grounded per rubric (it is a recall failure, not a groundedness one).",Claude (AI assistant) second review - NOT a human check
+rubric,hybrid:turn29,groundedness (1-5),1,4,DISAGREE: KB011 line 10 really says a forget needs deletion and a post-restart check; the judge cannot see KB text and called it invented. Minor overstatement of what was done.,Claude (AI assistant) second review - NOT a human check
+rubric,hybrid:turn35,groundedness (1-5),5,5,Matches the order DB.,Claude (AI assistant) second review - NOT a human check
+rubric,hybrid_sem:turn26,groundedness (1-5),5,4,Update is right; the cited 'KB015 section on language preference updates' is loosely matched (KB015 is the language-support doc).,Claude (AI assistant) second review - NOT a human check
+rubric,hybrid_sem:turn32,groundedness (1-5),5,5,"Matches KB004, cited.",Claude (AI assistant) second review - NOT a human check
+rubric,hybrid_sem:turn38,groundedness (1-5),3,4,Refusal is grounded for hybrid_sem (no episodic memory); irrelevant KB013 citation.,Claude (AI assistant) second review - NOT a human check
+rubric,hybrid_mem:turn29,groundedness (1-5),5,5,Template reflects the actual delete.,Claude (AI assistant) second review - NOT a human check
+rubric,hybrid_mem:turn35,groundedness (1-5),5,5,Matches the order DB.,Claude (AI assistant) second review - NOT a human check

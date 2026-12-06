@@ -1,0 +1,5 @@
+run_id,probe_id,weight_scheme,recency_weight,importance_weight,relevance_weight,half_life_days,expected_episode_id,rank,score,hit_at_1,hit_at_3,status,notes
+,E01,current_default,0.25,0.25,0.50,30,,,,,,pending_measurement,No completed hybrid_mem episodic retrieval run is available.
+,E02,current_default,0.25,0.25,0.50,30,,,,,,pending_measurement,No completed hybrid_mem episodic retrieval run is available.
+,E01,alternate_proposed,0.50,0.25,0.25,30,,,,,,pending_measurement,Prospective comparison only; no scores measured.
+,E02,alternate_proposed,0.50,0.25,0.25,30,,,,,,pending_measurement,Prospective comparison only; no scores measured.

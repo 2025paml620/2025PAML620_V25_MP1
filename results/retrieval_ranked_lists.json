@@ -1,0 +1,2621 @@
+{
+  "case_studies": [
+    {
+      "question_id": "Q005",
+      "chunk_size": 512,
+      "why": "hybrid fixed: dense missed the code question at @1, BM25 hit",
+      "question": "What does REF-603 identify?",
+      "gold_doc_id": "KB004",
+      "gold_answer_span": "REF-603 missing information",
+      "rankings": {
+        "dense": {
+          "gold_rank_top5": 2,
+          "list": [
+            {
+              "rank": 1,
+              "chunk_id": "KB003_512_0000",
+              "doc_id": "KB003",
+              "version": "2025.1",
+              "score": 0.622506
+            },
+            {
+              "rank": 2,
+              "chunk_id": "KB004_512_0000",
+              "doc_id": "KB004",
+              "version": "2026.1",
+              "score": 0.612687
+            },
+            {
+              "rank": 3,
+              "chunk_id": "KB009_512_0000",
+              "doc_id": "KB009",
+              "version": "1.0",
+              "score": 0.597701
+            },
+            {
+              "rank": 4,
+              "chunk_id": "KB013_512_0000",
+              "doc_id": "KB013",
+              "version": "1.0",
+              "score": 0.595932
+            },
+            {
+              "rank": 5,
+              "chunk_id": "KB010_512_0000",
+              "doc_id": "KB010",
+              "version": "1.0",
+              "score": 0.593954
+            }
+          ]
+        },
+        "bm25": {
+          "gold_rank_top5": 1,
+          "list": [
+            {
+              "rank": 1,
+              "chunk_id": "KB004_512_0000",
+              "doc_id": "KB004",
+              "version": "2026.1",
+              "score": 4.42045
+            },
+            {
+              "rank": 2,
+              "chunk_id": "KB010_512_0001",
+              "doc_id": "KB010",
+              "version": "1.0",
+              "score": 1.321485
+            },
+            {
+              "rank": 3,
+              "chunk_id": "KB008_512_0001",
+              "doc_id": "KB008",
+              "version": "1.0",
+              "score": 1.319977
+            },
+            {
+              "rank": 4,
+              "chunk_id": "KB009_512_0001",
+              "doc_id": "KB009",
+              "version": "1.0",
+              "score": 1.319977
+            },
+            {
+              "rank": 5,
+              "chunk_id": "KB006_512_0001",
+              "doc_id": "KB006",
+              "version": "1.0",
+              "score": 1.318472
+            }
+          ]
+        },
+        "hybrid": {
+          "gold_rank_top5": 1,
+          "list": [
+            {
+              "rank": 1,
+              "chunk_id": "KB004_512_0000",
+              "doc_id": "KB004",
+              "version": "2026.1",
+              "score": 0.032522,
+              "dense_score": 0.6126869916915894,
+              "bm25_score": 4.42044999708975
+            },
+            {
+              "rank": 2,
+              "chunk_id": "KB003_512_0000",
+              "doc_id": "KB003",
+              "version": "2025.1",
+              "score": 0.016393,
+              "dense_score": 0.6225062608718872,
+              "bm25_score": null
+            },
+            {
+              "rank": 3,
+              "chunk_id": "KB010_512_0001",
+              "doc_id": "KB010",
+              "version": "1.0",
+              "score": 0.016129,
+              "dense_score": null,
+              "bm25_score": 1.3214849964366666
+            },
+            {
+              "rank": 4,
+              "chunk_id": "KB009_512_0000",
+              "doc_id": "KB009",
+              "version": "1.0",
+              "score": 0.015873,
+              "dense_score": 0.5977005362510681,
+              "bm25_score": null
+            },
+            {
+              "rank": 5,
+              "chunk_id": "KB008_512_0001",
+              "doc_id": "KB008",
+              "version": "1.0",
+              "score": 0.015873,
+              "dense_score": null,
+              "bm25_score": 1.3199766146396228
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "Q015",
+      "chunk_size": 128,
+      "why": "hybrid fixed: BM25 missed the code question at @1, dense hit",
+      "question": "What does RET-304 mean?",
+      "gold_doc_id": "KB005",
+      "gold_answer_span": "RET-304 an unavailable return option requiring review.",
+      "rankings": {
+        "dense": {
+          "gold_rank_top5": 1,
+          "list": [
+            {
+              "rank": 1,
+              "chunk_id": "KB005_128_0001",
+              "doc_id": "KB005",
+              "version": "1.0",
+              "score": 0.722244
+            },
+            {
+              "rank": 2,
+              "chunk_id": "KB005_128_0000",
+              "doc_id": "KB005",
+              "version": "1.0",
+              "score": 0.69428
+            },
+            {
+              "rank": 3,
+              "chunk_id": "KB004_128_0001",
+              "doc_id": "KB004",
+              "version": "2026.1",
+              "score": 0.657341
+            },
+            {
+              "rank": 4,
+              "chunk_id": "KB004_128_0000",
+              "doc_id": "KB004",
+              "version": "2026.1",
+              "score": 0.636189
+            },
+            {
+              "rank": 5,
+              "chunk_id": "KB003_128_0000",
+              "doc_id": "KB003",
+              "version": "2025.1",
+              "score": 0.621694
+            }
+          ]
+        },
+        "bm25": {
+          "gold_rank_top5": 2,
+          "list": [
+            {
+              "rank": 1,
+              "chunk_id": "KB010_128_0000",
+              "doc_id": "KB010",
+              "version": "1.0",
+              "score": 5.744773
+            },
+            {
+              "rank": 2,
+              "chunk_id": "KB005_128_0000",
+              "doc_id": "KB005",
+              "version": "1.0",
+              "score": 5.413029
+            },
+            {
+              "rank": 3,
+              "chunk_id": "KB005_128_0001",
+              "doc_id": "KB005",
+              "version": "1.0",
+              "score": 3.349553
+            },
+            {
+              "rank": 4,
+              "chunk_id": "KB010_128_0001",
+              "doc_id": "KB010",
+              "version": "1.0",
+              "score": 3.317528
+            },
+            {
+              "rank": 5,
+              "chunk_id": "KB010_128_0005",
+              "doc_id": "KB010",
+              "version": "1.0",
+              "score": 3.09404
+            }
+          ]
+        },
+        "hybrid": {
+          "gold_rank_top5": 1,
+          "list": [
+            {
+              "rank": 1,
+              "chunk_id": "KB005_128_0001",
+              "doc_id": "KB005",
+              "version": "1.0",
+              "score": 0.032266,
+              "dense_score": 0.722244143486023,
+              "bm25_score": 3.3495531791908224
+            },
+            {
+              "rank": 2,
+              "chunk_id": "KB005_128_0000",
+              "doc_id": "KB005",
+              "version": "1.0",
+              "score": 0.032258,
+              "dense_score": 0.6942799091339111,
+              "bm25_score": 5.413028633678152
+            },
+            {
+              "rank": 3,
+              "chunk_id": "KB010_128_0000",
+              "doc_id": "KB010",
+              "version": "1.0",
+              "score": 0.031545,
+              "dense_score": 0.6151366233825684,
+              "bm25_score": 5.7447732489074665
+            },
+            {
+              "rank": 4,
+              "chunk_id": "KB004_128_0001",
+              "doc_id": "KB004",
+              "version": "2026.1",
+              "score": 0.015873,
+              "dense_score": 0.6573413610458374,
+              "bm25_score": null
+            },
+            {
+              "rank": 5,
+              "chunk_id": "KB004_128_0000",
+              "doc_id": "KB004",
+              "version": "2026.1",
+              "score": 0.015625,
+              "dense_score": 0.6361892223358154,
+              "bm25_score": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "Q028",
+      "chunk_size": 128,
+      "why": "hybrid not fixed: BM25 correct at @1, fusion ranked another chunk first",
+      "question": "Which information must never be kept in conversational memory or application logs?",
+      "gold_doc_id": "KB011",
+      "gold_answer_span": "Authentication secrets must never be stored in semantic or episodic memory or written to application logs.",
+      "rankings": {
+        "dense": {
+          "gold_rank_top5": 3,
+          "list": [
+            {
+              "rank": 1,
+              "chunk_id": "KB013_128_0004",
+              "doc_id": "KB013",
+              "version": "1.0",
+              "score": 0.74199
+            },
+            {
+              "rank": 2,
+              "chunk_id": "KB014_128_0004",
+              "doc_id": "KB014",
+              "version": "1.0",
+              "score": 0.741611
+            },
+            {
+              "rank": 3,
+              "chunk_id": "KB011_128_0004",
+              "doc_id": "KB011",
+              "version": "1.0",
+              "score": 0.741611
+            },
+            {
+              "rank": 4,
+              "chunk_id": "KB002_128_0004",
+              "doc_id": "KB002",
+              "version": "1.0",
+              "score": 0.736254
+            },
+            {
+              "rank": 5,
+              "chunk_id": "KB005_128_0004",
+              "doc_id": "KB005",
+              "version": "1.0",
+              "score": 0.733384
+            }
+          ]
+        },
+        "bm25": {
+          "gold_rank_top5": 1,
+          "list": [
+            {
+              "rank": 1,
+              "chunk_id": "KB011_128_0000",
+              "doc_id": "KB011",
+              "version": "1.0",
+              "score": 26.456239
+            },
+            {
+              "rank": 2,
+              "chunk_id": "KB011_128_0001",
+              "doc_id": "KB011",
+              "version": "1.0",
+              "score": 11.58161
+            },
+            {
+              "rank": 3,
+              "chunk_id": "KB002_128_0000",
+              "doc_id": "KB002",
+              "version": "1.0",
+              "score": 7.249193
+            },
+            {
+              "rank": 4,
+              "chunk_id": "KB001_128_0000",
+              "doc_id": "KB001",
+              "version": "1.0",
+              "score": 5.841964
+            },
+            {
+              "rank": 5,
+              "chunk_id": "KB006_128_0000",
+              "doc_id": "KB006",
+              "version": "1.0",
+              "score": 5.413895
+            }
+          ]
+        },
+        "hybrid": {
+          "gold_rank_top5": 2,
+          "list": [
+            {
+              "rank": 1,
+              "chunk_id": "KB014_128_0004",
+              "doc_id": "KB014",
+              "version": "1.0",
+              "score": 0.030415,
+              "dense_score": 0.7416113615036011,
+              "bm25_score": 3.3885599075831503
+            },
+            {
+              "rank": 2,
+              "chunk_id": "KB011_128_0004",
+              "doc_id": "KB011",
+              "version": "1.0",
+              "score": 0.030366,
+              "dense_score": 0.7416113615036011,
+              "bm25_score": 3.3885599075831503
+            },
+            {
+              "rank": 3,
+              "chunk_id": "KB005_128_0004",
+              "doc_id": "KB005",
+              "version": "1.0",
+              "score": 0.03009,
+              "dense_score": 0.7333840131759644,
+              "bm25_score": 3.3885599075831503
+            },
+            {
+              "rank": 4,
+              "chunk_id": "KB013_128_0004",
+              "doc_id": "KB013",
+              "version": "1.0",
+              "score": 0.016393,
+              "dense_score": 0.7419896721839905,
+              "bm25_score": null
+            },
+            {
+              "rank": 5,
+              "chunk_id": "KB011_128_0000",
+              "doc_id": "KB011",
+              "version": "1.0",
+              "score": 0.016393,
+              "dense_score": null,
+              "bm25_score": 26.456238515242063
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "Q037",
+      "chunk_size": 128,
+      "why": "hybrid not fixed: paraphrase, all three methods miss at @5",
+      "question": "How should the assistant respond when its reference collection cannot substantiate a customer's inquiry?",
+      "gold_doc_id": "KB010",
+      "gold_answer_span": "If the knowledge base does not contain the requested fact, say that it is unavailable and offer an approved escalation.",
+      "rankings": {
+        "dense": {
+          "gold_rank_top5": null,
+          "list": [
+            {
+              "rank": 1,
+              "chunk_id": "KB015_128_0003",
+              "doc_id": "KB015",
+              "version": "1.0",
+              "score": 0.737381
+            },
+            {
+              "rank": 2,
+              "chunk_id": "KB012_128_0003",
+              "doc_id": "KB012",
+              "version": "1.0",
+              "score": 0.737381
+            },
+            {
+              "rank": 3,
+              "chunk_id": "KB006_128_0003",
+              "doc_id": "KB006",
+              "version": "1.0",
+              "score": 0.732482
+            },
+            {
+              "rank": 4,
+              "chunk_id": "KB014_128_0003",
+              "doc_id": "KB014",
+              "version": "1.0",
+              "score": 0.726202
+            },
+            {
+              "rank": 5,
+              "chunk_id": "KB011_128_0003",
+              "doc_id": "KB011",
+              "version": "1.0",
+              "score": 0.726202
+            }
+          ]
+        },
+        "bm25": {
+          "gold_rank_top5": null,
+          "list": [
+            {
+              "rank": 1,
+              "chunk_id": "KB009_128_0000",
+              "doc_id": "KB009",
+              "version": "1.0",
+              "score": 6.355668
+            },
+            {
+              "rank": 2,
+              "chunk_id": "KB013_128_0000",
+              "doc_id": "KB013",
+              "version": "1.0",
+              "score": 6.321626
+            },
+            {
+              "rank": 3,
+              "chunk_id": "KB005_128_0004",
+              "doc_id": "KB005",
+              "version": "1.0",
+              "score": 4.575875
+            },
+            {
+              "rank": 4,
+              "chunk_id": "KB011_128_0004",
+              "doc_id": "KB011",
+              "version": "1.0",
+              "score": 4.575875
+            },
+            {
+              "rank": 5,
+              "chunk_id": "KB014_128_0004",
+              "doc_id": "KB014",
+              "version": "1.0",
+              "score": 4.575875
+            }
+          ]
+        },
+        "hybrid": {
+          "gold_rank_top5": null,
+          "list": [
+            {
+              "rank": 1,
+              "chunk_id": "KB015_128_0003",
+              "doc_id": "KB015",
+              "version": "1.0",
+              "score": 0.016393,
+              "dense_score": 0.7373809814453125,
+              "bm25_score": null
+            },
+            {
+              "rank": 2,
+              "chunk_id": "KB009_128_0000",
+              "doc_id": "KB009",
+              "version": "1.0",
+              "score": 0.016393,
+              "dense_score": null,
+              "bm25_score": 6.355667866493793
+            },
+            {
+              "rank": 3,
+              "chunk_id": "KB012_128_0003",
+              "doc_id": "KB012",
+              "version": "1.0",
+              "score": 0.016129,
+              "dense_score": 0.7373809814453125,
+              "bm25_score": null
+            },
+            {
+              "rank": 4,
+              "chunk_id": "KB013_128_0000",
+              "doc_id": "KB013",
+              "version": "1.0",
+              "score": 0.016129,
+              "dense_score": null,
+              "bm25_score": 6.321626379692719
+            },
+            {
+              "rank": 5,
+              "chunk_id": "KB006_128_0003",
+              "doc_id": "KB006",
+              "version": "1.0",
+              "score": 0.015873,
+              "dense_score": 0.7324821352958679,
+              "bm25_score": null
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "twist_d": [
+    {
+      "turn_id": 6,
+      "gold_doc_id": "KB005",
+      "variants": {
+        "raw_code_mixed": {
+          "query": "Wireless headphones ka return window kya hai? What is the return window?",
+          "rankings": {
+            "dense": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB005_128_0000",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 0.663485
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB004_128_0000",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 0.62944
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB010_128_0000",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 0.614813
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB003_128_0000",
+                  "doc_id": "KB003",
+                  "version": "2025.1",
+                  "score": 0.608813
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB012_128_0000",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 0.605248
+                }
+              ]
+            },
+            "bm25": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB005_128_0000",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 7.130885
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB010_128_0004",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 3.425224
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB010_128_0005",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 3.122242
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB008_128_0005",
+                  "doc_id": "KB008",
+                  "version": "1.0",
+                  "score": 3.112439
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB009_128_0005",
+                  "doc_id": "KB009",
+                  "version": "1.0",
+                  "score": 3.102698
+                }
+              ]
+            },
+            "hybrid": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB005_128_0000",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 0.032787,
+                  "dense_score": 0.6634847521781921,
+                  "bm25_score": 7.130884987539092
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB004_128_0000",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 0.016129,
+                  "dense_score": 0.6294397711753845,
+                  "bm25_score": null
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB010_128_0004",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 0.016129,
+                  "dense_score": null,
+                  "bm25_score": 3.425223598027186
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB010_128_0000",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 0.015873,
+                  "dense_score": 0.6148134469985962,
+                  "bm25_score": null
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB010_128_0005",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 0.015873,
+                  "dense_score": null,
+                  "bm25_score": 3.1222416956769634
+                }
+              ]
+            }
+          }
+        },
+        "rule_rewrite": {
+          "query": "wireless headphones ka return window kya hai? what is the return window?",
+          "rankings": {
+            "dense": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB005_128_0000",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 0.663876
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB004_128_0000",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 0.628917
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB010_128_0000",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 0.61595
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB003_128_0000",
+                  "doc_id": "KB003",
+                  "version": "2025.1",
+                  "score": 0.608921
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB012_128_0000",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 0.60558
+                }
+              ]
+            },
+            "bm25": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB005_128_0000",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 7.130885
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB010_128_0004",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 3.425224
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB010_128_0005",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 3.122242
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB008_128_0005",
+                  "doc_id": "KB008",
+                  "version": "1.0",
+                  "score": 3.112439
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB009_128_0005",
+                  "doc_id": "KB009",
+                  "version": "1.0",
+                  "score": 3.102698
+                }
+              ]
+            },
+            "hybrid": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB005_128_0000",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 0.032787,
+                  "dense_score": 0.6638756990432739,
+                  "bm25_score": 7.130884987539092
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB004_128_0000",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 0.016129,
+                  "dense_score": 0.6289166212081909,
+                  "bm25_score": null
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB010_128_0004",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 0.016129,
+                  "dense_score": null,
+                  "bm25_score": 3.425223598027186
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB010_128_0000",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 0.015873,
+                  "dense_score": 0.6159498691558838,
+                  "bm25_score": null
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB010_128_0005",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 0.015873,
+                  "dense_score": null,
+                  "bm25_score": 3.1222416956769634
+                }
+              ]
+            }
+          }
+        },
+        "english_gloss": {
+          "query": "What is the return window for wireless headphones?",
+          "rankings": {
+            "dense": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB005_128_0000",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 0.656152
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB004_128_0000",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 0.622117
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB010_128_0000",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 0.613005
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB010_128_0001",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 0.599309
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB003_128_0000",
+                  "doc_id": "KB003",
+                  "version": "2025.1",
+                  "score": 0.598261
+                }
+              ]
+            },
+            "bm25": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB005_128_0000",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 7.976862
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB010_128_0005",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 3.122242
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB008_128_0005",
+                  "doc_id": "KB008",
+                  "version": "1.0",
+                  "score": 3.112439
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB009_128_0005",
+                  "doc_id": "KB009",
+                  "version": "1.0",
+                  "score": 3.102698
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB006_128_0005",
+                  "doc_id": "KB006",
+                  "version": "1.0",
+                  "score": 3.093018
+                }
+              ]
+            },
+            "hybrid": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB005_128_0000",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 0.032787,
+                  "dense_score": 0.6561524271965027,
+                  "bm25_score": 7.976862095537888
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB004_128_0000",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 0.016129,
+                  "dense_score": 0.6221165657043457,
+                  "bm25_score": null
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB010_128_0005",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 0.016129,
+                  "dense_score": null,
+                  "bm25_score": 3.1222416956769634
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB010_128_0000",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 0.015873,
+                  "dense_score": 0.6130052208900452,
+                  "bm25_score": null
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB008_128_0005",
+                  "doc_id": "KB008",
+                  "version": "1.0",
+                  "score": 0.015873,
+                  "dense_score": null,
+                  "bm25_score": 3.112438970996239
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "turn_id": 22,
+      "gold_doc_id": "KB002",
+      "variants": {
+        "raw_code_mixed": {
+          "query": "Checkout par kaunse payment methods supported hain? What payment methods are supported?",
+          "rankings": {
+            "dense": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB002_128_0000",
+                  "doc_id": "KB002",
+                  "version": "1.0",
+                  "score": 0.616633
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB005_128_0005",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 0.583376
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB014_128_0005",
+                  "doc_id": "KB014",
+                  "version": "1.0",
+                  "score": 0.574425
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB011_128_0005",
+                  "doc_id": "KB011",
+                  "version": "1.0",
+                  "score": 0.574425
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB001_128_0005",
+                  "doc_id": "KB001",
+                  "version": "1.0",
+                  "score": 0.571231
+                }
+              ]
+            },
+            "bm25": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB002_128_0000",
+                  "doc_id": "KB002",
+                  "version": "1.0",
+                  "score": 6.701303
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB001_128_0000",
+                  "doc_id": "KB001",
+                  "version": "1.0",
+                  "score": 5.470791
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB010_128_0005",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 3.09404
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB008_128_0005",
+                  "doc_id": "KB008",
+                  "version": "1.0",
+                  "score": 3.08439
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB009_128_0005",
+                  "doc_id": "KB009",
+                  "version": "1.0",
+                  "score": 3.0748
+                }
+              ]
+            },
+            "hybrid": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB002_128_0000",
+                  "doc_id": "KB002",
+                  "version": "1.0",
+                  "score": 0.032787,
+                  "dense_score": 0.6166327595710754,
+                  "bm25_score": 6.701303352853156
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB008_128_0005",
+                  "doc_id": "KB008",
+                  "version": "1.0",
+                  "score": 0.03055,
+                  "dense_score": 0.5685851573944092,
+                  "bm25_score": 3.084389844901192
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB001_128_0005",
+                  "doc_id": "KB001",
+                  "version": "1.0",
+                  "score": 0.029877,
+                  "dense_score": 0.5712311267852783,
+                  "bm25_score": 3.0277320051132324
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB012_128_0005",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 0.029631,
+                  "dense_score": 0.5682310461997986,
+                  "bm25_score": 3.037029984451281
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB007_128_0005",
+                  "doc_id": "KB007",
+                  "version": "1.0",
+                  "score": 0.029437,
+                  "dense_score": 0.5712311267852783,
+                  "bm25_score": 3.0277320051132324
+                }
+              ]
+            }
+          }
+        },
+        "rule_rewrite": {
+          "query": "checkout par kaunse payment methods supported hain? what payment methods are supported?",
+          "rankings": {
+            "dense": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB002_128_0000",
+                  "doc_id": "KB002",
+                  "version": "1.0",
+                  "score": 0.616655
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB005_128_0005",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 0.582546
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB014_128_0005",
+                  "doc_id": "KB014",
+                  "version": "1.0",
+                  "score": 0.573138
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB011_128_0005",
+                  "doc_id": "KB011",
+                  "version": "1.0",
+                  "score": 0.573138
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB001_128_0005",
+                  "doc_id": "KB001",
+                  "version": "1.0",
+                  "score": 0.57026
+                }
+              ]
+            },
+            "bm25": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB002_128_0000",
+                  "doc_id": "KB002",
+                  "version": "1.0",
+                  "score": 6.701303
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB001_128_0000",
+                  "doc_id": "KB001",
+                  "version": "1.0",
+                  "score": 5.470791
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB010_128_0005",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 3.09404
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB008_128_0005",
+                  "doc_id": "KB008",
+                  "version": "1.0",
+                  "score": 3.08439
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB009_128_0005",
+                  "doc_id": "KB009",
+                  "version": "1.0",
+                  "score": 3.0748
+                }
+              ]
+            },
+            "hybrid": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB002_128_0000",
+                  "doc_id": "KB002",
+                  "version": "1.0",
+                  "score": 0.032787,
+                  "dense_score": 0.6166547536849976,
+                  "bm25_score": 6.701303352853156
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB008_128_0005",
+                  "doc_id": "KB008",
+                  "version": "1.0",
+                  "score": 0.03055,
+                  "dense_score": 0.569459855556488,
+                  "bm25_score": 3.084389844901192
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB009_128_0005",
+                  "doc_id": "KB009",
+                  "version": "1.0",
+                  "score": 0.03009,
+                  "dense_score": 0.5677904486656189,
+                  "bm25_score": 3.074800074422693
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB001_128_0005",
+                  "doc_id": "KB001",
+                  "version": "1.0",
+                  "score": 0.029877,
+                  "dense_score": 0.5702601671218872,
+                  "bm25_score": 3.0277320051132324
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB007_128_0005",
+                  "doc_id": "KB007",
+                  "version": "1.0",
+                  "score": 0.029437,
+                  "dense_score": 0.5702601671218872,
+                  "bm25_score": 3.0277320051132324
+                }
+              ]
+            }
+          }
+        },
+        "english_gloss": {
+          "query": "Which payment methods are supported at checkout?",
+          "rankings": {
+            "dense": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB002_128_0000",
+                  "doc_id": "KB002",
+                  "version": "1.0",
+                  "score": 0.635745
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB001_128_0000",
+                  "doc_id": "KB001",
+                  "version": "1.0",
+                  "score": 0.594824
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB013_128_0001",
+                  "doc_id": "KB013",
+                  "version": "1.0",
+                  "score": 0.58345
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB004_128_0000",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 0.572591
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB005_128_0005",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 0.571337
+                }
+              ]
+            },
+            "bm25": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB002_128_0000",
+                  "doc_id": "KB002",
+                  "version": "1.0",
+                  "score": 6.701303
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB001_128_0000",
+                  "doc_id": "KB001",
+                  "version": "1.0",
+                  "score": 5.470791
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB004_128_0002",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 2.46368
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB008_128_0002",
+                  "doc_id": "KB008",
+                  "version": "1.0",
+                  "score": 2.454831
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB010_128_0002",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 2.454831
+                }
+              ]
+            },
+            "hybrid": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB002_128_0000",
+                  "doc_id": "KB002",
+                  "version": "1.0",
+                  "score": 0.032787,
+                  "dense_score": 0.6357454061508179,
+                  "bm25_score": 6.701303352853156
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB001_128_0000",
+                  "doc_id": "KB001",
+                  "version": "1.0",
+                  "score": 0.032258,
+                  "dense_score": 0.594823956489563,
+                  "bm25_score": 5.470791387841068
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB013_128_0001",
+                  "doc_id": "KB013",
+                  "version": "1.0",
+                  "score": 0.015873,
+                  "dense_score": 0.5834503769874573,
+                  "bm25_score": null
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB004_128_0002",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 0.015873,
+                  "dense_score": null,
+                  "bm25_score": 2.463679704920602
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB004_128_0000",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 0.015625,
+                  "dense_score": 0.5725910067558289,
+                  "bm25_score": null
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "turn_id": 24,
+      "gold_doc_id": "KB006",
+      "variants": {
+        "raw_code_mixed": {
+          "query": "Agar seller order cancel kare toh kya hota hai?",
+          "rankings": {
+            "dense": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB006_128_0000",
+                  "doc_id": "KB006",
+                  "version": "1.0",
+                  "score": 0.64944
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB015_128_0005",
+                  "doc_id": "KB015",
+                  "version": "1.0",
+                  "score": 0.620319
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB012_128_0005",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 0.620319
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB007_128_0005",
+                  "doc_id": "KB007",
+                  "version": "1.0",
+                  "score": 0.618708
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB001_128_0005",
+                  "doc_id": "KB001",
+                  "version": "1.0",
+                  "score": 0.618708
+                }
+              ]
+            },
+            "bm25": {
+              "gold_rank_top5": null,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB005_128_0004",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 2.235303
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB011_128_0004",
+                  "doc_id": "KB011",
+                  "version": "1.0",
+                  "score": 2.235303
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB014_128_0004",
+                  "doc_id": "KB014",
+                  "version": "1.0",
+                  "score": 2.235303
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB001_128_0004",
+                  "doc_id": "KB001",
+                  "version": "1.0",
+                  "score": 2.225066
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB007_128_0004",
+                  "doc_id": "KB007",
+                  "version": "1.0",
+                  "score": 2.225066
+                }
+              ]
+            },
+            "hybrid": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB006_128_0000",
+                  "doc_id": "KB006",
+                  "version": "1.0",
+                  "score": 0.016393,
+                  "dense_score": 0.6494397521018982,
+                  "bm25_score": null
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB005_128_0004",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 0.016393,
+                  "dense_score": null,
+                  "bm25_score": 2.2353031046898977
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB015_128_0005",
+                  "doc_id": "KB015",
+                  "version": "1.0",
+                  "score": 0.016129,
+                  "dense_score": 0.6203191876411438,
+                  "bm25_score": null
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB011_128_0004",
+                  "doc_id": "KB011",
+                  "version": "1.0",
+                  "score": 0.016129,
+                  "dense_score": null,
+                  "bm25_score": 2.2353031046898977
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB012_128_0005",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 0.015873,
+                  "dense_score": 0.6203191876411438,
+                  "bm25_score": null
+                }
+              ]
+            }
+          }
+        },
+        "rule_rewrite": {
+          "query": "agar seller order cancel kare toh kya hota hai?",
+          "rankings": {
+            "dense": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB006_128_0000",
+                  "doc_id": "KB006",
+                  "version": "1.0",
+                  "score": 0.650431
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB015_128_0005",
+                  "doc_id": "KB015",
+                  "version": "1.0",
+                  "score": 0.620148
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB012_128_0005",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 0.620148
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB007_128_0005",
+                  "doc_id": "KB007",
+                  "version": "1.0",
+                  "score": 0.618521
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB001_128_0005",
+                  "doc_id": "KB001",
+                  "version": "1.0",
+                  "score": 0.618521
+                }
+              ]
+            },
+            "bm25": {
+              "gold_rank_top5": null,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB005_128_0004",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 2.235303
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB011_128_0004",
+                  "doc_id": "KB011",
+                  "version": "1.0",
+                  "score": 2.235303
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB014_128_0004",
+                  "doc_id": "KB014",
+                  "version": "1.0",
+                  "score": 2.235303
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB001_128_0004",
+                  "doc_id": "KB001",
+                  "version": "1.0",
+                  "score": 2.225066
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB007_128_0004",
+                  "doc_id": "KB007",
+                  "version": "1.0",
+                  "score": 2.225066
+                }
+              ]
+            },
+            "hybrid": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB006_128_0000",
+                  "doc_id": "KB006",
+                  "version": "1.0",
+                  "score": 0.016393,
+                  "dense_score": 0.6504312753677368,
+                  "bm25_score": null
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB005_128_0004",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 0.016393,
+                  "dense_score": null,
+                  "bm25_score": 2.2353031046898977
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB015_128_0005",
+                  "doc_id": "KB015",
+                  "version": "1.0",
+                  "score": 0.016129,
+                  "dense_score": 0.6201479434967041,
+                  "bm25_score": null
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB011_128_0004",
+                  "doc_id": "KB011",
+                  "version": "1.0",
+                  "score": 0.016129,
+                  "dense_score": null,
+                  "bm25_score": 2.2353031046898977
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB012_128_0005",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 0.015873,
+                  "dense_score": 0.6201479434967041,
+                  "bm25_score": null
+                }
+              ]
+            }
+          }
+        },
+        "english_gloss": {
+          "query": "What happens if the seller cancels the order?",
+          "rankings": {
+            "dense": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB006_128_0000",
+                  "doc_id": "KB006",
+                  "version": "1.0",
+                  "score": 0.664351
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB015_128_0005",
+                  "doc_id": "KB015",
+                  "version": "1.0",
+                  "score": 0.618029
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB012_128_0005",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 0.618029
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB007_128_0005",
+                  "doc_id": "KB007",
+                  "version": "1.0",
+                  "score": 0.615917
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB001_128_0005",
+                  "doc_id": "KB001",
+                  "version": "1.0",
+                  "score": 0.615917
+                }
+              ]
+            },
+            "bm25": {
+              "gold_rank_top5": 4,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB010_128_0005",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 3.939724
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB008_128_0005",
+                  "doc_id": "KB008",
+                  "version": "1.0",
+                  "score": 3.924985
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB009_128_0005",
+                  "doc_id": "KB009",
+                  "version": "1.0",
+                  "score": 3.910368
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB006_128_0005",
+                  "doc_id": "KB006",
+                  "version": "1.0",
+                  "score": 3.895869
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB012_128_0005",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 3.853073
+                }
+              ]
+            },
+            "hybrid": {
+              "gold_rank_top5": null,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB015_128_0005",
+                  "doc_id": "KB015",
+                  "version": "1.0",
+                  "score": 0.031281,
+                  "dense_score": 0.6180291175842285,
+                  "bm25_score": 3.8530730071559773
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB012_128_0005",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 0.031258,
+                  "dense_score": 0.6180291175842285,
+                  "bm25_score": 3.8530730071559773
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB010_128_0005",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 0.030886,
+                  "dense_score": 0.6071265935897827,
+                  "bm25_score": 3.939723889030895
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB007_128_0005",
+                  "doc_id": "KB007",
+                  "version": "1.0",
+                  "score": 0.030331,
+                  "dense_score": 0.6159173250198364,
+                  "bm25_score": 3.839035660299765
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB001_128_0005",
+                  "doc_id": "KB001",
+                  "version": "1.0",
+                  "score": 0.03031,
+                  "dense_score": 0.6159173250198364,
+                  "bm25_score": 3.839035660299765
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "turn_id": 32,
+      "gold_doc_id": "KB004",
+      "variants": {
+        "raw_code_mixed": {
+          "query": "Refund ab kitne business days mein complete ho sakta hai?",
+          "rankings": {
+            "dense": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB004_128_0000",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 0.697321
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB003_128_0000",
+                  "doc_id": "KB003",
+                  "version": "2025.1",
+                  "score": 0.69494
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB004_128_0001",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 0.693168
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB010_128_0001",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 0.619036
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB005_128_0000",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 0.607373
+                }
+              ]
+            },
+            "bm25": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB004_128_0000",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 12.863342
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB003_128_0000",
+                  "doc_id": "KB003",
+                  "version": "2025.1",
+                  "score": 12.804672
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB004_128_0001",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 4.329178
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB003_128_0001",
+                  "doc_id": "KB003",
+                  "version": "2025.1",
+                  "score": 2.788373
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB004_128_0004",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 2.627654
+                }
+              ]
+            },
+            "hybrid": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB004_128_0000",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 0.032787,
+                  "dense_score": 0.697321355342865,
+                  "bm25_score": 12.863342298268408
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB003_128_0000",
+                  "doc_id": "KB003",
+                  "version": "2025.1",
+                  "score": 0.032258,
+                  "dense_score": 0.6949399709701538,
+                  "bm25_score": 12.804671918429555
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB004_128_0001",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 0.031746,
+                  "dense_score": 0.6931681632995605,
+                  "bm25_score": 4.329177937022728
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB010_128_0001",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 0.015625,
+                  "dense_score": 0.6190358400344849,
+                  "bm25_score": null
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB003_128_0001",
+                  "doc_id": "KB003",
+                  "version": "2025.1",
+                  "score": 0.015625,
+                  "dense_score": null,
+                  "bm25_score": 2.7883732117324502
+                }
+              ]
+            }
+          }
+        },
+        "rule_rewrite": {
+          "query": "how many business days can the refund take to complete now?",
+          "rankings": {
+            "dense": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB004_128_0001",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 0.695634
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB004_128_0000",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 0.692939
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB003_128_0000",
+                  "doc_id": "KB003",
+                  "version": "2025.1",
+                  "score": 0.690462
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB010_128_0001",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 0.626043
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB005_128_0000",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 0.594983
+                }
+              ]
+            },
+            "bm25": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB004_128_0000",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 13.397634
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB003_128_0000",
+                  "doc_id": "KB003",
+                  "version": "2025.1",
+                  "score": 13.345502
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB004_128_0001",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 4.36196
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB003_128_0001",
+                  "doc_id": "KB003",
+                  "version": "2025.1",
+                  "score": 3.127583
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB010_128_0005",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 2.330627
+                }
+              ]
+            },
+            "hybrid": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB004_128_0000",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 0.032522,
+                  "dense_score": 0.6929388046264648,
+                  "bm25_score": 13.397633614327138
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB004_128_0001",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 0.032266,
+                  "dense_score": 0.6956337690353394,
+                  "bm25_score": 4.361959979459865
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB003_128_0000",
+                  "doc_id": "KB003",
+                  "version": "2025.1",
+                  "score": 0.032002,
+                  "dense_score": 0.6904623508453369,
+                  "bm25_score": 13.345502091119863
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB003_128_0001",
+                  "doc_id": "KB003",
+                  "version": "2025.1",
+                  "score": 0.030777,
+                  "dense_score": 0.5861941576004028,
+                  "bm25_score": 3.1275829025999573
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB015_128_0005",
+                  "doc_id": "KB015",
+                  "version": "1.0",
+                  "score": 0.028992,
+                  "dense_score": 0.5836944580078125,
+                  "bm25_score": 2.248938890370765
+                }
+              ]
+            }
+          }
+        },
+        "english_gloss": {
+          "query": "How many business days can the refund take now?",
+          "rankings": {
+            "dense": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB004_128_0000",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 0.687095
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB004_128_0001",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 0.685125
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB003_128_0000",
+                  "doc_id": "KB003",
+                  "version": "2025.1",
+                  "score": 0.682355
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB010_128_0001",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 0.625253
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB005_128_0000",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 0.601018
+                }
+              ]
+            },
+            "bm25": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB004_128_0000",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 9.559983
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB003_128_0000",
+                  "doc_id": "KB003",
+                  "version": "2025.1",
+                  "score": 9.465091
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB010_128_0005",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 1.946326
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB008_128_0005",
+                  "doc_id": "KB008",
+                  "version": "1.0",
+                  "score": 1.934614
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB009_128_0005",
+                  "doc_id": "KB009",
+                  "version": "1.0",
+                  "score": 1.923042
+                }
+              ]
+            },
+            "hybrid": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB004_128_0000",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 0.032787,
+                  "dense_score": 0.6870949864387512,
+                  "bm25_score": 9.559982688031118
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB003_128_0000",
+                  "doc_id": "KB003",
+                  "version": "2025.1",
+                  "score": 0.032002,
+                  "dense_score": 0.6823548078536987,
+                  "bm25_score": 9.465091225733461
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB007_128_0005",
+                  "doc_id": "KB007",
+                  "version": "1.0",
+                  "score": 0.028778,
+                  "dense_score": 0.5787101984024048,
+                  "bm25_score": 1.8671992290548203
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB001_128_0005",
+                  "doc_id": "KB001",
+                  "version": "1.0",
+                  "score": 0.028778,
+                  "dense_score": 0.5787101984024048,
+                  "bm25_score": 1.8671992290548203
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB004_128_0001",
+                  "doc_id": "KB004",
+                  "version": "2026.1",
+                  "score": 0.016129,
+                  "dense_score": 0.6851245164871216,
+                  "bm25_score": null
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "turn_id": 36,
+      "gold_doc_id": "KB012",
+      "variants": {
+        "raw_code_mixed": {
+          "query": "Eligible product ke liye exchange request kaise karun?",
+          "rankings": {
+            "dense": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB012_128_0000",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 0.686135
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB005_128_0000",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 0.627391
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB012_128_0001",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 0.623546
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB013_128_0005",
+                  "doc_id": "KB013",
+                  "version": "1.0",
+                  "score": 0.610822
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB010_128_0001",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 0.610694
+                }
+              ]
+            },
+            "bm25": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB012_128_0000",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 10.526592
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB005_128_0000",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 5.793136
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB012_128_0001",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 3.917206
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB010_128_0000",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 3.530137
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB011_128_0000",
+                  "doc_id": "KB011",
+                  "version": "1.0",
+                  "score": 0.883353
+                }
+              ]
+            },
+            "hybrid": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB012_128_0000",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 0.032787,
+                  "dense_score": 0.6861348152160645,
+                  "bm25_score": 10.526591541833538
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB005_128_0000",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 0.032258,
+                  "dense_score": 0.6273914575576782,
+                  "bm25_score": 5.793136495247579
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB012_128_0001",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 0.031746,
+                  "dense_score": 0.6235461235046387,
+                  "bm25_score": 3.91720616421904
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB013_128_0005",
+                  "doc_id": "KB013",
+                  "version": "1.0",
+                  "score": 0.015625,
+                  "dense_score": 0.6108217239379883,
+                  "bm25_score": null
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB010_128_0000",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 0.015625,
+                  "dense_score": null,
+                  "bm25_score": 3.5301369552605464
+                }
+              ]
+            }
+          }
+        },
+        "rule_rewrite": {
+          "query": "eligible product ke liye exchange request kaise karun?",
+          "rankings": {
+            "dense": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB012_128_0000",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 0.688617
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB005_128_0000",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 0.627533
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB012_128_0001",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 0.62598
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB013_128_0005",
+                  "doc_id": "KB013",
+                  "version": "1.0",
+                  "score": 0.614045
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB002_128_0005",
+                  "doc_id": "KB002",
+                  "version": "1.0",
+                  "score": 0.612241
+                }
+              ]
+            },
+            "bm25": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB012_128_0000",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 10.526592
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB005_128_0000",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 5.793136
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB012_128_0001",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 3.917206
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB010_128_0000",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 3.530137
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB011_128_0000",
+                  "doc_id": "KB011",
+                  "version": "1.0",
+                  "score": 0.883353
+                }
+              ]
+            },
+            "hybrid": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB012_128_0000",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 0.032787,
+                  "dense_score": 0.6886172294616699,
+                  "bm25_score": 10.526591541833538
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB005_128_0000",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 0.032258,
+                  "dense_score": 0.627532958984375,
+                  "bm25_score": 5.793136495247579
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB012_128_0001",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 0.031746,
+                  "dense_score": 0.6259804964065552,
+                  "bm25_score": 3.91720616421904
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB013_128_0005",
+                  "doc_id": "KB013",
+                  "version": "1.0",
+                  "score": 0.015625,
+                  "dense_score": 0.6140446662902832,
+                  "bm25_score": null
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB010_128_0000",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 0.015625,
+                  "dense_score": null,
+                  "bm25_score": 3.5301369552605464
+                }
+              ]
+            }
+          }
+        },
+        "english_gloss": {
+          "query": "How do I request an exchange for an eligible product?",
+          "rankings": {
+            "dense": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB012_128_0000",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 0.695224
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB005_128_0000",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 0.643331
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB012_128_0001",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 0.63812
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB010_128_0001",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 0.624653
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB010_128_0000",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 0.604732
+                }
+              ]
+            },
+            "bm25": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB012_128_0000",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 10.650217
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB005_128_0000",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 6.757909
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB012_128_0001",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 4.755641
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB010_128_0000",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 3.649599
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB007_128_0001",
+                  "doc_id": "KB007",
+                  "version": "1.0",
+                  "score": 2.520906
+                }
+              ]
+            },
+            "hybrid": {
+              "gold_rank_top5": 1,
+              "list": [
+                {
+                  "rank": 1,
+                  "chunk_id": "KB012_128_0000",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 0.032787,
+                  "dense_score": 0.6952236294746399,
+                  "bm25_score": 10.650216930435363
+                },
+                {
+                  "rank": 2,
+                  "chunk_id": "KB005_128_0000",
+                  "doc_id": "KB005",
+                  "version": "1.0",
+                  "score": 0.032258,
+                  "dense_score": 0.6433309316635132,
+                  "bm25_score": 6.757909442565288
+                },
+                {
+                  "rank": 3,
+                  "chunk_id": "KB012_128_0001",
+                  "doc_id": "KB012",
+                  "version": "1.0",
+                  "score": 0.031746,
+                  "dense_score": 0.6381199359893799,
+                  "bm25_score": 4.7556411036579025
+                },
+                {
+                  "rank": 4,
+                  "chunk_id": "KB010_128_0000",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 0.03101,
+                  "dense_score": 0.6047323942184448,
+                  "bm25_score": 3.649599497943637
+                },
+                {
+                  "rank": 5,
+                  "chunk_id": "KB010_128_0001",
+                  "doc_id": "KB010",
+                  "version": "1.0",
+                  "score": 0.015625,
+                  "dense_score": 0.6246529221534729,
+                  "bm25_score": null
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

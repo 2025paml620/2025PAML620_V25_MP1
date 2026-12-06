@@ -1,0 +1,52 @@
+{
+  "plan": "after_fixes",
+  "jobs": [
+    {
+      "name": "v2 hybrid_mem Sessions A+B",
+      "state": "done",
+      "attempts": 1
+    },
+    {
+      "name": "Session C surprise probes (after)",
+      "state": "done",
+      "attempts": 1
+    },
+    {
+      "name": "Task 2 trim Session A",
+      "state": "done",
+      "attempts": 1
+    },
+    {
+      "name": "end-of-A probes trim",
+      "state": "done",
+      "attempts": 1
+    },
+    {
+      "name": "Task 2 summary Session A",
+      "state": "done",
+      "attempts": 1
+    },
+    {
+      "name": "end-of-A probes summary",
+      "state": "done",
+      "attempts": 1
+    },
+    {
+      "name": "Task 2 full Session A",
+      "state": "done",
+      "attempts": 1
+    },
+    {
+      "name": "end-of-A probes full",
+      "state": "done",
+      "attempts": 1
+    },
+    {
+      "name": "post-session probes v2 hybrid_mem",
+      "state": "done",
+      "attempts": 1
+    }
+  ],
+  "updated_at": "2026-12-05T17:44:08.151700+00:00",
+  "finished": true
+}

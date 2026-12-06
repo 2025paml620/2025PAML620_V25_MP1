@@ -1,0 +1,19 @@
+{
+  "status": "PROVIDER_PUBLIC_PRICE_NOT_CS3_SLIDE",
+  "note": "The CS3 price table is not in the project. These are Groq's public list prices for the model actually used, checked 2026-12-05. Replace with the CS3 row if the course table differs.",
+  "model": "openai/gpt-oss-20b (Groq)",
+  "currency": "USD",
+  "input_price_per_million": 0.075,
+  "output_price_per_million": 0.30,
+  "cached_input_price_per_million": 0.0375,
+  "cached_input_basis": "Groq prompt-caching docs: 50% discount on cached input tokens for gpt-oss models (third-party price lists show $0.037).",
+  "minimum_cacheable_prefix_tokens": 1024,
+  "minimum_prefix_basis": "ASSUMPTION: Groq does not publish a minimum; 1,024 is the common industry threshold (OpenAI). A sensitivity row shows the result with no minimum.",
+  "cache_eligible_model": "YES",
+  "sources": [
+    "https://groq.com/pricing",
+    "https://console.groq.com/docs/prompt-caching",
+    "https://groq.com/blog/gpt-oss-improvements-prompt-caching-and-lower-pricing",
+    "https://flexprice.io/pricing-index/groq"
+  ]
+}

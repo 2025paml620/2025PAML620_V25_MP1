@@ -1,0 +1,4 @@
+evidence_run_id,original_query,rewritten_query,chunk_size,method,top5_after_rewrite,top5_before_rewrite,before_rewrite_status,current_policy_rank_after_rewrite
+gemini_query_b076be1b,Refund ab kitne business days mein complete ho sakta hai?,how many business days can the refund take to complete now?,128,dense,KB004/KB004_128_0001;KB004/KB004_128_0000;KB003/KB003_128_0000;KB010/KB010_128_0001;KB005/KB005_128_0000,,not_measured,1
+gemini_query_b076be1b,Refund ab kitne business days mein complete ho sakta hai?,how many business days can the refund take to complete now?,128,bm25,KB004/KB004_128_0000;KB003/KB003_128_0000;KB004/KB004_128_0001;KB003/KB003_128_0001;KB010/KB010_128_0005,,not_measured,1
+gemini_query_b076be1b,Refund ab kitne business days mein complete ho sakta hai?,how many business days can the refund take to complete now?,128,hybrid,KB004/KB004_128_0000;KB004/KB004_128_0001;KB003/KB003_128_0000;KB003/KB003_128_0001;KB015/KB015_128_0005,,not_measured,1

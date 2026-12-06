@@ -1,0 +1,16 @@
+turn_id,gold_doc_id,variant,query,rewrite_changed_query,dense_gold_rank,bm25_gold_rank,hybrid_gold_rank,hybrid_top1_doc
+6,KB005,raw_code_mixed,Wireless headphones ka return window kya hai? What is the return window?,0,1,1,1,KB005
+6,KB005,rule_rewrite,wireless headphones ka return window kya hai? what is the return window?,0,1,1,1,KB005
+6,KB005,english_gloss,What is the return window for wireless headphones?,0,1,1,1,KB005
+22,KB002,raw_code_mixed,Checkout par kaunse payment methods supported hain? What payment methods are supported?,0,1,1,1,KB002
+22,KB002,rule_rewrite,checkout par kaunse payment methods supported hain? what payment methods are supported?,0,1,1,1,KB002
+22,KB002,english_gloss,Which payment methods are supported at checkout?,0,1,1,1,KB002
+24,KB006,raw_code_mixed,Agar seller order cancel kare toh kya hota hai?,0,1,,1,KB006
+24,KB006,rule_rewrite,agar seller order cancel kare toh kya hota hai?,0,1,,1,KB006
+24,KB006,english_gloss,What happens if the seller cancels the order?,0,1,4,,KB015
+32,KB004,raw_code_mixed,Refund ab kitne business days mein complete ho sakta hai?,0,1,1,1,KB004
+32,KB004,rule_rewrite,how many business days can the refund take to complete now?,1,1,1,1,KB004
+32,KB004,english_gloss,How many business days can the refund take now?,0,1,1,1,KB004
+36,KB012,raw_code_mixed,Eligible product ke liye exchange request kaise karun?,0,1,1,1,KB012
+36,KB012,rule_rewrite,eligible product ke liye exchange request kaise karun?,0,1,1,1,KB012
+36,KB012,english_gloss,How do I request an exchange for an eligible product?,0,1,1,1,KB012

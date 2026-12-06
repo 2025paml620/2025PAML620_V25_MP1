@@ -1,0 +1,14 @@
+{
+  "customer_001": {
+    "user": "customer_001",
+    "session": "A",
+    "created_at": "2026-12-04T16:01:04.538122+00:00",
+    "episode_count": 3,
+    "source_episode_ids": [
+      "ae9555db83254e44afd298761cc1332f",
+      "02dbe7e70e754260800c347413e00729",
+      "b03f35a80ba84e79b5632fbb8c0d55ed"
+    ],
+    "reflection": "- [complaint; importance 9/10] The headphones delivered with ORD-101 were damaged. I want to report this.\n- [booking; importance 8/10] Confirmed delivery booking for order ORD-101 on 2026-12-05 in the Evening slot.\n- [refund; importance 8/10] How many business days does the current refund process take after initiation?"
+  }
+}

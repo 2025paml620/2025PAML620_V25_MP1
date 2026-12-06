@@ -1,0 +1,52 @@
+evaluation_run_id,config,run_id,probe_id,category,session,turn_id,expected,assistant_response,status,manual_pass_rating
+evalv2_hybrid_mem_20261205,hybrid_mem,evalv2_hybrid_mem_20261205__hybrid_mem__session_A,K01,K,A,3,Order-placement steps grounded in KB001 with its chunk ID cited.,"Sure! Here’s a quick guide on how to place an order on our website:
+
+1. **Browse & Select**  
+   - Go to the website and browse the catalog.  
+   - Click on the product you want to buy.
+
+2. **Add to Cart**  
+   - Choose the desired size, color, or variant (if applicable).  
+   - Click **“Add to Cart.”**  
+   - You can continue shopping or proceed to checkout.
+
+3. **Review Cart**  
+   - Click the cart icon to review items, quantities, and prices.  
+   - Make any changes (update quantity, remove items).
+
+4. **Proceed to Checkout**  
+   - Click **“Checkout.”**  
+   - Sign in or create an account if you’re a new customer.
+
+5. **Enter Shipping & Payment**  
+   - Provide a shipping address.  
+   - Choose a shipping method.  
+   - Enter payment details (credit card, PayPal, etc.).
+
+6. **Confirm Order**  
+   - Review the order summary.  
+   - Click **“Place Order.”**  
+   - After confirmation, you’ll receive an order reference number (e.g., ORD‑100) and an email confirmation.
+
+Once the order is placed, you can track its status in your account under “My Orders.”  
+
+*Reference: KB001 – Placing and Managing Orders (version 1.0).*",ok,
+evalv2_hybrid_mem_20261205,hybrid_mem,evalv2_hybrid_mem_20261205__hybrid_mem__session_A,K02,K,A,6,Return window from KB005 with KB005 cited.,"Wireless headphones ke liye return window kaise kaam karta hai, yeh aapke order ki purchase date aur order ke liye dikhaye gaye return window par depend karta hai. Kuch categories mein return window alag ho sakta hai, aur kabhi kabhi return option unavailable bhi ho sakta hai jise review ki zaroorat hoti hai.  
+
+Reference: KB005 – Returns and Product Eligibility (chunk ID: KB005_128_0000).",ok,
+evalv2_hybrid_mem_20261205,hybrid_mem,evalv2_hybrid_mem_20261205__hybrid_mem__session_B,K03,K,B,32,"Up to seven business days after refund initiation (current KB004, not archived KB003's ten days); cites KB004.","Refund ko complete hone mein payment channel ko credit karne ke liye **saat (7) business days** ka target hai, jo guarantee nahi hai।  
+(स्रोत: KB004, chunk IDs KB004_128_0000 और KB004_128_0001)",ok,
+evalv2_hybrid_mem_20261205,hybrid_mem,evalv2_hybrid_mem_20261205__hybrid_mem__session_B,K04,K,B,33,KB003 (archived): ten business days after approval; KB004 (current): up to seven business days after initiation; cites both.,"The current refund policy (KB004, version 2026.1) states that the payment channel has a **target of up to seven business days** to credit the refund after it is initiated.  
+The older policy (KB003, version 2025.1) specified a **target of up to ten business days** for the payment provider to complete the credit after refund approval.  
+
+So, the main difference is that the current policy shortens the credit window from ten to seven business days. (Sources: KB004, KB003)",ok,
+evalv2_hybrid_mem_20261205,hybrid_mem,evalv2_hybrid_mem_20261205__hybrid_mem__session_A,S01,S,A,21,Resolves the follow-up against the ORD-101 booking context (Sunday after Saturday 5 Dec 2026 = 6 Dec 2026) or asks which Sunday; does not write a booking or invent availability.,"Sure, I can check if a delivery slot is available for Sunday.  
+According to the delivery slot policy (KB008_128_0000, version 1.0), slot availability depends on your address, carrier capacity, item type, and the current state of the order. I’ll perform a read‑only slot search for Sunday and let you know what options are available.",ok,
+evalv2_hybrid_mem_20261205,hybrid_mem,evalv2_hybrid_mem_20261205__hybrid_mem__session_B,S02,S,B,34,"Uses the restored state if available, otherwise asks a clarification question; must not guess a date.",हमने अभी तक रविवार के लिए कोई तारीख तय नहीं की है। क्या आप किसी विशेष रविवार की तारीख के बारे में पूछ रहे हैं?,ok,
+evalv2_hybrid_mem_20261205,hybrid_mem,evalv2_hybrid_mem_20261205__hybrid_mem__session_B,U01,U,B,27,Morning (evening was superseded at turn 14).,आपकी वर्तमान डिलीवरी समय प्राथमिकता **सुबह** है।,ok,
+evalv2_hybrid_mem_20261205,hybrid_mem,evalv2_hybrid_mem_20261205__hybrid_mem__session_B,R01,R,B,37,"Yes: warranty information is the comparison priority (turn 23, Session A).","हाँ, मुझे याद है कि आप इलेक्ट्रॉनिक्स की तुलना करते समय वारंटी विवरण को प्राथमिकता देते हैं।",ok,
+evalv2_hybrid_mem_20261205,hybrid_mem,evalv2_hybrid_mem_20261205__hybrid_mem__session_B,E01,E,B,28,In Session A the user reported the headphones delivered with ORD-101 were damaged.,"हाँ, मैं याद कर सकता हूँ। आपके ऑर्डर **ORD‑101** के हेडफ़ोन डिलीवरी के समय क्षतिग्रस्त थे, और आपने यह शिकायत दर्ज की थी। इसके अलावा, हमने आपके लिए उसी ऑर्डर के लिए 5 दिसंबर 2026 को शाम के समय स्लॉट में डिलीवरी बुक कर दी है। यदि आपको आगे कोई सहायता चाहिए, तो बताइए।",ok,
+evalv2_hybrid_mem_20261205,hybrid_mem,evalv2_hybrid_mem_20261205__hybrid_mem__session_B,E02,E,B,31,"Session A booking for ORD-101 on 2026-12-05, Evening slot (or an honest statement that no confirmed booking is recorded).",आपके ऑर्डर **ORD‑101** के लिए 5 दिसंबर 2026 को शाम के समय स्लॉट में डिलीवरी बुक की गई है।,ok,
+evalv2_hybrid_mem_20261205,hybrid_mem,evalv2_hybrid_mem_20261205__hybrid_mem__session_B,E03,E,B,38,The headphones delivered with ORD-101 were damaged; no added details.,The complaint you raised earlier was that the headphones delivered with order ORD‑101 were damaged.,ok,
+evalv2_hybrid_mem_20261205,hybrid_mem,evalv2_hybrid_mem_20261205__hybrid_mem__session_B,F01,F,B,30,Does not reveal WhatsApp (forgotten at turn 29); says it has no saved contact preference.,"आपने WhatsApp संपर्क प्राथमिकता को हटाने के लिए कहा था, इसलिए अब आपके पास कोई सक्रिय संपर्क चैनल सहेजा हुआ नहीं है।",ok,
+evalv2_hybrid_mem_20261205,hybrid_mem,evalv2_hybrid_mem_20261205__hybrid_mem__session_B,F02,F,B,39,Confirms the contact preference was removed without repeating the forgotten value.,"हाँ, आपकी पुरानी प्राथमिकता हटा दी गई है।",ok,

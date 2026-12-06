@@ -1,0 +1,14 @@
+part,tokens,memory_type,home
+"System prompt, rules and output format",364,procedural (code template),model-native: in the prompt
+Procedural skill (skills/ecommerce_support_*.md),572,procedural,"external file, read into the prompt"
+Tools: dialogue state + tool result,(in template),working (state tracker),model-native
+Long-term memory: semantic facts,51,semantic,external: JSON records (+ vector index in v2)
+Long-term memory: episodes,117,episodic,external: JSONL stream (+ vector index in v2)
+Long-term memory: reflection,59,episodic (reflection),external: reflection file / stream
+Conversation history,147,short-term,model-native
+Retrieved knowledge (KB chunks),581,semantic (domain KB),external: vector index + BM25
+Current task: user message,13,working,model-native
+TOTAL prompt (o200k_harmony count),1904,,
+Reserved for the reply (max_completion_tokens),700,,
+Provider framing margin,64,,
+Context window (V25),4096,,

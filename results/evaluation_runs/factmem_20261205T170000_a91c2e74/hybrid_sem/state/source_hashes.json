@@ -1,0 +1,8 @@
+{
+  "database_sha256": "bb46545829549bc6b3bec788ec170ba9e763b56d1943585f22fe37ff921d07f8",
+  "memory_sha256": {
+    "semantic_memory.json": "48089dba83b5a7255eaa1182f1919206d4e2927b3f9c0cbd3b8c9d568c704bb4",
+    "episodic_memory.jsonl": "febbb83d0a1723d2c1a14d2701155afce71486f2df0bc1f6f672e1f9d972c71b",
+    "session_reflection.json": "08f82cb9b83e6e90ef5f33b51420b0e49e72e424f07f544907733555c6449c19"
+  }
+}
